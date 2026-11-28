@@ -17,3 +17,6 @@ __pycache__/
 
 # Duplicate benchmark CSVs (canonical copies in results/raw)
 /pingpong_*.csv
+
+# Regenerable simulation output
+/results/case*.bin
