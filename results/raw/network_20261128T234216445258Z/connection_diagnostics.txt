@@ -1,0 +1,8 @@
+===== NETWORK CONNECTION DIAGNOSTICS =====
+2026-11-29T01:42:04+02:00
+===== MASTER TO WORKER 1 =====
+pong from heat-worker-1 (100.92.162.8) via 34.159.126.76:41641 in 58ms
+===== MASTER TO WORKER 2 =====
+pong from heat-worker-2 (100.67.132.85) via 35.246.230.58:41641 in 57ms
+===== WORKER 1 TO WORKER 2 =====
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms

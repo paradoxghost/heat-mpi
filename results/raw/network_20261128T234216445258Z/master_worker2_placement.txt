@@ -1,0 +1,2 @@
+[1,0]<stdout>:Vito
+[1,1]<stdout>:heat-worker-2
