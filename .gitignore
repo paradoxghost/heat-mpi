@@ -11,3 +11,9 @@ __pycache__/
 # Editor files
 *.swp
 *~
+
+# Local MPI configuration
+/hosts
+
+# Duplicate benchmark CSVs (canonical copies in results/raw)
+/pingpong_*.csv

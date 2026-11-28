@@ -1,0 +1,4 @@
+# Replace these placeholders with your Tailscale addresses.
+localhost slots=4
+WORKER_1_TAILSCALE_IP slots=2
+WORKER_2_TAILSCALE_IP slots=4
