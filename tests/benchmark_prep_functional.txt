@@ -1,0 +1,13 @@
+PASS: strips case=1 output=False gathered=0 comm_share=97.09%
+PASS: strips case=1 output=True gathered=1 comm_share=92.02%
+PASS: strips case=2 output=False gathered=0 comm_share=92.46%
+PASS: strips case=2 output=True gathered=1 comm_share=88.45%
+PASS: strips case=V output=False gathered=1 comm_share=81.72%
+PASS: strips case=V output=True gathered=1 comm_share=88.94%
+PASS: blocks case=1 output=False gathered=0 comm_share=77.75%
+PASS: blocks case=1 output=True gathered=1 comm_share=81.57%
+PASS: blocks case=2 output=False gathered=0 comm_share=85.78%
+PASS: blocks case=2 output=True gathered=1 comm_share=82.77%
+PASS: blocks case=V output=False gathered=1 comm_share=79.61%
+PASS: blocks case=V output=True gathered=1 comm_share=80.56%
+TOTAL PASSED: 12/12

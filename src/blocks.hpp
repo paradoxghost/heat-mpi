@@ -518,11 +518,37 @@ inline int run_blocks(const Options& o) {
             b.cart
         );
 
-        // Reconstruct the global field outside the timed loop.
-        std::vector<double> full =
-            gather_block_field(
+        // Identify the rank with the maximum total runtime.
+        struct {
+            double time;
+            int rank;
+        } local_pair{t_total, b.rank}, slowest_pair{};
+
+        MPI_Allreduce(
+            &local_pair, &slowest_pair, 1,
+            MPI_DOUBLE_INT, MPI_MAXLOC, b.cart
+        );
+
+        double slowest_times[2] = {
+            t_comp, t_comm
+        };
+
+        MPI_Bcast(
+            slowest_times, 2, MPI_DOUBLE,
+            slowest_pair.rank, b.cart
+        );
+
+        // Reconstruct the global field only when needed.
+        const bool need_global_field =
+            !o.out.empty() || o.problem == "V";
+
+        std::vector<double> full;
+
+        if (need_global_field) {
+            full = gather_block_field(
                 current, b, o.N, o.problem
             );
+        }
 
         if (b.rank == 0) {
             double err_inf = 0.0;
@@ -574,7 +600,11 @@ inline int run_blocks(const Options& o) {
                       << " t_final=" << final_time
                       << " t_total=" << max_times[0]
                       << " t_comp=" << max_times[1]
-                      << " t_comm=" << max_times[2];
+                      << " t_comm=" << max_times[2]
+                      << " slowest_rank=" << slowest_pair.rank
+                      << " t_comp_slowest=" << slowest_times[0]
+                      << " t_comm_slowest=" << slowest_times[1]
+                      << " gathered=" << need_global_field;
 
             if (o.problem == "V")
                 std::cout

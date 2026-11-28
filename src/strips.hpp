@@ -203,34 +203,59 @@ inline int run_strips(const Options& o) {
     MPI_Reduce(&local_comm, &max_comm, 1, MPI_DOUBLE,
                MPI_MAX, 0, MPI_COMM_WORLD);
 
-    // Assemble the full field once, after all time steps.
-    std::vector<double> full;
-    std::vector<int> counts, displacements;
+    // Identify the rank with the maximum total runtime.
+    struct {
+        double time;
+        int rank;
+    } local_pair{local_total, rank}, slowest_pair{};
 
-    if (rank == 0) {
-        full.resize(static_cast<std::size_t>(width) * width);
-        initialize(full, N, o.problem);
-
-        counts.resize(P);
-        displacements.resize(P);
-
-        for (int p = 0; p < P; ++p) {
-            int rows = base + (p < remainder ? 1 : 0);
-            int first = 1 + p * base + std::min(p, remainder);
-
-            counts[p] = rows * width;
-            displacements[p] = (first - 1) * width;
-        }
-    }
-
-    MPI_Gatherv(
-        current.data() + index(0, 1),
-        local_rows * width, MPI_DOUBLE,
-        rank == 0 ? full.data() + width : nullptr,
-        rank == 0 ? counts.data() : nullptr,
-        rank == 0 ? displacements.data() : nullptr,
-        MPI_DOUBLE, 0, MPI_COMM_WORLD
+    MPI_Allreduce(
+        &local_pair, &slowest_pair, 1,
+        MPI_DOUBLE_INT, MPI_MAXLOC, MPI_COMM_WORLD
     );
+
+    double slowest_times[2] = {
+        local_comp, local_comm
+    };
+
+    MPI_Bcast(
+        slowest_times, 2, MPI_DOUBLE,
+        slowest_pair.rank, MPI_COMM_WORLD
+    );
+
+    // Assemble the full field only when needed.
+    std::vector<double> full;
+    const bool need_global_field =
+        !o.out.empty() || o.problem == "V";
+
+    if (need_global_field) {
+        std::vector<int> counts, displacements;
+
+        if (rank == 0) {
+            full.resize(static_cast<std::size_t>(width) * width);
+            initialize(full, N, o.problem);
+
+            counts.resize(P);
+            displacements.resize(P);
+
+            for (int p = 0; p < P; ++p) {
+                int rows = base + (p < remainder ? 1 : 0);
+                int first = 1 + p * base + std::min(p, remainder);
+
+                counts[p] = rows * width;
+                displacements[p] = (first - 1) * width;
+            }
+        }
+
+        MPI_Gatherv(
+            current.data() + index(0, 1),
+            local_rows * width, MPI_DOUBLE,
+            rank == 0 ? full.data() + width : nullptr,
+            rank == 0 ? counts.data() : nullptr,
+            rank == 0 ? displacements.data() : nullptr,
+            MPI_DOUBLE, 0, MPI_COMM_WORLD
+        );
+    }
 
     if (rank == 0) {
         if (!o.out.empty())
@@ -269,7 +294,11 @@ inline int run_strips(const Options& o) {
                   << " t_final=" << final_time
                   << " t_total=" << max_total
                   << " t_comp=" << max_comp
-                  << " t_comm=" << max_comm;
+                  << " t_comm=" << max_comm
+                  << " slowest_rank=" << slowest_pair.rank
+                  << " t_comp_slowest=" << slowest_times[0]
+                  << " t_comm_slowest=" << slowest_times[1]
+                  << " gathered=" << need_global_field;
 
         if (o.problem == "V") {
             std::cout << " err_inf=" << err_inf

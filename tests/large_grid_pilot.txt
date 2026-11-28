@@ -1,0 +1,138 @@
+===== MEMORY BEFORE TESTING =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       604Mi       6.9Gi       3.6Mi       239Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
+===== SERIAL N=8192 =====
+decomp=serial P=1 case=2 N=8192 steps=10 r=0.24 t_final=3.57627868652e-08 t_total=0.734809907 t_comp=0.734809907 t_comm=0
+	Command being timed: "./build/heat --case 2 --N 8192 --r 0.24 --steps 10 --decomp serial"
+	User time (seconds): 0.88
+	System time (seconds): 0.82
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1053860
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 262458
+	Voluntary context switches: 0
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+===== strips N=8192 P=1 =====
+decomp=strips P=1 case=2 N=8192 steps=10 r=0.24 t_final=3.57627868652e-08 t_total=0.78489631 t_comp=0.784880719 t_comm=8.37100000004e-06 slowest_rank=0 t_comp_slowest=0.784880719 t_comm_slowest=8.37100000004e-06 gathered=0
+	Command being timed: "timeout 120s mpirun -np 1 --bind-to none ./build/heat --case 2 --N 8192 --r 0.24 --steps 10 --decomp strips"
+	User time (seconds): 0.98
+	System time (seconds): 0.45
+	Percent of CPU this job got: 86%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1064052
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 4
+	Minor (reclaiming a frame) page faults: 265789
+	Voluntary context switches: 1238
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 80
+	File system outputs: 160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+===== strips N=8192 P=4 =====
+decomp=strips P=4 case=2 N=8192 steps=10 r=0.24 t_final=3.57627868652e-08 t_total=0.484586043 t_comp=0.476733946 t_comm=0.0208497 slowest_rank=1 t_comp_slowest=0.476733946 t_comm_slowest=0.007843476 gathered=0
+	Command being timed: "timeout 120s mpirun -np 4 --bind-to none ./build/heat --case 2 --N 8192 --r 0.24 --steps 10 --decomp strips"
+	User time (seconds): 2.58
+	System time (seconds): 1.08
+	Percent of CPU this job got: 302%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 277700
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 270785
+	Voluntary context switches: 5089
+	Involuntary context switches: 63
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+===== blocks N=8192 P=1 =====
+decomp=blocks P=1 px=1 py=1 case=2 N=8192 steps=10 r=0.24 t_final=3.57627868652e-08 t_total=0.753406758 t_comp=0.753386723 t_comm=1.34289999998e-05 slowest_rank=0 t_comp_slowest=0.753386723 t_comm_slowest=1.34289999998e-05 gathered=0
+	Command being timed: "timeout 120s mpirun -np 1 --bind-to none ./build/heat --case 2 --N 8192 --r 0.24 --steps 10 --decomp blocks"
+	User time (seconds): 0.92
+	System time (seconds): 0.43
+	Percent of CPU this job got: 86%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1064060
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 265808
+	Voluntary context switches: 1232
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+===== blocks N=8192 P=4 =====
+decomp=blocks P=4 px=2 py=2 case=2 N=8192 steps=10 r=0.24 t_final=3.57627868652e-08 t_total=0.388956938 t_comp=0.382229552 t_comm=0.01104818 slowest_rank=3 t_comp_slowest=0.381825421 t_comm_slowest=0.007117786 gathered=0
+	Command being timed: "timeout 120s mpirun -np 4 --bind-to none ./build/heat --case 2 --N 8192 --r 0.24 --steps 10 --decomp blocks"
+	User time (seconds): 1.83
+	System time (seconds): 0.53
+	Percent of CPU this job got: 272%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 278320
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 270848
+	Voluntary context switches: 4917
+	Involuntary context switches: 67
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+===== MEMORY AFTER TESTING =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       716Mi       6.8Gi       3.6Mi       240Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
