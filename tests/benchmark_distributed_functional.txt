@@ -1,0 +1,1349 @@
+decomp=serial P=1 case=1 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=2.4559e-05 t_comp=2.4559e-05 t_comm=0
+ Data for JOB [14804,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14804,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14804,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14804,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=strips P=4 case=1 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.70872373 t_comp=4.33989999999e-05 t_comm=0.708702369 slowest_rank=3 t_comp_slowest=1.64819999999e-05 t_comm_slowest=0.708702369 gathered=0
+PASS [1/24]: strips case=1 P=4 placement=node output=False gathered=0 comm_share=100.00%
+ Data for JOB [14369,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14369,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14369,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14369,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=strips P=4 case=1 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.70302314 t_comp=4.3102e-05 t_comm=0.70300455 slowest_rank=3 t_comp_slowest=1.36399999999e-05 t_comm_slowest=0.70300455 gathered=1
+PASS [2/24]: strips case=1 P=4 placement=node output=True gathered=1 comm_share=100.00%
+ Data for JOB [14394,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14394,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14394,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14394,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=strips P=10 case=1 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.709346704 t_comp=2.4293e-05 t_comm=0.70933558 slowest_rank=3 t_comp_slowest=6.28400000019e-06 t_comm_slowest=0.70933558 gathered=0
+PASS [3/24]: strips case=1 P=10 placement=slot output=False gathered=0 comm_share=100.00%
+ Data for JOB [14349,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14349,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14349,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14349,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=strips P=10 case=1 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.710842066 t_comp=0.000299559 t_comm=0.710829924 slowest_rank=3 t_comp_slowest=6.14799999976e-06 t_comm_slowest=0.710829924 gathered=1
+PASS [4/24]: strips case=1 P=10 placement=slot output=True gathered=1 comm_share=100.00%
+ Data for JOB [14364,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14364,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14364,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14364,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=blocks P=4 px=2 py=2 case=1 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=1.168454558 t_comp=3.6634e-05 t_comm=1.168437017 slowest_rank=0 t_comp_slowest=1.26190000002e-05 t_comm_slowest=1.168437017 gathered=0
+PASS [5/24]: blocks case=1 P=4 placement=node output=False gathered=0 comm_share=100.00%
+ Data for JOB [14441,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14441,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14441,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14441,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=blocks P=4 px=2 py=2 case=1 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=1.165515142 t_comp=3.459e-05 t_comm=1.165495046 slowest_rank=0 t_comp_slowest=1.4127e-05 t_comm_slowest=1.165495046 gathered=1
+PASS [6/24]: blocks case=1 P=4 placement=node output=True gathered=1 comm_share=100.00%
+ Data for JOB [14434,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14434,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14434,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14434,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=blocks P=10 px=2 py=5 case=1 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.705815803 t_comp=2.48670000001e-05 t_comm=0.705804435 slowest_rank=2 t_comp_slowest=6.80899999986e-06 t_comm_slowest=0.705804435 gathered=0
+PASS [7/24]: blocks case=1 P=10 placement=slot output=False gathered=0 comm_share=100.00%
+ Data for JOB [14453,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14453,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14453,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14453,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=blocks P=10 px=2 py=5 case=1 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.702912263 t_comp=2.0895e-05 t_comm=0.702901113 slowest_rank=2 t_comp_slowest=6.56500000015e-06 t_comm_slowest=0.702901113 gathered=1
+PASS [8/24]: blocks case=1 P=10 placement=slot output=True gathered=1 comm_share=100.00%
+decomp=serial P=1 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=2.2944e-05 t_comp=2.2944e-05 t_comm=0
+ Data for JOB [14407,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14407,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14407,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14407,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=strips P=4 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.700969015 t_comp=0.000118776 t_comm=0.70091907 slowest_rank=2 t_comp_slowest=3.8624e-05 t_comm_slowest=0.70091907 gathered=0
+PASS [9/24]: strips case=2 P=4 placement=node output=False gathered=0 comm_share=99.99%
+ Data for JOB [14416,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14416,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14416,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14416,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=strips P=4 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.720002188 t_comp=4.58479999997e-05 t_comm=0.719983825 slowest_rank=3 t_comp_slowest=1.36570000002e-05 t_comm_slowest=0.719983825 gathered=1
+PASS [10/24]: strips case=2 P=4 placement=node output=True gathered=1 comm_share=100.00%
+ Data for JOB [14509,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14509,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14509,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14509,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=strips P=10 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.721414761 t_comp=4.5231e-05 t_comm=0.721400975 slowest_rank=3 t_comp_slowest=6.83200000012e-06 t_comm_slowest=0.721400975 gathered=0
+PASS [11/24]: strips case=2 P=10 placement=slot output=False gathered=0 comm_share=100.00%
+ Data for JOB [14524,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14524,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14524,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14524,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=strips P=10 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.71834174 t_comp=4.1454e-05 t_comm=0.718329314 slowest_rank=3 t_comp_slowest=7.33499999994e-06 t_comm_slowest=0.718329314 gathered=1
+PASS [12/24]: strips case=2 P=10 placement=slot output=True gathered=1 comm_share=100.00%
+ Data for JOB [14479,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14479,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14479,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14479,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=blocks P=4 px=2 py=2 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=1.172401011 t_comp=3.80790000001e-05 t_comm=1.172355483 slowest_rank=0 t_comp_slowest=1.6177e-05 t_comm_slowest=1.172355483 gathered=0
+PASS [13/24]: blocks case=2 P=4 placement=node output=False gathered=0 comm_share=100.00%
+ Data for JOB [14488,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14488,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14488,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14488,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=blocks P=4 px=2 py=2 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=1.170732818 t_comp=4.25990000006e-05 t_comm=1.170713201 slowest_rank=0 t_comp_slowest=1.34679999997e-05 t_comm_slowest=1.170713201 gathered=1
+PASS [14/24]: blocks case=2 P=4 placement=node output=True gathered=1 comm_share=100.00%
+ Data for JOB [14485,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14485,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14485,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14485,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=blocks P=10 px=2 py=5 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.709070867 t_comp=2.50549999999e-05 t_comm=0.709060892 slowest_rank=2 t_comp_slowest=5.52999999995e-06 t_comm_slowest=0.709060892 gathered=0
+PASS [15/24]: blocks case=2 P=10 placement=slot output=False gathered=0 comm_share=100.00%
+ Data for JOB [14564,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14564,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14564,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14564,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=blocks P=10 px=2 py=5 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.721537184 t_comp=1.89630000001e-05 t_comm=0.721526501 slowest_rank=2 t_comp_slowest=6.07799999994e-06 t_comm_slowest=0.721526501 gathered=1
+PASS [16/24]: blocks case=2 P=10 placement=slot output=True gathered=1 comm_share=100.00%
+decomp=serial P=1 case=V N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.000120953 t_comp=0.000120953 t_comm=0 err_inf=4.31854974603e-06 err_l2_h=2.15927487302e-06
+ Data for JOB [14582,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14582,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14582,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14582,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=strips P=4 case=V N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.69899045 t_comp=4.71880000002e-05 t_comm=0.698947685 slowest_rank=2 t_comp_slowest=3.50370000001e-05 t_comm_slowest=0.698947685 gathered=1 err_inf=4.31854974603e-06 err_l2_h=2.15927487302e-06
+PASS [17/24]: strips case=V P=4 placement=node output=False gathered=1 comm_share=99.99%
+ Data for JOB [14531,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14531,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [14531,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [14531,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=strips P=4 case=V N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.700425501 t_comp=4.18460000001e-05 t_comm=0.7003798 slowest_rank=2 t_comp_slowest=3.72289999999e-05 t_comm_slowest=0.7003798 gathered=1 err_inf=4.31854974603e-06 err_l2_h=2.15927487302e-06
+PASS [18/24]: strips case=V P=4 placement=node output=True gathered=1 comm_share=99.99%
+ Data for JOB [14556,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14556,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [14556,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [14556,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=strips P=10 case=V N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.714319995 t_comp=2.27959999999e-05 t_comm=0.714306911 slowest_rank=3 t_comp_slowest=7.04000000015e-06 t_comm_slowest=0.714306911 gathered=1 err_inf=4.31854974603e-06 err_l2_h=2.15927487302e-06
+PASS [19/24]: strips case=V P=10 placement=slot output=False gathered=1 comm_share=100.00%
+ Data for JOB [16175,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [16175,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [16175,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [16175,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=strips P=10 case=V N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.729242533 t_comp=2.62209999997e-05 t_comm=0.729228995 slowest_rank=3 t_comp_slowest=7.36200000023e-06 t_comm_slowest=0.729228995 gathered=1 err_inf=4.31854974603e-06 err_l2_h=2.15927487302e-06
+PASS [20/24]: strips case=V P=10 placement=slot output=True gathered=1 comm_share=100.00%
+ Data for JOB [16190,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [16190,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [16190,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16190,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=blocks P=4 px=2 py=2 case=V N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=1.181784486 t_comp=3.75999999999e-05 t_comm=1.181768065 slowest_rank=0 t_comp_slowest=1.13209999998e-05 t_comm_slowest=1.181768065 gathered=1 err_inf=4.31854974603e-06 err_l2_h=2.15927487302e-06
+PASS [21/24]: blocks case=V P=4 placement=node output=False gathered=1 comm_share=100.00%
+ Data for JOB [16139,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [16139,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [16139,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 1 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [16139,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+decomp=blocks P=4 px=2 py=2 case=V N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=1.173982596 t_comp=3.54360000002e-05 t_comm=1.173965472 slowest_rank=0 t_comp_slowest=1.196e-05 t_comm_slowest=1.173965472 gathered=1 err_inf=4.31854974603e-06 err_l2_h=2.15927487302e-06
+PASS [22/24]: blocks case=V P=4 placement=node output=True gathered=1 comm_share=100.00%
+ Data for JOB [16132,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [16132,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [16132,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [16132,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=blocks P=10 px=2 py=5 case=V N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.721014632 t_comp=0.000167784 t_comm=0.721004403 slowest_rank=2 t_comp_slowest=5.8180000001e-06 t_comm_slowest=0.721004403 gathered=1 err_inf=4.31854974603e-06 err_l2_h=2.15927487302e-06
+PASS [23/24]: blocks case=V P=10 placement=slot output=False gathered=1 comm_share=100.00%
+ Data for JOB [16151,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [16151,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+ Data for JOB [16151,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 7 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 8 Bound: N/A
+ 	Process OMPI jobid: [16151,1] App: 0 Process rank: 9 Bound: N/A
+
+ =============================================================
+decomp=blocks P=10 px=2 py=5 case=V N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.71037074 t_comp=2.21530000001e-05 t_comm=0.710359724 slowest_rank=2 t_comp_slowest=6.24199999999e-06 t_comm_slowest=0.710359724 gathered=1 err_inf=4.31854974603e-06 err_l2_h=2.15927487302e-06
+PASS [24/24]: blocks case=V P=10 placement=slot output=True gathered=1 comm_share=100.00%
+
+TOTAL PASSED: 24/24
