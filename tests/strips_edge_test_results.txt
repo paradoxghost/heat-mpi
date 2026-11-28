@@ -1,0 +1,41 @@
+MPI Strip Decomposition - Additional Verification
+Source checkpoint: 41ae3aa
+
+Original automated comparisons: 48/48 PASS
+
+Additional final-time test:
+Case V, N=16, P=3, r=0.2, T=0.05
+Result: PASS - bit-for-bit identical
+
+Edge test A:
+Case V, N=5, P=4, r=0.25, steps=1
+One interior row per rank.
+err_inf=0.0107199841965
+err_l2_h=0.0059258615203
+Result: PASS - bit-for-bit identical
+
+Edge test B:
+Case V, N=64, P=4, r=0.2, T=0.05
+1024 timesteps.
+err_inf=0.000103442487814
+err_l2_h=5.1721243907e-05
+Result: PASS - bit-for-bit identical
+
+One-step test A:
+Case 2, N=8, P=2, r=0.2, steps=1
+Result: PASS - bit-for-bit identical
+
+One-step test B:
+Case 2, N=8, P=3, r=0.2, steps=1
+Result: PASS - bit-for-bit identical
+
+Ghost row inspection:
+Case 2, N=8, P=2 and P=3
+Correct row ownership, ghost row indices,
+physical boundaries and one-step temperatures.
+Result: PASS
+
+Total local binary comparisons: 53/53 PASS
+Total ghost row inspections: 2/2 PASS
+
+Distributed heat solver verification: PENDING

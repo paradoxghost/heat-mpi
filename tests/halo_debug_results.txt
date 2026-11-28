@@ -1,0 +1,72 @@
+========== TEST P=2 ==========
+
+Rank 0 | AFTER HALO EXCHANGE | owned rows=4
+TOP GHOST    y=5 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=4 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=3 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=2 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=1 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+BOTTOM GHOST y=0 : 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+
+Rank 1 | AFTER HALO EXCHANGE | owned rows=3
+TOP GHOST    y=8 : 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+OWNED        y=7 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=6 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=5 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+BOTTOM GHOST y=4 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+
+Rank 1 | AFTER UPDATE | owned rows=3
+TOP GHOST    y=8 : 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+OWNED        y=7 : 0.0 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.0 
+OWNED        y=6 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=5 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+BOTTOM GHOST y=4 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+
+Rank 0 | AFTER UPDATE | owned rows=4
+TOP GHOST    y=5 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=4 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=3 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=2 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=1 : 0.0 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.0 
+BOTTOM GHOST y=0 : 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+decomp=strips P=2 case=2 N=8 steps=1 r=0.2 t_final=0.003125 t_total=0.00032029 t_comp=1.9e-07 t_comm=7.702e-06
+========== TEST P=3 ==========
+
+Rank 0 | AFTER HALO EXCHANGE | owned rows=3
+TOP GHOST    y=4 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=3 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=2 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=1 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+BOTTOM GHOST y=0 : 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+
+Rank 0 | AFTER UPDATE | owned rows=3
+TOP GHOST    y=4 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=3 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=2 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=1 : 0.0 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.0 
+BOTTOM GHOST y=0 : 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+
+Rank 1 | AFTER HALO EXCHANGE | owned rows=2
+TOP GHOST    y=6 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=5 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=4 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+BOTTOM GHOST y=3 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+
+Rank 1 | AFTER UPDATE | owned rows=2
+TOP GHOST    y=6 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=5 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=4 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+BOTTOM GHOST y=3 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+
+Rank 2 | AFTER HALO EXCHANGE | owned rows=2
+TOP GHOST    y=8 : 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+OWNED        y=7 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+OWNED        y=6 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+BOTTOM GHOST y=5 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+
+Rank 2 | AFTER UPDATE | owned rows=2
+TOP GHOST    y=8 : 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+OWNED        y=7 : 0.0 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.0 
+OWNED        y=6 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+BOTTOM GHOST y=5 : 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+decomp=strips P=3 case=2 N=8 steps=1 r=0.2 t_final=0.003125 t_total=0.000427503 t_comp=2.47e-07 t_comm=0.000113835
