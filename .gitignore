@@ -20,3 +20,8 @@ __pycache__/
 
 # Regenerable simulation output
 /results/case*.bin
+
+# Regenerable local test files
+/tests/output/
+/results/case*.bin
+/CMakeLists.txt.backup
