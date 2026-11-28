@@ -1,0 +1,9 @@
+PASS: N=8 P=1 grid=1x1 initialization and halo exchange errors=0
+PASS: N=8 P=2 grid=1x2 initialization and halo exchange errors=0
+PASS: N=8 P=3 grid=1x3 initialization and halo exchange errors=0
+PASS: N=8 P=4 grid=2x2 initialization and halo exchange errors=0
+PASS: N=8 P=6 grid=2x3 initialization and halo exchange errors=0
+PASS: N=8 P=8 grid=2x4 initialization and halo exchange errors=0
+PASS: N=8 P=9 grid=3x3 initialization and halo exchange errors=0
+PASS: N=3 P=4 grid=2x2 initialization and halo exchange errors=0
+PASS: N=9 P=4 grid=2x2 initialization and halo exchange errors=0

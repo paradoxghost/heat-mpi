@@ -81,8 +81,12 @@ Options parse_args(int argc, char** argv) {
     if (o.has_steps && o.steps <= 0)
         throw std::runtime_error("--steps must be positive");
 
-    if (o.decomp != "serial" && o.decomp != "strips")
-        throw std::runtime_error("--decomp must be serial or strips");
+    if (o.decomp != "serial" &&
+        o.decomp != "strips" &&
+        o.decomp != "blocks")
+        throw std::runtime_error(
+            "--decomp must be serial, strips or blocks"
+        );
 
     return o;
 }
@@ -139,11 +143,13 @@ void write_field(const std::string& path,
 }
 
 #include "strips.hpp"
+#include "blocks.hpp"
 
 int main(int argc, char** argv) {
     try {
         Options o = parse_args(argc, argv);
         if (o.decomp == "strips") return run_strips(o);
+        if (o.decomp == "blocks") return run_blocks(o);
         const std::size_t width = static_cast<std::size_t>(o.N) + 1;
 
         if (width > std::numeric_limits<std::size_t>::max() / width)

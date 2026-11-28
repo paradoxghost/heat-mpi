@@ -1,0 +1,19 @@
+===== N=8 P=1 =====
+rank=0 grid=1x1 coords=(0,0) local=7x7 x=[1,7] y=[1,7] W=NULL E=NULL S=NULL N=NULL
+===== N=8 P=4 =====
+rank=2 grid=2x2 coords=(0,1) local=4x3 x=[1,4] y=[5,7] W=NULL E=3 S=0 N=NULL
+rank=3 grid=2x2 coords=(1,1) local=3x3 x=[5,7] y=[5,7] W=2 E=NULL S=1 N=NULL
+rank=0 grid=2x2 coords=(0,0) local=4x4 x=[1,4] y=[1,4] W=NULL E=1 S=NULL N=2
+rank=1 grid=2x2 coords=(1,0) local=3x4 x=[5,7] y=[1,4] W=0 E=NULL S=NULL N=3
+===== N=8 P=6 =====
+rank=0 grid=2x3 coords=(0,0) local=4x3 x=[1,4] y=[1,3] W=NULL E=1 S=NULL N=2
+rank=1 grid=2x3 coords=(1,0) local=3x3 x=[5,7] y=[1,3] W=0 E=NULL S=NULL N=3
+rank=2 grid=2x3 coords=(0,1) local=4x2 x=[1,4] y=[4,5] W=NULL E=3 S=0 N=4
+rank=3 grid=2x3 coords=(1,1) local=3x2 x=[5,7] y=[4,5] W=2 E=NULL S=1 N=5
+rank=4 grid=2x3 coords=(0,2) local=4x2 x=[1,4] y=[6,7] W=NULL E=5 S=2 N=NULL
+rank=5 grid=2x3 coords=(1,2) local=3x2 x=[5,7] y=[6,7] W=4 E=NULL S=3 N=NULL
+===== N=3 P=4 =====
+rank=3 grid=2x2 coords=(1,1) local=1x1 x=[2,2] y=[2,2] W=2 E=NULL S=1 N=NULL
+rank=0 grid=2x2 coords=(0,0) local=1x1 x=[1,1] y=[1,1] W=NULL E=1 S=NULL N=2
+rank=1 grid=2x2 coords=(1,0) local=1x1 x=[2,2] y=[1,1] W=0 E=NULL S=NULL N=3
+rank=2 grid=2x2 coords=(0,1) local=1x1 x=[1,1] y=[2,2] W=NULL E=3 S=0 N=NULL

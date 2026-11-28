@@ -1,0 +1,34 @@
+
+===== Case=1 N=8 P=1 =====
+decomp=serial P=1 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=6.34e-07 t_comp=6.34e-07 t_comm=0
+decomp=blocks P=1 px=1 py=1 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=2.56e-06 t_comp=8.19e-07 t_comm=1.035e-06
+PASS: case=1 N=8 P=1
+
+===== Case=2 N=8 P=4 =====
+decomp=serial P=1 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=7.27e-07 t_comp=7.27e-07 t_comm=0
+decomp=blocks P=4 px=2 py=2 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.4478e-05 t_comp=8.32e-07 t_comm=3.2476e-05
+PASS: case=2 N=8 P=4
+
+===== Case=V N=8 P=6 =====
+decomp=serial P=1 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=7.58e-07 t_comp=7.58e-07 t_comm=0 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+decomp=blocks P=6 px=2 py=3 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=6.7863e-05 t_comp=7.39e-07 t_comm=6.6643e-05 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: case=V N=8 P=6
+
+===== Case=V N=8 P=9 =====
+decomp=serial P=1 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=7.15e-07 t_comp=7.15e-07 t_comm=0 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+decomp=blocks P=9 px=3 py=3 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=0.000172017 t_comp=8.21e-07 t_comm=0.000170436 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: case=V N=8 P=9
+
+===== Case=2 N=3 P=4 =====
+decomp=serial P=1 case=2 N=3 steps=10 r=0.2 t_final=0.222222222222 t_total=1.266e-06 t_comp=1.266e-06 t_comm=0
+decomp=blocks P=4 px=2 py=2 case=2 N=3 steps=10 r=0.2 t_final=0.222222222222 t_total=2.6028e-05 t_comp=5.09e-07 t_comm=2.4907e-05
+PASS: case=2 N=3 P=4
+
+===== Case=V N=64 P=4 =====
+decomp=serial P=1 case=V N=64 steps=1024 r=0.2 t_final=0.05 t_total=0.002346332 t_comp=0.002346332 t_comm=0 err_inf=0.000103442487814 err_l2_h=5.1721243907e-05
+decomp=blocks P=4 px=2 py=2 case=V N=64 steps=1024 r=0.2 t_final=0.05 t_total=0.002743728 t_comp=0.000672795 t_comm=0.002102836 err_inf=0.000103442487814 err_l2_h=5.1721243907e-05
+PASS: case=V N=64 P=4
+
+==========================
+TOTAL PASSED: 6/6
+==========================

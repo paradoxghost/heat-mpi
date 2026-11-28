@@ -1,0 +1,362 @@
+====================================
+COMPREHENSIVE LOCAL VERIFICATION
+====================================
+2026-11-29T00:38:13+02:00
+Baseline checkpoint: e74e14a
+Current HEAD: e74e14a
+
+===== SOURCE CHECKSUMS =====
+4620d65bb4d8a56b7a6ee3ddfb45f3c781d4e6bea350425a8db4168cf58397b7  CMakeLists.txt
+1b9f5be07ae285d5df876a54c34b70bf4f11fdc11c7ca57a1613205412a636a4  src/heat.cpp
+4379c040779b2ee9a3fe464fffd1ca35e7d26b47233f4b62ab0ff9655f4ccff3  src/blocks.hpp
+faa27aa6557549508f6c3d3d19611518f505110c098a7398cc0a99b43d43c163  src/strips.hpp
+
+===== BUILD VERIFIED BASELINE =====
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found MPI_CXX: /usr/lib/x86_64-linux-gnu/openmpi/lib/libmpi_cxx.so (found version "3.1") 
+-- Found MPI: TRUE (found version "3.1") found components: CXX 
+-- Configuring done (4.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/tmp.ehKtIWtMeT/build
+[ 50%] Building CXX object CMakeFiles/heat.dir/src/heat.cpp.o
+[100%] Linking CXX executable heat
+[100%] Built target heat
+
+===== BUILD CURRENT SOLVER =====
+[100%] Built target heat
+
+===== CASE=1 N=8 =====
+decomp=serial P=1 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.017e-06 t_comp=1.017e-06 t_comm=0
+decomp=serial P=1 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=7.44e-07 t_comp=7.44e-07 t_comm=0
+PASS: serial regression case=1 N=8
+decomp=strips P=1 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.296e-06 t_comp=1.211e-06 t_comm=1.056e-06
+PASS: strips case=1 N=8 P=1
+decomp=strips P=2 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.4234e-05 t_comp=6.84e-07 t_comm=1.2819e-05
+PASS: strips case=1 N=8 P=2
+decomp=strips P=3 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=2.0828e-05 t_comp=5.81e-07 t_comm=1.9582e-05
+PASS: strips case=1 N=8 P=3
+decomp=strips P=4 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=0.000199629 t_comp=5.4e-07 t_comm=0.000198337
+PASS: strips case=1 N=8 P=4
+decomp=blocks P=1 px=1 py=1 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.57e-06 t_comp=1.146e-06 t_comm=1.404e-06
+PASS: blocks case=1 N=8 P=1
+decomp=blocks P=2 px=1 py=2 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.6825e-05 t_comp=1.027e-06 t_comm=1.478e-05
+PASS: blocks case=1 N=8 P=2
+decomp=blocks P=3 px=1 py=3 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.7168e-05 t_comp=5.99e-07 t_comm=1.5799e-05
+PASS: blocks case=1 N=8 P=3
+decomp=blocks P=4 px=2 py=2 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=2.2959e-05 t_comp=6.23e-07 t_comm=2.1737e-05
+PASS: blocks case=1 N=8 P=4
+decomp=blocks P=6 px=2 py=3 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=0.000632139 t_comp=1.001e-06 t_comm=0.000630688
+PASS: blocks case=1 N=8 P=6
+decomp=blocks P=8 px=2 py=4 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=6.8032e-05 t_comp=1.091e-06 t_comm=6.5366e-05
+PASS: blocks case=1 N=8 P=8
+decomp=blocks P=9 px=3 py=3 case=1 N=8 steps=10 r=0.2 t_final=0.03125 t_total=0.000265356 t_comp=8.18e-07 t_comm=0.000263927
+PASS: blocks case=1 N=8 P=9
+
+===== CASE=1 N=9 =====
+decomp=serial P=1 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=8.6e-07 t_comp=8.6e-07 t_comm=0
+decomp=serial P=1 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=8.14e-07 t_comp=8.14e-07 t_comm=0
+PASS: serial regression case=1 N=9
+decomp=strips P=1 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.529e-06 t_comp=1.406e-06 t_comm=1.124e-06
+PASS: strips case=1 N=9 P=1
+decomp=strips P=2 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=2.1229e-05 t_comp=1.043e-06 t_comm=1.9196e-05
+PASS: strips case=1 N=9 P=2
+decomp=strips P=3 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=4.4567e-05 t_comp=7.41e-07 t_comm=4.2881e-05
+PASS: strips case=1 N=9 P=3
+decomp=strips P=4 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.4981e-05 t_comp=6.04e-07 t_comm=3.3647e-05
+PASS: strips case=1 N=9 P=4
+decomp=blocks P=1 px=1 py=1 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.989e-06 t_comp=1.461e-06 t_comm=1.503e-06
+PASS: blocks case=1 N=9 P=1
+decomp=blocks P=2 px=1 py=2 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.4294e-05 t_comp=9.24e-07 t_comm=1.253e-05
+PASS: blocks case=1 N=9 P=2
+decomp=blocks P=3 px=1 py=3 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=6.0616e-05 t_comp=9.67e-07 t_comm=5.8627e-05
+PASS: blocks case=1 N=9 P=3
+decomp=blocks P=4 px=2 py=2 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=2.6796e-05 t_comp=6.77e-07 t_comm=2.543e-05
+PASS: blocks case=1 N=9 P=4
+decomp=blocks P=6 px=2 py=3 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=4.3365e-05 t_comp=7.75e-07 t_comm=4.1976e-05
+PASS: blocks case=1 N=9 P=6
+decomp=blocks P=8 px=2 py=4 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=0.000138572 t_comp=7.84e-07 t_comm=0.000137352
+PASS: blocks case=1 N=9 P=8
+decomp=blocks P=9 px=3 py=3 case=1 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=0.000245134 t_comp=8.85e-07 t_comm=0.000243979
+PASS: blocks case=1 N=9 P=9
+
+===== CASE=1 N=10 =====
+decomp=serial P=1 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=1.117e-06 t_comp=1.117e-06 t_comm=0
+decomp=serial P=1 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=9.87e-07 t_comp=9.87e-07 t_comm=0
+PASS: serial regression case=1 N=10
+decomp=strips P=1 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=3.733e-06 t_comp=1.605e-06 t_comm=1.053e-06
+PASS: strips case=1 N=10 P=1
+decomp=strips P=2 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=2.1424e-05 t_comp=1.184e-06 t_comm=1.9155e-05
+PASS: strips case=1 N=10 P=2
+decomp=strips P=3 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=0.000118443 t_comp=9.24e-07 t_comm=0.000116475
+PASS: strips case=1 N=10 P=3
+decomp=strips P=4 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=0.000263942 t_comp=9.75e-07 t_comm=0.000262607
+PASS: strips case=1 N=10 P=4
+decomp=blocks P=1 px=1 py=1 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=2.788e-06 t_comp=1.117e-06 t_comm=9.94e-07
+PASS: blocks case=1 N=10 P=1
+decomp=blocks P=2 px=1 py=2 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=1.204e-05 t_comp=8.36e-07 t_comm=1.0603e-05
+PASS: blocks case=1 N=10 P=2
+decomp=blocks P=3 px=1 py=3 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=1.8818e-05 t_comp=7.03e-07 t_comm=1.7334e-05
+PASS: blocks case=1 N=10 P=3
+decomp=blocks P=4 px=2 py=2 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=2.7375e-05 t_comp=9.06e-07 t_comm=2.5564e-05
+PASS: blocks case=1 N=10 P=4
+decomp=blocks P=6 px=2 py=3 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=8.0221e-05 t_comp=1.248e-06 t_comm=7.8215e-05
+PASS: blocks case=1 N=10 P=6
+decomp=blocks P=8 px=2 py=4 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=0.000440422 t_comp=8.44e-07 t_comm=0.000439174
+PASS: blocks case=1 N=10 P=8
+decomp=blocks P=9 px=3 py=3 case=1 N=10 steps=10 r=0.2 t_final=0.02 t_total=0.000119703 t_comp=7.88e-07 t_comm=0.0001184
+PASS: blocks case=1 N=10 P=9
+
+===== CASE=1 N=17 =====
+decomp=serial P=1 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.798e-06 t_comp=2.798e-06 t_comm=0
+decomp=serial P=1 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.605e-06 t_comp=2.605e-06 t_comm=0
+PASS: serial regression case=1 N=17
+decomp=strips P=1 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=4.499e-06 t_comp=2.631e-06 t_comm=1.069e-06
+PASS: strips case=1 N=17 P=1
+decomp=strips P=2 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.0103e-05 t_comp=1.929e-06 t_comm=1.7105e-05
+PASS: strips case=1 N=17 P=2
+decomp=strips P=3 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.9985e-05 t_comp=1.47e-06 t_comm=2.7657e-05
+PASS: strips case=1 N=17 P=3
+decomp=strips P=4 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=7.9219e-05 t_comp=9.61e-07 t_comm=7.7629e-05
+PASS: strips case=1 N=17 P=4
+decomp=blocks P=1 px=1 py=1 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=4.016e-06 t_comp=2.128e-06 t_comm=1.209e-06
+PASS: blocks case=1 N=17 P=1
+decomp=blocks P=2 px=1 py=2 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=1.6469e-05 t_comp=1.835e-06 t_comm=1.3513e-05
+PASS: blocks case=1 N=17 P=2
+decomp=blocks P=3 px=1 py=3 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=3.5076e-05 t_comp=1.119e-06 t_comm=3.3294e-05
+PASS: blocks case=1 N=17 P=3
+decomp=blocks P=4 px=2 py=2 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.88e-05 t_comp=1.121e-06 t_comm=2.6876e-05
+PASS: blocks case=1 N=17 P=4
+decomp=blocks P=6 px=2 py=3 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=3.733e-05 t_comp=9.39e-07 t_comm=3.5611e-05
+PASS: blocks case=1 N=17 P=6
+decomp=blocks P=8 px=2 py=4 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=0.000105072 t_comp=1.098e-06 t_comm=0.000103409
+PASS: blocks case=1 N=17 P=8
+decomp=blocks P=9 px=3 py=3 case=1 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=8.1611e-05 t_comp=1.223e-06 t_comm=8.0179e-05
+PASS: blocks case=1 N=17 P=9
+
+===== CASE=2 N=8 =====
+decomp=serial P=1 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.104e-06 t_comp=1.104e-06 t_comm=0
+decomp=serial P=1 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=8.2e-07 t_comp=8.2e-07 t_comm=0
+PASS: serial regression case=2 N=8
+decomp=strips P=1 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.402e-06 t_comp=1.302e-06 t_comm=1.036e-06
+PASS: strips case=2 N=8 P=1
+decomp=strips P=2 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=8.3959e-05 t_comp=9.64e-07 t_comm=8.1827e-05
+PASS: strips case=2 N=8 P=2
+decomp=strips P=3 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.0378e-05 t_comp=8.32e-07 t_comm=2.8627e-05
+PASS: strips case=2 N=8 P=3
+decomp=strips P=4 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.6866e-05 t_comp=6.66e-07 t_comm=3.5239e-05
+PASS: strips case=2 N=8 P=4
+decomp=blocks P=1 px=1 py=1 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.374e-06 t_comp=1.144e-06 t_comm=1.352e-06
+PASS: blocks case=2 N=8 P=1
+decomp=blocks P=2 px=1 py=2 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=9.049e-06 t_comp=6.64e-07 t_comm=7.714e-06
+PASS: blocks case=2 N=8 P=2
+decomp=blocks P=3 px=1 py=3 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.7775e-05 t_comp=5.95e-07 t_comm=1.654e-05
+PASS: blocks case=2 N=8 P=3
+decomp=blocks P=4 px=2 py=2 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=2.3253e-05 t_comp=5.62e-07 t_comm=2.1895e-05
+PASS: blocks case=2 N=8 P=4
+decomp=blocks P=6 px=2 py=3 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=5.1378e-05 t_comp=1.41e-06 t_comm=4.9665e-05
+PASS: blocks case=2 N=8 P=6
+decomp=blocks P=8 px=2 py=4 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=7.9688e-05 t_comp=1.106e-06 t_comm=7.7869e-05
+PASS: blocks case=2 N=8 P=8
+decomp=blocks P=9 px=3 py=3 case=2 N=8 steps=10 r=0.2 t_final=0.03125 t_total=0.000254579 t_comp=1.042e-06 t_comm=0.000252903
+PASS: blocks case=2 N=8 P=9
+
+===== CASE=2 N=9 =====
+decomp=serial P=1 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.168e-06 t_comp=1.168e-06 t_comm=0
+decomp=serial P=1 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.154e-06 t_comp=1.154e-06 t_comm=0
+PASS: serial regression case=2 N=9
+decomp=strips P=1 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.566e-06 t_comp=1.432e-06 t_comm=1.068e-06
+PASS: strips case=2 N=9 P=1
+decomp=strips P=2 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=2.2547e-05 t_comp=1.023e-06 t_comm=2.0481e-05
+PASS: strips case=2 N=9 P=2
+decomp=strips P=3 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=2.7459e-05 t_comp=8.1e-07 t_comm=2.5762e-05
+PASS: strips case=2 N=9 P=3
+decomp=strips P=4 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.0985e-05 t_comp=5.7e-07 t_comm=2.9633e-05
+PASS: strips case=2 N=9 P=4
+decomp=blocks P=1 px=1 py=1 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=2.655e-06 t_comp=9.29e-07 t_comm=9.96e-07
+PASS: blocks case=2 N=9 P=1
+decomp=blocks P=2 px=1 py=2 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.1012e-05 t_comp=7.16e-07 t_comm=9.538e-06
+PASS: blocks case=2 N=9 P=2
+decomp=blocks P=3 px=1 py=3 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.8033e-05 t_comp=7.67e-07 t_comm=1.6476e-05
+PASS: blocks case=2 N=9 P=3
+decomp=blocks P=4 px=2 py=2 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.9964e-05 t_comp=6.4e-07 t_comm=1.8613e-05
+PASS: blocks case=2 N=9 P=4
+decomp=blocks P=6 px=2 py=3 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.1908e-05 t_comp=5.61e-07 t_comm=3.0617e-05
+PASS: blocks case=2 N=9 P=6
+decomp=blocks P=8 px=2 py=4 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=5.843e-05 t_comp=7.69e-07 t_comm=5.7128e-05
+PASS: blocks case=2 N=9 P=8
+decomp=blocks P=9 px=3 py=3 case=2 N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=8.7199e-05 t_comp=7.63e-07 t_comm=8.5549e-05
+PASS: blocks case=2 N=9 P=9
+
+===== CASE=2 N=10 =====
+decomp=serial P=1 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=1.045e-06 t_comp=1.045e-06 t_comm=0
+decomp=serial P=1 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=9.73e-07 t_comp=9.73e-07 t_comm=0
+PASS: serial regression case=2 N=10
+decomp=strips P=1 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=3.126e-06 t_comp=1.37e-06 t_comm=8.99e-07
+PASS: strips case=2 N=10 P=1
+decomp=strips P=2 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=1.9275e-05 t_comp=1.162e-06 t_comm=1.7058e-05
+PASS: strips case=2 N=10 P=2
+decomp=strips P=3 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=2.2303e-05 t_comp=6.65e-07 t_comm=2.0849e-05
+PASS: strips case=2 N=10 P=3
+decomp=strips P=4 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=2.7708e-05 t_comp=6.84e-07 t_comm=2.6444e-05
+PASS: strips case=2 N=10 P=4
+decomp=blocks P=1 px=1 py=1 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=3.954e-06 t_comp=1.505e-06 t_comm=1.394e-06
+PASS: blocks case=2 N=10 P=1
+decomp=blocks P=2 px=1 py=2 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=1.2055e-05 t_comp=8.82e-07 t_comm=1.0365e-05
+PASS: blocks case=2 N=10 P=2
+decomp=blocks P=3 px=1 py=3 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=2.24e-05 t_comp=7.98e-07 t_comm=2.0765e-05
+PASS: blocks case=2 N=10 P=3
+decomp=blocks P=4 px=2 py=2 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=2.7913e-05 t_comp=7.97e-07 t_comm=2.6412e-05
+PASS: blocks case=2 N=10 P=4
+decomp=blocks P=6 px=2 py=3 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=3.7767e-05 t_comp=6.62e-07 t_comm=3.6472e-05
+PASS: blocks case=2 N=10 P=6
+decomp=blocks P=8 px=2 py=4 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=0.000104543 t_comp=1.154e-06 t_comm=0.000102965
+PASS: blocks case=2 N=10 P=8
+decomp=blocks P=9 px=3 py=3 case=2 N=10 steps=10 r=0.2 t_final=0.02 t_total=0.000264425 t_comp=8.1e-07 t_comm=0.000263121
+PASS: blocks case=2 N=10 P=9
+
+===== CASE=2 N=17 =====
+decomp=serial P=1 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=1.999e-06 t_comp=1.999e-06 t_comm=0
+decomp=serial P=1 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.061e-06 t_comp=2.061e-06 t_comm=0
+PASS: serial regression case=2 N=17
+decomp=strips P=1 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=5.419e-06 t_comp=3.294e-06 t_comm=1.092e-06
+PASS: strips case=2 N=17 P=1
+decomp=strips P=2 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.3352e-05 t_comp=1.995e-06 t_comm=2.0519e-05
+PASS: strips case=2 N=17 P=2
+decomp=strips P=3 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=3.0479e-05 t_comp=1.064e-06 t_comm=2.8713e-05
+PASS: strips case=2 N=17 P=3
+decomp=strips P=4 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=3.0141e-05 t_comp=9.15e-07 t_comm=2.8465e-05
+PASS: strips case=2 N=17 P=4
+decomp=blocks P=1 px=1 py=1 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=5.47e-06 t_comp=3.058e-06 t_comm=1.394e-06
+PASS: blocks case=2 N=17 P=1
+decomp=blocks P=2 px=1 py=2 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=3.4977e-05 t_comp=1.308e-06 t_comm=3.2954e-05
+PASS: blocks case=2 N=17 P=2
+decomp=blocks P=3 px=1 py=3 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.5859e-05 t_comp=1.538e-06 t_comm=2.3451e-05
+PASS: blocks case=2 N=17 P=3
+decomp=blocks P=4 px=2 py=2 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.1188e-05 t_comp=1.017e-06 t_comm=1.9398e-05
+PASS: blocks case=2 N=17 P=4
+decomp=blocks P=6 px=2 py=3 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=3.5955e-05 t_comp=8.96e-07 t_comm=3.444e-05
+PASS: blocks case=2 N=17 P=6
+decomp=blocks P=8 px=2 py=4 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=0.000101661 t_comp=1.548e-06 t_comm=9.9741e-05
+PASS: blocks case=2 N=17 P=8
+decomp=blocks P=9 px=3 py=3 case=2 N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=0.000790097 t_comp=1.904e-06 t_comm=0.000787708
+PASS: blocks case=2 N=17 P=9
+
+===== CASE=V N=8 =====
+decomp=serial P=1 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.19e-06 t_comp=1.19e-06 t_comm=0 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+decomp=serial P=1 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.334e-06 t_comp=1.334e-06 t_comm=0 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: serial regression case=V N=8
+decomp=strips P=1 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.501e-06 t_comp=1.268e-06 t_comm=1.193e-06 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: strips case=V N=8 P=1
+decomp=strips P=2 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.8318e-05 t_comp=7.16e-07 t_comm=1.6855e-05 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: strips case=V N=8 P=2
+decomp=strips P=3 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=2.3106e-05 t_comp=5.77e-07 t_comm=2.1884e-05 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: strips case=V N=8 P=3
+decomp=strips P=4 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=2.5649e-05 t_comp=5.12e-07 t_comm=2.446e-05 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: strips case=V N=8 P=4
+decomp=blocks P=1 px=1 py=1 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.605e-06 t_comp=1.203e-06 t_comm=1.418e-06 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: blocks case=V N=8 P=1
+decomp=blocks P=2 px=1 py=2 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=1.3135e-05 t_comp=9.66e-07 t_comm=1.1161e-05 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: blocks case=V N=8 P=2
+decomp=blocks P=3 px=1 py=3 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=2.7534e-05 t_comp=8.64e-07 t_comm=2.5599e-05 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: blocks case=V N=8 P=3
+decomp=blocks P=4 px=2 py=2 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.4611e-05 t_comp=8.78e-07 t_comm=3.2697e-05 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: blocks case=V N=8 P=4
+decomp=blocks P=6 px=2 py=3 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=3.2782e-05 t_comp=5.3e-07 t_comm=3.1586e-05 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: blocks case=V N=8 P=6
+decomp=blocks P=8 px=2 py=4 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=0.000161726 t_comp=7.57e-07 t_comm=0.000160504 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: blocks case=V N=8 P=8
+decomp=blocks P=9 px=3 py=3 case=V N=8 steps=10 r=0.2 t_final=0.03125 t_total=7.7975e-05 t_comp=7.92e-07 t_comm=7.6718e-05 err_inf=0.00614056393672 err_l2_h=0.00307028196836
+PASS: blocks case=V N=8 P=9
+
+===== CASE=V N=9 =====
+decomp=serial P=1 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.186e-06 t_comp=1.186e-06 t_comm=0 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+decomp=serial P=1 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.182e-06 t_comp=1.182e-06 t_comm=0 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: serial regression case=V N=9
+decomp=strips P=1 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.57e-06 t_comp=1.295e-06 t_comm=1.185e-06 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: strips case=V N=9 P=1
+decomp=strips P=2 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.422e-05 t_comp=6.91e-07 t_comm=1.2782e-05 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: strips case=V N=9 P=2
+decomp=strips P=3 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=9.6277e-05 t_comp=9.51e-07 t_comm=9.4294e-05 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: strips case=V N=9 P=3
+decomp=strips P=4 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.8658e-05 t_comp=6.07e-07 t_comm=3.7237e-05 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: strips case=V N=9 P=4
+decomp=blocks P=1 px=1 py=1 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=2.904e-06 t_comp=9.6e-07 t_comm=1.254e-06 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: blocks case=V N=9 P=1
+decomp=blocks P=2 px=1 py=2 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.0832e-05 t_comp=7.87e-07 t_comm=9.321e-06 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: blocks case=V N=9 P=2
+decomp=blocks P=3 px=1 py=3 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=1.8131e-05 t_comp=6.78e-07 t_comm=1.668e-05 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: blocks case=V N=9 P=3
+decomp=blocks P=4 px=2 py=2 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.2325e-05 t_comp=6.12e-07 t_comm=3.0996e-05 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: blocks case=V N=9 P=4
+decomp=blocks P=6 px=2 py=3 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=3.7953e-05 t_comp=6.08e-07 t_comm=3.6582e-05 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: blocks case=V N=9 P=6
+decomp=blocks P=8 px=2 py=4 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=5.8224e-05 t_comp=6.98e-07 t_comm=5.681e-05 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: blocks case=V N=9 P=8
+decomp=blocks P=9 px=3 py=3 case=V N=9 steps=10 r=0.2 t_final=0.0246913580247 t_total=0.000206506 t_comp=9.54e-07 t_comm=0.000204191 err_inf=0.00421331496538 err_l2_h=0.00217215600051
+PASS: blocks case=V N=9 P=9
+
+===== CASE=V N=10 =====
+decomp=serial P=1 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=1.487e-06 t_comp=1.487e-06 t_comm=0 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+decomp=serial P=1 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=1.29e-06 t_comp=1.29e-06 t_comm=0 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: serial regression case=V N=10
+decomp=strips P=1 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=3.813e-06 t_comp=1.59e-06 t_comm=1.203e-06 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: strips case=V N=10 P=1
+decomp=strips P=2 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=2.2732e-05 t_comp=1.11e-06 t_comm=2.0592e-05 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: strips case=V N=10 P=2
+decomp=strips P=3 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=3.6753e-05 t_comp=9.86e-07 t_comm=3.4655e-05 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: strips case=V N=10 P=3
+decomp=strips P=4 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=3.8252e-05 t_comp=8.42e-07 t_comm=3.6657e-05 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: strips case=V N=10 P=4
+decomp=blocks P=1 px=1 py=1 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=3.129e-06 t_comp=1.205e-06 t_comm=1.075e-06 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: blocks case=V N=10 P=1
+decomp=blocks P=2 px=1 py=2 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=1.4258e-05 t_comp=1.147e-06 t_comm=1.2078e-05 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: blocks case=V N=10 P=2
+decomp=blocks P=3 px=1 py=3 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=1.8404e-05 t_comp=7.47e-07 t_comm=1.6911e-05 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: blocks case=V N=10 P=3
+decomp=blocks P=4 px=2 py=2 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=3.5402e-05 t_comp=1.319e-06 t_comm=3.3299e-05 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: blocks case=V N=10 P=4
+decomp=blocks P=6 px=2 py=3 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=3.5079e-05 t_comp=7.83e-07 t_comm=3.3828e-05 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: blocks case=V N=10 P=6
+decomp=blocks P=8 px=2 py=4 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=7.681e-05 t_comp=8.91e-07 t_comm=7.5228e-05 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: blocks case=V N=10 P=8
+decomp=blocks P=9 px=3 py=3 case=V N=10 steps=10 r=0.2 t_final=0.02 t_total=0.000375452 t_comp=1.281e-06 t_comm=0.00037339 err_inf=0.00311618234837 err_l2_h=0.00155809117419
+PASS: blocks case=V N=10 P=9
+
+===== CASE=V N=17 =====
+decomp=serial P=1 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=1.89e-06 t_comp=1.89e-06 t_comm=0 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+decomp=serial P=1 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.007e-06 t_comp=2.007e-06 t_comm=0 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: serial regression case=V N=17
+decomp=strips P=1 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=3.758e-06 t_comp=2.226e-06 t_comm=7.86e-07 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: strips case=V N=17 P=1
+decomp=strips P=2 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=1.8048e-05 t_comp=1.574e-06 t_comm=1.5508e-05 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: strips case=V N=17 P=2
+decomp=strips P=3 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.8575e-05 t_comp=1.583e-06 t_comm=2.6048e-05 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: strips case=V N=17 P=3
+decomp=strips P=4 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=9.2236e-05 t_comp=1.247e-06 t_comm=8.9972e-05 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: strips case=V N=17 P=4
+decomp=blocks P=1 px=1 py=1 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=5.517e-06 t_comp=3.055e-06 t_comm=1.462e-06 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: blocks case=V N=17 P=1
+decomp=blocks P=2 px=1 py=2 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=1.0247e-05 t_comp=1.294e-06 t_comm=8.249e-06 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: blocks case=V N=17 P=2
+decomp=blocks P=3 px=1 py=3 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=2.0927e-05 t_comp=1.202e-06 t_comm=1.8962e-05 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: blocks case=V N=17 P=3
+decomp=blocks P=4 px=2 py=2 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=3.8904e-05 t_comp=1.504e-06 t_comm=3.6389e-05 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: blocks case=V N=17 P=4
+decomp=blocks P=6 px=2 py=3 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=3.397e-05 t_comp=1.011e-06 t_comm=3.2503e-05 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: blocks case=V N=17 P=6
+decomp=blocks P=8 px=2 py=4 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=6.4988e-05 t_comp=1.183e-06 t_comm=6.2914e-05 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: blocks case=V N=17 P=8
+decomp=blocks P=9 px=3 py=3 case=V N=17 steps=10 r=0.2 t_final=0.00692041522491 t_total=0.000113606 t_comp=1.678e-06 t_comm=0.000111622 err_inf=0.000473762416163 err_l2_h=0.000238915200735
+PASS: blocks case=V N=17 P=9
+
+====================================
+SERIAL REGRESSION: 12/12
+STRIP REGRESSION:  48/48
+BLOCK CORRECTNESS: 84/84
+TOTAL PASSED:      144/144
+====================================
