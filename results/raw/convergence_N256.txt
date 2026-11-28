@@ -1,0 +1,1 @@
+decomp=serial P=1 case=V N=256 steps=16384 r=0.2 t_final=0.05 t_total=0.549352956 t_comp=0.549352956 t_comm=0 err_inf=6.46314472103e-06 err_l2_h=3.23157236442e-06
