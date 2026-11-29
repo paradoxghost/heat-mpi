@@ -1,0 +1,24 @@
+===== GENERATE SERIAL REFERENCE =====
+Serial reference SHA256: 83e4785c4873d3812d2dc5782fe266115fc1ec7dcc2a5d3d2d9a5ab67c7facaa
+
+===== SHARED MEMORY CORRECTNESS =====
+PASS [1/18] P=4 slot strips blocking: BITWISE IDENTICAL
+PASS [2/18] P=4 slot strips nonblocking: BITWISE IDENTICAL
+PASS [3/18] P=4 slot strips overlap: BITWISE IDENTICAL
+PASS [4/18] P=4 slot blocks blocking: BITWISE IDENTICAL
+PASS [5/18] P=4 slot blocks nonblocking: BITWISE IDENTICAL
+PASS [6/18] P=4 slot blocks overlap: BITWISE IDENTICAL
+PASS [7/18] P=4 node strips blocking: BITWISE IDENTICAL
+PASS [8/18] P=4 node strips nonblocking: BITWISE IDENTICAL
+PASS [9/18] P=4 node strips overlap: BITWISE IDENTICAL
+PASS [10/18] P=4 node blocks blocking: BITWISE IDENTICAL
+PASS [11/18] P=4 node blocks nonblocking: BITWISE IDENTICAL
+PASS [12/18] P=4 node blocks overlap: BITWISE IDENTICAL
+PASS [13/18] P=10 slot strips blocking: BITWISE IDENTICAL
+PASS [14/18] P=10 slot strips nonblocking: BITWISE IDENTICAL
+PASS [15/18] P=10 slot strips overlap: BITWISE IDENTICAL
+PASS [16/18] P=10 slot blocks blocking: BITWISE IDENTICAL
+PASS [17/18] P=10 slot blocks nonblocking: BITWISE IDENTICAL
+PASS [18/18] P=10 slot blocks overlap: BITWISE IDENTICAL
+
+SHARED MEMORY CORRECTNESS: 18/18 PASS

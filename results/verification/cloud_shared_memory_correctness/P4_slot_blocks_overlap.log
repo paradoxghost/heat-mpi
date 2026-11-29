@@ -1,0 +1,226 @@
+ Data for JOB [42142,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: heat-master	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 3 Bound: N/A
+
+ =============================================================
+ Data for JOB [42142,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: heat-master	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 3 Bound: N/A
+
+ =============================================================
+ Data for JOB [42142,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: heat-master	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [42142,1] App: 0 Process rank: 3 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:BENCH_RANK=0 BENCH_HOST=heat-master
+[1,1]<stdout>:BENCH_RANK=1 BENCH_HOST=heat-master
+[1,2]<stdout>:BENCH_RANK=2 BENCH_HOST=heat-master
+[1,3]<stdout>:BENCH_RANK=3 BENCH_HOST=heat-master
+[1,1]<stderr>:[heat-master:19998] mca: base: components_register: registering framework btl components
+[1,1]<stderr>:[heat-master:19998] mca: base: components_register: found loaded component vader
+[1,1]<stderr>:[heat-master:19998] mca: base: components_register: component vader register function successful
+[1,1]<stderr>:[heat-master:19998] mca: base: components_register: found loaded component self
+[1,1]<stderr>:[heat-master:19998] mca: base: components_register: component self register function successful
+[1,1]<stderr>:[heat-master:19998] mca: base: components_register: found loaded component tcp
+[1,1]<stderr>:[heat-master:19998] mca: base: components_register: component tcp register function successful
+[1,1]<stderr>:[heat-master:19998] mca: base: components_open: opening btl components
+[1,1]<stderr>:[heat-master:19998] mca: base: components_open: found loaded component vader
+[1,1]<stderr>:[heat-master:19998] mca: base: components_open: component vader open function successful
+[1,1]<stderr>:[heat-master:19998] mca: base: components_open: found loaded component self
+[1,1]<stderr>:[heat-master:19998] mca: base: components_open: component self open function successful
+[1,1]<stderr>:[heat-master:19998] mca: base: components_open: found loaded component tcp
+[1,1]<stderr>:[heat-master:19998] mca: base: components_open: component tcp open function successful
+[1,1]<stderr>:[heat-master:19998] select: initializing btl component vader
+[1,1]<stderr>:[heat-master:19998] select: init of component vader returned success
+[1,1]<stderr>:[heat-master:19998] select: initializing btl component self
+[1,1]<stderr>:[heat-master:19998] select: init of component self returned success
+[1,1]<stderr>:[heat-master:19998] select: initializing btl component tcp
+[1,1]<stderr>:[heat-master:19998] btl: tcp: Using interface: tailscale0 
+[1,1]<stderr>:[heat-master:19998] btl:tcp: Attempting to bind to AF_INET port 1024
+[1,1]<stderr>:[heat-master:19998] btl:tcp: Successfully bound to AF_INET port 1024
+[1,1]<stderr>:[heat-master:19998] btl:tcp: my listening v4 socket is 0.0.0.0:1024
+[1,1]<stderr>:[heat-master:19998] btl:tcp: Attempting to bind to AF_INET6 port 1024
+[1,1]<stderr>:[heat-master:19998] btl:tcp: Successfully bound to AF_INET6 port 1024
+[1,1]<stderr>:[heat-master:19998] btl:tcp: my listening v6 socket port is 1024
+[1,1]<stderr>:[heat-master:19998] btl:tcp: examining interface tailscale0
+[1,1]<stderr>:[heat-master:19998] btl:tcp: using ipv4 interface tailscale0
+[1,1]<stderr>:[heat-master:19998] btl:tcp: examining interface tailscale0
+[1,1]<stderr>:[heat-master:19998] btl:tcp: using ipv6 interface tailscale0
+[1,1]<stderr>:[heat-master:19998] select: init of component tcp returned success
+[1,0]<stderr>:[heat-master:19997] mca: base: components_register: registering framework btl components
+[1,0]<stderr>:[heat-master:19997] mca: base: components_register: found loaded component vader
+[1,0]<stderr>:[heat-master:19997] mca: base: components_register: component vader register function successful
+[1,0]<stderr>:[heat-master:19997] mca: base: components_register: found loaded component self
+[1,0]<stderr>:[heat-master:19997] mca: base: components_register: component self register function successful
+[1,0]<stderr>:[heat-master:19997] mca: base: components_register: found loaded component tcp
+[1,0]<stderr>:[heat-master:19997] mca: base: components_register: component tcp register function successful
+[1,0]<stderr>:[heat-master:19997] mca: base: components_open: opening btl components
+[1,0]<stderr>:[heat-master:19997] mca: base: components_open: found loaded component vader
+[1,0]<stderr>:[heat-master:19997] mca: base: components_open: component vader open function successful
+[1,0]<stderr>:[heat-master:19997] mca: base: components_open: found loaded component self
+[1,0]<stderr>:[heat-master:19997] mca: base: components_open: component self open function successful
+[1,0]<stderr>:[heat-master:19997] mca: base: components_open: found loaded component tcp
+[1,0]<stderr>:[heat-master:19997] mca: base: components_open: component tcp open function successful
+[1,0]<stderr>:[heat-master:19997] select: initializing btl component vader
+[1,0]<stderr>:[heat-master:19997] select: init of component vader returned success
+[1,0]<stderr>:[heat-master:19997] select: initializing btl component self
+[1,0]<stderr>:[heat-master:19997] select: init of component self returned success
+[1,0]<stderr>:[heat-master:19997] select: initializing btl component tcp
+[1,0]<stderr>:[heat-master:19997] btl: tcp: Using interface: tailscale0 
+[1,0]<stderr>:[heat-master:19997] btl:tcp: Attempting to bind to AF_INET port 1024
+[1,0]<stderr>:[heat-master:19997] btl:tcp: Attempting to bind to AF_INET port 1025
+[1,0]<stderr>:[heat-master:19997] btl:tcp: Successfully bound to AF_INET port 1025
+[1,0]<stderr>:[heat-master:19997] btl:tcp: my listening v4 socket is 0.0.0.0:1025
+[1,0]<stderr>:[heat-master:19997] btl:tcp: Attempting to bind to AF_INET6 port 1024
+[1,0]<stderr>:[heat-master:19997] btl:tcp: Attempting to bind to AF_INET6 port 1025
+[1,0]<stderr>:[heat-master:19997] btl:tcp: Successfully bound to AF_INET6 port 1025
+[1,0]<stderr>:[heat-master:19997] btl:tcp: my listening v6 socket port is 1025
+[1,0]<stderr>:[heat-master:19997] btl:tcp: examining interface tailscale0
+[1,0]<stderr>:[heat-master:19997] btl:tcp: using ipv4 interface tailscale0
+[1,0]<stderr>:[heat-master:19997] btl:tcp: examining interface tailscale0
+[1,0]<stderr>:[heat-master:19997] btl:tcp: using ipv6 interface tailscale0
+[1,0]<stderr>:[heat-master:19997] select: init of component tcp returned success
+[1,3]<stderr>:[heat-master:20002] mca: base: components_register: registering framework btl components
+[1,3]<stderr>:[heat-master:20002] mca: base: components_register: found loaded component vader
+[1,3]<stderr>:[heat-master:20002] mca: base: components_register: component vader register function successful
+[1,3]<stderr>:[heat-master:20002] mca: base: components_register: found loaded component self
+[1,3]<stderr>:[heat-master:20002] mca: base: components_register: component self register function successful
+[1,3]<stderr>:[heat-master:20002] mca: base: components_register: found loaded component tcp
+[1,3]<stderr>:[heat-master:20002] mca: base: components_register: component tcp register function successful
+[1,3]<stderr>:[heat-master:20002] mca: base: components_open: opening btl components
+[1,3]<stderr>:[heat-master:20002] mca: base: components_open: found loaded component vader
+[1,3]<stderr>:[heat-master:20002] mca: base: components_open: component vader open function successful
+[1,3]<stderr>:[heat-master:20002] mca: base: components_open: found loaded component self
+[1,3]<stderr>:[heat-master:20002] mca: base: components_open: component self open function successful
+[1,3]<stderr>:[heat-master:20002] mca: base: components_open: found loaded component tcp
+[1,3]<stderr>:[heat-master:20002] mca: base: components_open: component tcp open function successful
+[1,3]<stderr>:[heat-master:20002] select: initializing btl component vader
+[1,3]<stderr>:[heat-master:20002] select: init of component vader returned success
+[1,3]<stderr>:[heat-master:20002] select: initializing btl component self
+[1,3]<stderr>:[heat-master:20002] select: init of component self returned success
+[1,3]<stderr>:[heat-master:20002] select: initializing btl component tcp
+[1,3]<stderr>:[heat-master:20002] btl: tcp: Using interface: tailscale0 
+[1,3]<stderr>:[heat-master:20002] btl:tcp: Attempting to bind to AF_INET port 1024
+[1,3]<stderr>:[heat-master:20002] btl:tcp: Attempting to bind to AF_INET port 1025
+[1,3]<stderr>:[heat-master:20002] btl:tcp: Attempting to bind to AF_INET port 1026
+[1,3]<stderr>:[heat-master:20002] btl:tcp: Successfully bound to AF_INET port 1026
+[1,3]<stderr>:[heat-master:20002] btl:tcp: my listening v4 socket is 0.0.0.0:1026
+[1,3]<stderr>:[heat-master:20002] btl:tcp: Attempting to bind to AF_INET6 port 1024
+[1,2]<stderr>:[heat-master:20000] mca: base: components_register: registering framework btl components
+[1,2]<stderr>:[heat-master:20000] mca: base: components_register: found loaded component vader
+[1,3]<stderr>:[heat-master:20002] btl:tcp: Attempting to bind to AF_INET6 port 1025
+[1,3]<stderr>:[heat-master:20002] btl:tcp: Attempting to bind to AF_INET6 port 1026
+[1,3]<stderr>:[heat-master:20002] btl:tcp: Successfully bound to AF_INET6 port 1026
+[1,3]<stderr>:[heat-master:20002] btl:tcp: my listening v6 socket port is 1026
+[1,3]<stderr>:[heat-master:20002] btl:tcp: examining interface tailscale0
+[1,3]<stderr>:[heat-master:20002] btl:tcp: using ipv4 interface tailscale0
+[1,3]<stderr>:[heat-master:20002] btl:tcp: examining interface tailscale0
+[1,3]<stderr>:[heat-master:20002] btl:tcp: using ipv6 interface tailscale0
+[1,3]<stderr>:[heat-master:20002] select: init of component tcp returned success
+[1,2]<stderr>:[heat-master:20000] mca: base: components_register: component vader register function successful
+[1,2]<stderr>:[heat-master:20000] mca: base: components_register: found loaded component self
+[1,2]<stderr>:[heat-master:20000] mca: base: components_register: component self register function successful
+[1,2]<stderr>:[heat-master:20000] mca: base: components_register: found loaded component tcp
+[1,2]<stderr>:[heat-master:20000] mca: base: components_register: component tcp register function successful
+[1,2]<stderr>:[heat-master:20000] mca: base: components_open: opening btl components
+[1,2]<stderr>:[heat-master:20000] mca: base: components_open: found loaded component vader
+[1,2]<stderr>:[heat-master:20000] mca: base: components_open: component vader open function successful
+[1,2]<stderr>:[heat-master:20000] mca: base: components_open: found loaded component self
+[1,2]<stderr>:[heat-master:20000] mca: base: components_open: component self open function successful
+[1,2]<stderr>:[heat-master:20000] mca: base: components_open: found loaded component tcp
+[1,2]<stderr>:[heat-master:20000] mca: base: components_open: component tcp open function successful
+[1,2]<stderr>:[heat-master:20000] select: initializing btl component vader
+[1,2]<stderr>:[heat-master:20000] select: init of component vader returned success
+[1,2]<stderr>:[heat-master:20000] select: initializing btl component self
+[1,2]<stderr>:[heat-master:20000] select: init of component self returned success
+[1,2]<stderr>:[heat-master:20000] select: initializing btl component tcp
+[1,2]<stderr>:[heat-master:20000] btl: tcp: Using interface: tailscale0 
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Attempting to bind to AF_INET port 1024
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Attempting to bind to AF_INET port 1025
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Attempting to bind to AF_INET port 1026
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Attempting to bind to AF_INET port 1027
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Successfully bound to AF_INET port 1027
+[1,2]<stderr>:[heat-master:20000] btl:tcp: my listening v4 socket is 0.0.0.0:1027
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Attempting to bind to AF_INET6 port 1024
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Attempting to bind to AF_INET6 port 1025
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Attempting to bind to AF_INET6 port 1026
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Attempting to bind to AF_INET6 port 1027
+[1,2]<stderr>:[heat-master:20000] btl:tcp: Successfully bound to AF_INET6 port 1027
+[1,2]<stderr>:[heat-master:20000] btl:tcp: my listening v6 socket port is 1027
+[1,2]<stderr>:[heat-master:20000] btl:tcp: examining interface tailscale0
+[1,2]<stderr>:[heat-master:20000] btl:tcp: using ipv4 interface tailscale0
+[1,2]<stderr>:[heat-master:20000] btl:tcp: examining interface tailscale0
+[1,2]<stderr>:[heat-master:20000] btl:tcp: using ipv6 interface tailscale0
+[1,2]<stderr>:[heat-master:20000] select: init of component tcp returned success
+[1,2]<stderr>:[heat-master:20000] mca: bml: Using vader btl for send to [[42142,1],0] on node (null)
+[1,1]<stderr>:[heat-master:19998] mca: bml: Using vader btl for send to [[42142,1],0] on node (null)
+[1,1]<stderr>:[heat-master:19998] mca: bml: Using vader btl for send to [[42142,1],2] on node (null)
+[1,1]<stderr>:[heat-master:19998] mca: bml: Using vader btl for send to [[42142,1],3] on node (null)
+[1,1]<stderr>:[heat-master:19998] mca: bml: Using self btl for send to [[42142,1],1] on node heat-master
+[1,2]<stderr>:[heat-master:20000] mca: bml: Using vader btl for send to [[42142,1],1] on node (null)
+[1,2]<stderr>:[heat-master:20000] mca: bml: Using vader btl for send to [[42142,1],3] on node (null)
+[1,2]<stderr>:[heat-master:20000] mca: bml: Using self btl for send to [[42142,1],2] on node heat-master
+[1,1]<stderr>:[heat-master:19998] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,1]<stderr>:[heat-master:19998] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,1]<stderr>:[heat-master:19998] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,3]<stderr>:[heat-master:20002] mca: bml: Using vader btl for send to [[42142,1],0] on node (null)
+[1,3]<stderr>:[heat-master:20002] mca: bml: Using vader btl for send to [[42142,1],1] on node (null)
+[1,3]<stderr>:[heat-master:20002] mca: bml: Using vader btl for send to [[42142,1],2] on node (null)
+[1,3]<stderr>:[heat-master:20002] mca: bml: Using self btl for send to [[42142,1],3] on node heat-master
+[1,0]<stderr>:[heat-master:19997] mca: bml: Using vader btl for send to [[42142,1],1] on node (null)
+[1,0]<stderr>:[heat-master:19997] mca: bml: Using vader btl for send to [[42142,1],2] on node (null)
+[1,0]<stderr>:[heat-master:19997] mca: bml: Using vader btl for send to [[42142,1],3] on node (null)
+[1,0]<stderr>:[heat-master:19997] mca: bml: Using self btl for send to [[42142,1],0] on node heat-master
+[1,2]<stderr>:[heat-master:20000] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,2]<stderr>:[heat-master:20000] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,3]<stderr>:[heat-master:20002] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,0]<stderr>:[heat-master:19997] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,3]<stderr>:[heat-master:20002] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,2]<stderr>:[heat-master:20000] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,3]<stderr>:[heat-master:20002] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,0]<stderr>:[heat-master:19997] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,0]<stderr>:[heat-master:19997] btl:tcp: path from 100.125.107.110 to 100.125.107.110: IPV4 PUBLIC SAME NETWORK
+[1,0]<stdout>:decomp=blocks halo=overlap P=4 px=2 py=2 case=2 N=64 steps=10 r=0.24 t_final=0.0005859375 t_total=0.000102857 t_comp=2.381e-05 t_comm=7.9793e-05 slowest_rank=1 t_comp_slowest=2.0598e-05 t_comm_slowest=7.9793e-05 gathered=1
+[1,1]<stderr>:[heat-master:19998] mca: base: close: component vader closed
+[1,1]<stderr>:[heat-master:19998] mca: base: close: unloading component vader
+[1,1]<stderr>:[heat-master:19998] mca: base: close: component self closed
+[1,1]<stderr>:[heat-master:19998] mca: base: close: unloading component self
+[1,2]<stderr>:[heat-master:20000] mca: base: close: component vader closed
+[1,2]<stderr>:[heat-master:20000] mca: base: close: unloading component vader
+[1,0]<stderr>:[heat-master:19997] mca: base: close: component vader closed
+[1,0]<stderr>:[heat-master:19997] mca: base: close: unloading component vader
+[1,2]<stderr>:[heat-master:20000] mca: base: close: component self closed
+[1,2]<stderr>:[heat-master:20000] mca: base: close: unloading component self
+[1,0]<stderr>:[heat-master:19997] mca: base: close: component self closed
+[1,0]<stderr>:[heat-master:19997] mca: base: close: unloading component self
+[1,1]<stderr>:[heat-master:19998] mca: base: close: component tcp closed
+[1,1]<stderr>:[heat-master:19998] mca: base: close: unloading component tcp
+[1,2]<stderr>:[heat-master:20000] mca: base: close: component tcp closed
+[1,2]<stderr>:[heat-master:20000] mca: base: close: unloading component tcp
+[1,0]<stderr>:[heat-master:19997] mca: base: close: component tcp closed
+[1,0]<stderr>:[heat-master:19997] mca: base: close: unloading component tcp
+[1,3]<stderr>:[heat-master:20002] mca: base: close: component vader closed
+[1,3]<stderr>:[heat-master:20002] mca: base: close: unloading component vader
+[1,3]<stderr>:[heat-master:20002] mca: base: close: component self closed
+[1,3]<stderr>:[heat-master:20002] mca: base: close: unloading component self
+[1,3]<stderr>:[heat-master:20002] mca: base: close: component tcp closed
+[1,3]<stderr>:[heat-master:20002] mca: base: close: unloading component tcp
