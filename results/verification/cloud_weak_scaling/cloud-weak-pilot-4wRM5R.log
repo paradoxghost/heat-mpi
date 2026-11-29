@@ -1,0 +1,20 @@
+scripts/predict_performance_cloud.py: OK
+hosts.cloud: OK
+results/raw/cloud_network_20261129T134852588384Z/network_model.csv: OK
+results/raw/cloud_serial_master_20261129T140144167638Z/summary.csv: OK
+results/raw/cloud_serial_worker1_20261129T140635407277Z/summary.csv: OK
+results/raw/cloud_serial_worker2_20261129T141107505954Z/summary.csv: OK
+ALL BASELINE EXECUTABLES VERIFIED
+RUN N=2049 P=4 placement=node decomp=strips rep=1
+PASS [1/4] runtime=2.417438s comm=43.58% saved=1/48
+RUN N=2049 P=4 placement=node decomp=blocks rep=1
+PASS [2/4] runtime=2.872861s comm=51.24% saved=2/48
+RUN N=2049 P=4 placement=slot decomp=strips rep=1
+PASS [3/4] runtime=2.033104s comm=9.16% saved=3/48
+RUN N=2049 P=4 placement=slot decomp=blocks rep=1
+PASS [4/4] runtime=2.009526s comm=15.17% saved=4/48
+
+===== CLOUD WEAK SCALING SUMMARY =====
+SELECTED BATCH: 4/4
+TOTAL SAVED: 4/48
+Results directory: /home/kassisvito/heat-mpi/results/raw/cloud_weak_scaling_500steps

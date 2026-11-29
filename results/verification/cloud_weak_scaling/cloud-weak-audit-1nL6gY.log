@@ -1,0 +1,30 @@
+Unique measurements: 48/48
+Execution log cross-checks: 48/48
+Configuration groups: 16/16
+Rank placement and topology: PASS
+Workload distribution: PASS
+Numerical parameters and timings: PASS
+No grid gathering: PASS
+Measurements per P: {1: 12, 4: 12, 8: 12, 10: 12}
+Partial logs: 0
+
+===== WEAK SCALING STATISTICS =====
+P,N,placement,decomp,median_s,weak_efficiency_pct,spread_pct,median_comm_pct
+1,1025,node,blocks,1.097110,100.00,18.67,0.04
+1,1025,node,strips,1.211129,100.00,13.72,0.04
+1,1025,slot,blocks,1.177353,100.00,10.87,0.05
+1,1025,slot,strips,1.369453,100.00,16.40,0.03
+4,2049,node,blocks,2.872861,38.19,18.04,51.24
+4,2049,node,strips,2.481363,48.81,11.03,34.77
+4,2049,slot,blocks,2.197426,53.58,17.52,17.29
+4,2049,slot,strips,2.153232,63.60,14.82,10.25
+8,2897,node,blocks,4.049993,27.09,8.45,53.69
+8,2897,node,strips,3.828432,31.64,4.19,42.13
+8,2897,slot,blocks,3.372051,34.92,9.10,46.30
+8,2897,slot,strips,3.541685,38.67,8.42,42.36
+10,3239,node,blocks,4.309172,25.46,12.38,53.98
+10,3239,node,strips,4.160139,29.11,7.79,47.71
+10,3239,slot,blocks,3.701778,31.81,48.99,51.06
+10,3239,slot,strips,3.650421,37.51,45.49,44.55
+
+CLOUD WEAK SCALING DATASET: 48/48 PASS
