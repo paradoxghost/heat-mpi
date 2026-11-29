@@ -1,0 +1,1 @@
+decomp=blocks P=8 px=2 py=4 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=5.504205309 t_comp=3.829619856 t_comm=3.394658953 slowest_rank=0 t_comp_slowest=3.480017598 t_comm_slowest=2.023750726 gathered=0

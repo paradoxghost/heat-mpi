@@ -1,0 +1,1 @@
+decomp=strips P=8 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=5.4813017 t_comp=4.248052229 t_comm=3.151093308 slowest_rank=3 t_comp_slowest=3.812718909 t_comm_slowest=1.667932603 gathered=0

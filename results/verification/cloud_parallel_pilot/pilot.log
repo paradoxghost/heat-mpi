@@ -1,0 +1,31 @@
+Sun Nov 29 14:57:04 UTC 2026
+d465369879df1ca9bb7b7864b27669b31b1127e4
+33ac882fbc028282c4a79a661754dd20a086deef0fa19ab9cb29fc85615f31f5  /home/kassisvito/heat-mpi-cloud-builds/baseline-build/heat
+23a21eed4989c256dd2235473c71c10590f32a8d580e2842c09c1145c0580108  /home/kassisvito/heat-mpi/hosts.cloud
+===== RANK PLACEMENT: slot =====
+0,heat-master
+1,heat-master
+2,heat-master
+3,heat-master
+4,heat-worker-1
+5,heat-worker-1
+6,heat-worker-2
+7,heat-worker-2
+===== strips / slot =====
+decomp=strips P=8 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=5.4813017 t_comp=4.248052229 t_comm=3.151093308 slowest_rank=3 t_comp_slowest=3.812718909 t_comm_slowest=1.667932603 gathered=0
+===== blocks / slot =====
+decomp=blocks P=8 px=2 py=4 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=5.3246021 t_comp=3.801406603 t_comm=3.199086091 slowest_rank=4 t_comp_slowest=3.510413777 t_comm_slowest=1.813801047 gathered=0
+===== RANK PLACEMENT: node =====
+0,heat-master
+1,heat-worker-1
+2,heat-worker-2
+3,heat-master
+4,heat-worker-1
+5,heat-worker-2
+6,heat-master
+7,heat-master
+===== strips / node =====
+decomp=strips P=8 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=6.145241484 t_comp=4.552562663 t_comm=3.740234242 slowest_rank=4 t_comp_slowest=3.779241871 t_comm_slowest=2.365521882 gathered=0
+===== blocks / node =====
+decomp=blocks P=8 px=2 py=4 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=5.504205309 t_comp=3.829619856 t_comm=3.394658953 slowest_rank=0 t_comp_slowest=3.480017598 t_comm_slowest=2.023750726 gathered=0
+PARALLEL PILOT: COMPLETE
