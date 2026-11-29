@@ -1,0 +1,7 @@
+architecture,scope,configurations,median_nonblocking_gain,median_overlap_gain,overlap_beats_blocking,overlap_fastest,overlap_all_faster_than_blocking
+original,local,4,1.0059605385555137,1.0639110546838162,4,4,1
+original,distributed,8,1.8513832893316873,2.312588436765192,8,8,8
+original,all,12,1.6240518866626652,2.0944673520991715,12,12,9
+cloud,local,4,0.9965712425619087,1.0377061098004308,3,2,1
+cloud,distributed,8,1.0830284179819771,1.1509395952045236,8,7,6
+cloud,all,12,1.0600499138899886,1.1204054710846396,11,9,7

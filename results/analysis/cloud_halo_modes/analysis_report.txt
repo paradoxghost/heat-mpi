@@ -1,0 +1,43 @@
+MATCHED HALO ANALYSIS: 216 runs, 36 matched mode groups, 12 base configurations
+Case 2; 500 steps; r=0.24; three repetitions per mode.
+Gains are ratios of medians; range separation is descriptive, not significance.
+Exposed MPI includes posting/waiting and is not bytes or pure network time.
+Hardware and network both changed; do not infer network-only causal effects.
+Historical component medians need not sum; breakdown uses one median-runtime rank.
+No MPI executions; input data unchanged.
+
+SCOPE SUMMARY
+{'architecture': 'original', 'scope': 'local', 'configurations': 4, 'median_nonblocking_gain': 1.0059605385555137, 'median_overlap_gain': 1.0639110546838162, 'overlap_beats_blocking': 4, 'overlap_fastest': 4, 'overlap_all_faster_than_blocking': 1}
+{'architecture': 'original', 'scope': 'distributed', 'configurations': 8, 'median_nonblocking_gain': 1.8513832893316873, 'median_overlap_gain': 2.312588436765192, 'overlap_beats_blocking': 8, 'overlap_fastest': 8, 'overlap_all_faster_than_blocking': 8}
+{'architecture': 'original', 'scope': 'all', 'configurations': 12, 'median_nonblocking_gain': 1.6240518866626652, 'median_overlap_gain': 2.0944673520991715, 'overlap_beats_blocking': 12, 'overlap_fastest': 12, 'overlap_all_faster_than_blocking': 9}
+{'architecture': 'cloud', 'scope': 'local', 'configurations': 4, 'median_nonblocking_gain': 0.9965712425619087, 'median_overlap_gain': 1.0377061098004308, 'overlap_beats_blocking': 3, 'overlap_fastest': 2, 'overlap_all_faster_than_blocking': 1}
+{'architecture': 'cloud', 'scope': 'distributed', 'configurations': 8, 'median_nonblocking_gain': 1.0830284179819771, 'median_overlap_gain': 1.1509395952045236, 'overlap_beats_blocking': 8, 'overlap_fastest': 7, 'overlap_all_faster_than_blocking': 6}
+{'architecture': 'cloud', 'scope': 'all', 'configurations': 12, 'median_nonblocking_gain': 1.0600499138899886, 'median_overlap_gain': 1.1204054710846396, 'overlap_beats_blocking': 11, 'overlap_fastest': 9, 'overlap_all_faster_than_blocking': 7}
+
+MATCHED OPTIMIZATION AND COMBINED GAINS
+(2048, 4, 'slot', 'strips') original overlap=1.005521x cloud overlap=0.884156x blocking architecture=0.524808x overlap architecture=0.461465x combined=0.464013x
+(2048, 4, 'slot', 'blocks') original overlap=1.090146x cloud overlap=1.011811x blocking architecture=0.469640x overlap architecture=0.435893x combined=0.475187x
+(2048, 4, 'node', 'strips') original overlap=2.057914x cloud overlap=1.512104x blocking architecture=12.432085x overlap architecture=9.134786x combined=18.798605x
+(2048, 4, 'node', 'blocks') original overlap=4.000777x cloud overlap=1.658156x blocking architecture=19.099368x overlap architecture=7.915898x combined=31.669740x
+(8192, 4, 'slot', 'strips') original overlap=1.037676x cloud overlap=1.063601x blocking architecture=0.629450x overlap architecture=0.645176x combined=0.669484x
+(8192, 4, 'slot', 'blocks') original overlap=1.182733x cloud overlap=1.082654x blocking architecture=0.634399x overlap architecture=0.580719x combined=0.686835x
+(8192, 4, 'node', 'strips') original overlap=2.131021x cloud overlap=1.130665x blocking architecture=3.828675x overlap architecture=2.031398x combined=4.328950x
+(8192, 4, 'node', 'blocks') original overlap=10.188595x cloud overlap=1.224374x blocking architecture=7.307521x overlap architecture=0.878152x combined=8.947135x
+(8192, 8, 'node', 'blocks') original overlap=10.715079x cloud overlap=1.126950x blocking architecture=8.920676x overlap architecture=0.938225x combined=10.053156x
+(8192, 8, 'slot', 'blocks') original overlap=2.319075x cloud overlap=1.113861x blocking architecture=1.954725x overlap architecture=0.938862x combined=2.177292x
+(8192, 10, 'slot', 'strips') original overlap=2.003757x cloud overlap=1.100836x blocking architecture=5.282638x overlap architecture=2.902206x combined=5.815316x
+(8192, 10, 'slot', 'blocks') original overlap=2.306102x cloud overlap=1.171214x blocking architecture=2.297454x overlap architecture=1.166822x combined=2.690810x
+
+BEST CONFIGURATIONS
+original (2048, 4, 'slot', 'blocks') overlap 1.167781882s
+original (8192, 10, 'slot', 'blocks') overlap 16.008258523s
+cloud (2048, 4, 'node', 'strips') overlap 1.629048563s
+cloud (8192, 10, 'slot', 'blocks') overlap 13.719539444s
+original maximum overlap gain=10.715079x (8192, 8, 'node', 'blocks')
+cloud maximum overlap gain=1.658156x (2048, 4, 'node', 'blocks')
+Maximum combined gain=31.669740x (2048, 4, 'node', 'blocks')
+
+ARCHITECTURE WINS BY MODE
+blocking: cloud faster 8/12; original faster 4/12; median gain=3.063065x
+nonblocking: cloud faster 8/12; original faster 4/12; median gain=1.398634x
+overlap: cloud faster 5/12; original faster 7/12; median gain=0.938544x
