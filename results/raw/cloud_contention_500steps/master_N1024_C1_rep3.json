@@ -1,0 +1,57 @@
+{
+  "host": "master",
+  "hostname": "heat-master",
+  "N": 1024,
+  "concurrency": 1,
+  "repetition": 3,
+  "command": [
+    "/home/kassisvito/heat-mpi-cloud-builds/baseline-build/heat",
+    "--case",
+    "2",
+    "--N",
+    "1024",
+    "--r",
+    "0.24",
+    "--steps",
+    "500",
+    "--decomp",
+    "serial"
+  ],
+  "binary_sha256": "33ac882fbc028282c4a79a661754dd20a086deef0fa19ab9cb29fc85615f31f5",
+  "affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cpu_before": [
+    1412402,
+    0,
+    184750,
+    4497656,
+    3515,
+    0,
+    24359,
+    51002
+  ],
+  "cpu_after": [
+    1412486,
+    0,
+    184752,
+    4497904,
+    3515,
+    0,
+    24359,
+    51002
+  ],
+  "meminfo": "MemTotal:       16369236 kB\nMemFree:        14695768 kB\nMemAvailable:   15636112 kB\nBuffers:           58400 kB\nCached:          1124236 kB\nSwapCached:            0 kB\nActive:           838048 kB\nInactive:         535156 kB\nActive(anon):     200332 kB\nInactive(anon):        0 kB\nActive(file):     637716 kB\nInactive(file):   535156 kB\nUnevictable:       27256 kB\nMlocked:           27256 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:              4844 kB\nWriteback:             0 kB\nAnonPages:        217932 kB\nMapped:           339576 kB\nShmem:              1080 kB\nKReclaimable:      41200 kB\nSlab:             110060 kB\nSReclaimable:      41200 kB\nSUnreclaim:        68860 kB\nKernelStack:        3616 kB\nPageTables:         5944 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     8184616 kB\nCommitted_AS:    1271656 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       12224 kB\nVmallocChunk:          0 kB\nPercpu:             2416 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:     63488 kB\nFilePmdMapped:         0 kB\nCmaTotal:              0 kB\nCmaFree:         1476608 kB\nUnaccepted:            0 kB\nBalloon:               0 kB\nGPUActive:             0 kB\nGPUReclaim:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       86788 kB\nDirectMap2M:     4104192 kB\nDirectMap1G:    14680064 kB\n",
+  "jobs": [
+    {
+      "job": 0,
+      "start_ns": 15553811521110,
+      "end_ns": 15554649453725,
+      "output": "decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.816058663 t_comp=0.816058663 t_comm=0\n",
+      "t_total": 0.816058663
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+SKIP master_N1024_C1_rep1.json
+RUN ('master', 1024, 2, 1)
+PASS 3/48 batches; 7/102 jobs; median=1.037704s
+SKIP master_N1024_C4_rep1.json
+RUN ('master', 1024, 4, 2)
+PASS 4/48 batches; 11/102 jobs; median=1.517655s
+RUN ('master', 1024, 2, 2)
+PASS 5/48 batches; 13/102 jobs; median=0.895144s
+RUN ('master', 1024, 1, 2)
+PASS 6/48 batches; 14/102 jobs; median=0.850543s
+RUN ('master', 1024, 1, 3)
+PASS 7/48 batches; 15/102 jobs; median=0.816059s
+RUN ('master', 1024, 2, 3)
+PASS 8/48 batches; 17/102 jobs; median=0.897805s
+RUN ('master', 1024, 4, 3)
+PASS 9/48 batches; 21/102 jobs; median=1.464372s
+RUN ('master', 4096, 1, 1)
+PASS 10/48 batches; 22/102 jobs; median=15.414698s
+RUN ('master', 4096, 2, 1)
+PASS 11/48 batches; 24/102 jobs; median=15.760020s
+RUN ('master', 4096, 4, 1)
+PASS 12/48 batches; 28/102 jobs; median=25.373816s
+RUN ('master', 4096, 4, 2)
+PASS 13/48 batches; 32/102 jobs; median=29.897549s
+RUN ('master', 4096, 2, 2)
+PASS 14/48 batches; 34/102 jobs; median=16.330462s
+RUN ('master', 4096, 1, 2)
+PASS 15/48 batches; 35/102 jobs; median=15.613727s
+RUN ('master', 4096, 1, 3)
+PASS 16/48 batches; 36/102 jobs; median=15.967731s
+RUN ('master', 4096, 2, 3)
+PASS 17/48 batches; 38/102 jobs; median=16.031790s
+RUN ('master', 4096, 4, 3)
+PASS 18/48 batches; 42/102 jobs; median=25.281876s
+RUN ('worker1', 1024, 1, 1)
+PASS 19/48 batches; 43/102 jobs; median=1.056435s
+RUN ('worker1', 1024, 2, 1)
+PASS 20/48 batches; 45/102 jobs; median=1.730908s
+RUN ('worker1', 1024, 2, 2)
+PASS 21/48 batches; 47/102 jobs; median=1.496166s
+RUN ('worker1', 1024, 1, 2)
+PASS 22/48 batches; 48/102 jobs; median=0.883921s
+RUN ('worker1', 1024, 1, 3)
+PASS 23/48 batches; 49/102 jobs; median=0.877163s
+RUN ('worker1', 1024, 2, 3)
+PASS 24/48 batches; 51/102 jobs; median=1.430720s
+RUN ('worker1', 4096, 1, 1)
+PASS 25/48 batches; 52/102 jobs; median=16.655143s
+RUN ('worker1', 4096, 2, 1)
+PASS 26/48 batches; 54/102 jobs; median=24.746708s
+RUN ('worker1', 4096, 2, 2)
+PASS 27/48 batches; 56/102 jobs; median=25.206846s
+RUN ('worker1', 4096, 1, 2)
+PASS 28/48 batches; 57/102 jobs; median=17.086689s
+RUN ('worker1', 4096, 1, 3)
+PASS 29/48 batches; 58/102 jobs; median=16.036567s
+RUN ('worker1', 4096, 2, 3)
+PASS 30/48 batches; 60/102 jobs; median=30.329509s
+RUN ('worker2', 1024, 1, 1)
+PASS 31/48 batches; 61/102 jobs; median=0.935000s
+RUN ('worker2', 1024, 2, 1)
+PASS 32/48 batches; 63/102 jobs; median=0.925030s
+RUN ('worker2', 1024, 4, 1)
+PASS 33/48 batches; 67/102 jobs; median=1.517766s
+RUN ('worker2', 1024, 4, 2)
+PASS 34/48 batches; 71/102 jobs; median=1.527595s
+RUN ('worker2', 1024, 2, 2)
+PASS 35/48 batches; 73/102 jobs; median=0.905033s
+RUN ('worker2', 1024, 1, 2)
+PASS 36/48 batches; 74/102 jobs; median=0.881708s
+RUN ('worker2', 1024, 1, 3)
+PASS 37/48 batches; 75/102 jobs; median=0.913694s
+RUN ('worker2', 1024, 2, 3)
+PASS 38/48 batches; 77/102 jobs; median=0.937190s
+RUN ('worker2', 1024, 4, 3)
+PASS 39/48 batches; 81/102 jobs; median=1.539896s
+RUN ('worker2', 4096, 1, 1)
+PASS 40/48 batches; 82/102 jobs; median=14.966894s
+RUN ('worker2', 4096, 2, 1)
+PASS 41/48 batches; 84/102 jobs; median=15.487235s
+RUN ('worker2', 4096, 4, 1)
+PASS 42/48 batches; 88/102 jobs; median=24.834515s
+RUN ('worker2', 4096, 4, 2)
+PASS 43/48 batches; 92/102 jobs; median=24.538291s
+RUN ('worker2', 4096, 2, 2)
+PASS 44/48 batches; 94/102 jobs; median=15.251856s
+RUN ('worker2', 4096, 1, 2)
+PASS 45/48 batches; 95/102 jobs; median=15.268765s
+RUN ('worker2', 4096, 1, 3)
+PASS 46/48 batches; 96/102 jobs; median=15.128234s
+RUN ('worker2', 4096, 2, 3)
+PASS 47/48 batches; 98/102 jobs; median=15.358647s
+RUN ('worker2', 4096, 4, 3)
+PASS 48/48 batches; 102/102 jobs; median=24.771009s
+TOTAL SAVED: 48/48 batches, 102/102 jobs
+CLOUD CONTENTION BENCHMARK: PASS

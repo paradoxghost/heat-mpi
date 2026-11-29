@@ -1,0 +1,6 @@
+RUN ('master', 1024, 1, 1)
+PASS 1/48 batches; 1/102 jobs; median=0.850584s
+RUN ('master', 1024, 4, 1)
+PASS 2/48 batches; 5/102 jobs; median=1.497658s
+TOTAL SAVED: 2/48 batches, 5/102 jobs
+CLOUD CONTENTION BENCHMARK: PASS

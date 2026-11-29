@@ -1,0 +1,78 @@
+{
+  "host": "master",
+  "hostname": "heat-master",
+  "N": 1024,
+  "concurrency": 4,
+  "repetition": 1,
+  "command": [
+    "/home/kassisvito/heat-mpi-cloud-builds/baseline-build/heat",
+    "--case",
+    "2",
+    "--N",
+    "1024",
+    "--r",
+    "0.24",
+    "--steps",
+    "500",
+    "--decomp",
+    "serial"
+  ],
+  "binary_sha256": "33ac882fbc028282c4a79a661754dd20a086deef0fa19ab9cb29fc85615f31f5",
+  "affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cpu_before": [
+    1410530,
+    0,
+    184614,
+    4467381,
+    3514,
+    0,
+    24303,
+    50985
+  ],
+  "cpu_after": [
+    1411128,
+    0,
+    184627,
+    4467396,
+    3514,
+    0,
+    24304,
+    50987
+  ],
+  "meminfo": "MemTotal:       16369236 kB\nMemFree:        14695992 kB\nMemAvailable:   15636012 kB\nBuffers:           58396 kB\nCached:          1123912 kB\nSwapCached:            0 kB\nActive:           837992 kB\nInactive:         534960 kB\nActive(anon):     200404 kB\nInactive(anon):        0 kB\nActive(file):     637588 kB\nInactive(file):   534960 kB\nUnevictable:       27256 kB\nMlocked:           27256 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:              2664 kB\nWriteback:           192 kB\nAnonPages:        218008 kB\nMapped:           339484 kB\nShmem:              1080 kB\nKReclaimable:      41196 kB\nSlab:             110056 kB\nSReclaimable:      41196 kB\nSUnreclaim:        68860 kB\nKernelStack:        3680 kB\nPageTables:         5944 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     8184616 kB\nCommitted_AS:    1271864 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       12320 kB\nVmallocChunk:          0 kB\nPercpu:             2416 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:     63488 kB\nFilePmdMapped:         0 kB\nCmaTotal:              0 kB\nCmaFree:         1476608 kB\nUnaccepted:            0 kB\nBalloon:               0 kB\nGPUActive:             0 kB\nGPUReclaim:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       86788 kB\nDirectMap2M:     4104192 kB\nDirectMap1G:    14680064 kB\n",
+  "jobs": [
+    {
+      "job": 0,
+      "start_ns": 15472139716930,
+      "end_ns": 15473643188448,
+      "output": "decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=1.468843736 t_comp=1.468843736 t_comm=0\n",
+      "t_total": 1.468843736
+    },
+    {
+      "job": 1,
+      "start_ns": 15472140464507,
+      "end_ns": 15473662788316,
+      "output": "decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=1.488203088 t_comp=1.488203088 t_comm=0\n",
+      "t_total": 1.488203088
+    },
+    {
+      "job": 2,
+      "start_ns": 15472139653752,
+      "end_ns": 15473681576311,
+      "output": "decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=1.507113709 t_comp=1.507113709 t_comm=0\n",
+      "t_total": 1.507113709
+    },
+    {
+      "job": 3,
+      "start_ns": 15472139402581,
+      "end_ns": 15473712250160,
+      "output": "decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=1.538894746 t_comp=1.538894746 t_comm=0\n",
+      "t_total": 1.538894746
+    }
+  ]
+}

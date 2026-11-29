@@ -1,0 +1,34 @@
+Experimental provenance: PASS
+Unique batch configurations: 48/48
+Independent job log cross-checks: 102/102
+Batch CSV cross-checks: 48/48
+Three-repetition groups: 16/16
+Concurrent subprocess intervals: PASS
+Numerical parameters and timing: PASS
+Aggregate throughput calculations: PASS
+VM CPU counter calculations: PASS
+No partial batch records: PASS
+
+===== CONTENTION STATISTICS =====
+host,N,concurrency,median_job_s,contention_factor,spread_pct,aggregate_Mupdates_s,throughput_gain,throughput_efficiency_pct,median_steal_pct
+master,1024,1,0.850543,1.000000,4.06,599.541,1.0000,100.00,0.0000
+master,1024,2,0.897805,1.055567,15.88,1111.074,1.8532,92.66,0.2653
+master,1024,4,1.497658,1.760827,3.56,1330.744,2.2196,55.49,0.1656
+master,4096,1,15.613727,1.000000,3.54,527.473,1.0000,100.00,0.0482
+master,4096,2,16.031790,1.026775,3.56,1027.021,1.9471,97.35,0.0918
+master,4096,4,25.373816,1.625097,18.19,1277.380,2.4217,60.54,0.1619
+worker1,1024,1,0.883921,1.000000,20.28,577.039,1.0000,100.00,0.0000
+worker1,1024,2,1.496166,1.692646,20.06,683.767,1.1850,59.25,0.0000
+worker1,4096,1,16.655143,1.000000,6.31,493.281,1.0000,100.00,0.0888
+worker1,4096,2,25.206846,1.513457,22.15,650.391,1.3185,65.92,0.1135
+worker2,1024,1,0.913694,1.000000,5.83,560.302,1.0000,100.00,0.0000
+worker2,1024,2,0.925030,1.012407,3.48,1055.951,1.8846,94.23,0.0000
+worker2,1024,4,1.527595,1.671889,1.45,1329.073,2.3721,59.30,0.0000
+worker2,4096,1,15.128234,1.000000,2.00,544.849,1.0000,100.00,0.0328
+worker2,4096,2,15.358647,1.015231,1.53,1068.844,1.9617,98.09,0.0632
+worker2,4096,4,24.771009,1.637403,1.20,1326.452,2.4345,60.86,0.1398
+
+Largest contention configuration: ('master', 1024, 4)
+Largest contention factor: 1.760827x
+
+CLOUD CONTENTION DATASET: 48/48 BATCHES, 102/102 JOBS PASS
