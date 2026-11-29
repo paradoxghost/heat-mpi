@@ -461,40 +461,105 @@ inline int run_blocks(const Options& o) {
 
         const double begin = MPI_Wtime();
 
-        for (long long step = 0; step < steps; ++step) {
-            // Exchange ghost rows and columns.
-            double start = MPI_Wtime();
+        if (o.halo == "blocking") {
+            for (long long step = 0; step < steps; ++step) {
+                // Exchange ghost rows and columns.
+                double start = MPI_Wtime();
 
-            exchange_block_halos(
-                current, b, column_type
-            );
+                exchange_block_halos(
+                    current, b, column_type
+                );
 
-            t_comm += MPI_Wtime() - start;
+                t_comm += MPI_Wtime() - start;
 
-            // Update locally owned interior nodes.
-            start = MPI_Wtime();
+                // Update locally owned interior nodes.
+                start = MPI_Wtime();
 
-            for (int j = 1; j <= b.ny; ++j) {
-                for (int i = 1; i <= b.nx; ++i) {
-                    const std::size_t k =
-                        block_index(i, j, b);
+                for (int j = 1; j <= b.ny; ++j) {
+                    for (int i = 1; i <= b.nx; ++i) {
+                        const std::size_t k =
+                            block_index(i, j, b);
 
-                    // Preserve the serial operation order.
-                    const double neighbors =
-                        current[k - 1] +
-                        current[k + 1] +
-                        current[k - width] +
-                        current[k + width];
+                        // Preserve the serial operation order.
+                        const double neighbors =
+                            current[k - 1] +
+                            current[k + 1] +
+                            current[k - width] +
+                            current[k + width];
 
-                    next[k] =
-                        (1.0 - 4.0 * r) * current[k]
-                        + r * neighbors;
+                        next[k] =
+                            (1.0 - 4.0 * r) * current[k]
+                            + r * neighbors;
+                    }
                 }
+
+                current.swap(next);
+
+                t_comp += MPI_Wtime() - start;
             }
+        } else {
+            const bool overlap = o.halo == "overlap";
+            auto update_rectangle = [&](int x0, int x1, int y0, int y1) {
+                for (int j = y0; j <= y1; ++j) {
+                    for (int i = x0; i <= x1; ++i) {
+                        const std::size_t k = block_index(i, j, b);
+                        const double neighbors =
+                            current[k - 1] + current[k + 1] +
+                            current[k - width] + current[k + width];
+                        next[k] = (1.0 - 4.0 * r) * current[k]
+                                  + r * neighbors;
+                    }
+                }
+            };
 
-            current.swap(next);
+            for (long long step = 0; step < steps; ++step) {
+                MPI_Request requests[8];
+                double start = MPI_Wtime();
 
-            t_comp += MPI_Wtime() - start;
+                // Receive into disjoint ghost faces, excluding corners.
+                MPI_Irecv(current.data() + block_index(1, 0, b),
+                          b.nx, MPI_DOUBLE, b.south, 20, b.cart, &requests[0]);
+                MPI_Irecv(current.data() + block_index(1, b.ny + 1, b),
+                          b.nx, MPI_DOUBLE, b.north, 21, b.cart, &requests[1]);
+                MPI_Irecv(current.data() + block_index(0, 1, b),
+                          1, column_type, b.west, 22, b.cart, &requests[2]);
+                MPI_Irecv(current.data() + block_index(b.nx + 1, 1, b),
+                          1, column_type, b.east, 23, b.cart, &requests[3]);
+
+                MPI_Isend(current.data() + block_index(1, b.ny, b),
+                          b.nx, MPI_DOUBLE, b.north, 20, b.cart, &requests[4]);
+                MPI_Isend(current.data() + block_index(1, 1, b),
+                          b.nx, MPI_DOUBLE, b.south, 21, b.cart, &requests[5]);
+                MPI_Isend(current.data() + block_index(b.nx, 1, b),
+                          1, column_type, b.east, 22, b.cart, &requests[6]);
+                MPI_Isend(current.data() + block_index(1, 1, b),
+                          1, column_type, b.west, 23, b.cart, &requests[7]);
+                t_comm += MPI_Wtime() - start;
+
+                if (overlap) {
+                    start = MPI_Wtime();
+                    update_rectangle(2, b.nx - 1, 2, b.ny - 1);
+                    t_comp += MPI_Wtime() - start;
+                }
+
+                start = MPI_Wtime();
+                MPI_Waitall(8, requests, MPI_STATUSES_IGNORE);
+                t_comm += MPI_Wtime() - start;
+
+                start = MPI_Wtime();
+                if (overlap && b.nx > 2 && b.ny > 2) {
+                    // Disjoint boundary pieces; corners are updated once.
+                    update_rectangle(1, b.nx, 1, 1);
+                    update_rectangle(1, b.nx, b.ny, b.ny);
+                    update_rectangle(1, 1, 2, b.ny - 1);
+                    update_rectangle(b.nx, b.nx, 2, b.ny - 1);
+                } else {
+                    // Thin blocks have no independent interior rectangle.
+                    update_rectangle(1, b.nx, 1, b.ny);
+                }
+                current.swap(next);
+                t_comp += MPI_Wtime() - start;
+            }
         }
 
         const double t_total = MPI_Wtime() - begin;
@@ -590,6 +655,7 @@ inline int run_blocks(const Options& o) {
 
             std::cout << std::setprecision(12)
                       << "decomp=blocks"
+                      << " halo=" << o.halo
                       << " P=" << b.P
                       << " px=" << b.px
                       << " py=" << b.py

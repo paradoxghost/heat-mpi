@@ -139,54 +139,108 @@ inline int run_strips(const Options& o) {
     MPI_Barrier(MPI_COMM_WORLD);
     double start = MPI_Wtime();
 
-    for (long long step = 0; step < steps; ++step) {
+    if (o.halo == "blocking") {
+        for (long long step = 0; step < steps; ++step) {
 
-        double t0 = MPI_Wtime();
+            double t0 = MPI_Wtime();
 
-        // Exchange 1:
-        // Send top owned row upward;
-        // receive the bottom ghost row.
-        MPI_Sendrecv(
-            current.data() + index(0, local_rows),
-            width, MPI_DOUBLE, above, 10,
-            current.data() + index(0, 0),
-            width, MPI_DOUBLE, below, 10,
-            MPI_COMM_WORLD, MPI_STATUS_IGNORE
-        );
+            // Exchange 1:
+            // Send top owned row upward;
+            // receive the bottom ghost row.
+            MPI_Sendrecv(
+                current.data() + index(0, local_rows),
+                width, MPI_DOUBLE, above, 10,
+                current.data() + index(0, 0),
+                width, MPI_DOUBLE, below, 10,
+                MPI_COMM_WORLD, MPI_STATUS_IGNORE
+            );
 
-        // Exchange 2:
-        // Send bottom owned row downward;
-        // receive the top ghost row.
-        MPI_Sendrecv(
-            current.data() + index(0, 1),
-            width, MPI_DOUBLE, below, 11,
-            current.data() + index(0, local_rows + 1),
-            width, MPI_DOUBLE, above, 11,
-            MPI_COMM_WORLD, MPI_STATUS_IGNORE
-        );
+            // Exchange 2:
+            // Send bottom owned row downward;
+            // receive the top ghost row.
+            MPI_Sendrecv(
+                current.data() + index(0, 1),
+                width, MPI_DOUBLE, below, 11,
+                current.data() + index(0, local_rows + 1),
+                width, MPI_DOUBLE, above, 11,
+                MPI_COMM_WORLD, MPI_STATUS_IGNORE
+            );
 
-        local_comm += MPI_Wtime() - t0;
+            local_comm += MPI_Wtime() - t0;
 
-        // Calculate only locally owned interior nodes.
-        t0 = MPI_Wtime();
+            // Calculate only locally owned interior nodes.
+            t0 = MPI_Wtime();
 
-        for (int j = 1; j <= local_rows; ++j) {
-            for (int i = 1; i < N; ++i) {
-                std::size_t k = index(i, j);
+            for (int j = 1; j <= local_rows; ++j) {
+                for (int i = 1; i < N; ++i) {
+                    std::size_t k = index(i, j);
 
-                // Same arithmetic order as serial solver.
-                const double neighbors =
-                    current[k - 1] + current[k + 1] +
-                    current[k - width] + current[k + width];
+                    // Same arithmetic order as serial solver.
+                    const double neighbors =
+                        current[k - 1] + current[k + 1] +
+                        current[k - width] + current[k + width];
 
-                next[k] =
-                    (1.0 - 4.0 * r) * current[k]
-                    + r * neighbors;
+                    next[k] =
+                        (1.0 - 4.0 * r) * current[k]
+                        + r * neighbors;
+                }
             }
-        }
 
-        local_comp += MPI_Wtime() - t0;
-        current.swap(next);
+            local_comp += MPI_Wtime() - t0;
+            current.swap(next);
+        }
+    } else {
+        const bool overlap = o.halo == "overlap";
+        auto update_rows = [&](int first, int last) {
+            for (int j = first; j <= last; ++j) {
+                for (int i = 1; i < N; ++i) {
+                    const std::size_t k = index(i, j);
+                    const double neighbors =
+                        current[k - 1] + current[k + 1] +
+                        current[k - width] + current[k + width];
+                    next[k] = (1.0 - 4.0 * r) * current[k]
+                              + r * neighbors;
+                }
+            }
+        };
+
+        for (long long step = 0; step < steps; ++step) {
+            MPI_Request requests[4];
+            double t0 = MPI_Wtime();
+
+            // Post receives first, then sends, with the original tags.
+            MPI_Irecv(current.data() + index(0, 0), width, MPI_DOUBLE,
+                      below, 10, MPI_COMM_WORLD, &requests[0]);
+            MPI_Irecv(current.data() + index(0, local_rows + 1), width,
+                      MPI_DOUBLE, above, 11, MPI_COMM_WORLD, &requests[1]);
+            MPI_Isend(current.data() + index(0, local_rows), width,
+                      MPI_DOUBLE, above, 10, MPI_COMM_WORLD, &requests[2]);
+            MPI_Isend(current.data() + index(0, 1), width, MPI_DOUBLE,
+                      below, 11, MPI_COMM_WORLD, &requests[3]);
+            local_comm += MPI_Wtime() - t0;
+
+            if (overlap) {
+                t0 = MPI_Wtime();
+                // No reads from receive buffers; write only into next.
+                update_rows(2, local_rows - 1);
+                local_comp += MPI_Wtime() - t0;
+            }
+
+            t0 = MPI_Wtime();
+            MPI_Waitall(4, requests, MPI_STATUSES_IGNORE);
+            local_comm += MPI_Wtime() - t0;
+
+            t0 = MPI_Wtime();
+            if (overlap) {
+                update_rows(1, 1);
+                if (local_rows > 1)
+                    update_rows(local_rows, local_rows);
+            } else {
+                update_rows(1, local_rows);
+            }
+            local_comp += MPI_Wtime() - t0;
+            current.swap(next);
+        }
     }
 
     double local_total = MPI_Wtime() - start;
@@ -286,6 +340,7 @@ inline int run_strips(const Options& o) {
 
         std::cout << std::setprecision(12)
                   << "decomp=strips"
+                  << " halo=" << o.halo
                   << " P=" << P
                   << " case=" << o.problem
                   << " N=" << N

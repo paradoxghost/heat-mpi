@@ -12,6 +12,7 @@
 
 struct Options {
     std::string problem, decomp = "serial", out;
+    std::string halo = "blocking";
     int N = -1;
     double r = -1.0, T = -1.0;
     long long steps = 0;
@@ -60,6 +61,7 @@ Options parse_args(int argc, char** argv) {
         }
         else if (key == "--out") o.out = value;
         else if (key == "--decomp") o.decomp = value;
+        else if (key == "--halo") o.halo = value;
         else throw std::runtime_error("Unknown option: " + key);
     }
 
@@ -87,6 +89,13 @@ Options parse_args(int argc, char** argv) {
         throw std::runtime_error(
             "--decomp must be serial, strips or blocks"
         );
+
+    if (o.halo != "blocking" && o.halo != "nonblocking" &&
+        o.halo != "overlap")
+        throw std::runtime_error("--halo must be blocking, nonblocking or overlap");
+
+    if (o.decomp == "serial" && o.halo != "blocking")
+        throw std::runtime_error("Nonblocking halo modes require strips or blocks");
 
     return o;
 }
