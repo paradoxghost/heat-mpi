@@ -24,7 +24,31 @@ This README describes the complete experimental snapshot at `f4034780c77686b129b
 | Worker 1 | Frankfurt GCP e2-standard-2, 2 vCPUs | Same worker | 2 | 8 GB |
 | Worker 2 | Frankfurt GCP e2-standard-4, 4 vCPUs | Same worker | 4 | 16 GB |
 
-The cloud nodes ran Ubuntu 24.04.5 LTS. The original laptop has a reported RTX 4070 laptop GPU (8 GB); no GPU was used for the recorded solver experiments. The cloud experiments used CPUs. Hardware memory bandwidth has not been established by the archived campaigns; network bandwidth and stencil throughput are not interchangeable with DRAM bandwidth.
+The cloud nodes ran Ubuntu 24.04.5 LTS. The original laptop has a reported RTX 4070 laptop GPU (8 GB); no GPU was used for the recorded solver experiments. The cloud experiments used CPUs. A supplementary STREAM v5.10 campaign characterizes sustainable CPU memory bandwidth independently of the frozen MPI experiments. Network bandwidth, stencil throughput and DRAM bandwidth are distinct quantities.
+
+### Measured CPU memory bandwidth
+
+The supplementary campaign comprises 33 validated executions across 11 node/thread configurations, producing 132 bandwidth measurements. Each configuration was repeated three times; the separate pilot is excluded.
+
+| Node | Threads | Copy (GB/s) | Triad (GB/s) | Estimated N=8192 step time |
+| --- | ---: | ---: | ---: | ---: |
+| Vito | 4 | 41.60 | 38.35 | 25.81 ms |
+| Cloud master | 4 | 19.44 | 20.81 | 55.23 ms |
+| Worker 1 | 2 | 10.70 | 12.50 | 100.34 ms |
+| Worker 2 | 4 | 21.16 | 24.64 | 50.73 ms |
+
+The step-time estimates use an optimistic memory-traffic assumption of 16 bytes per interior update and the measured median Copy bandwidth. They are not guaranteed execution-time bounds.
+
+The cloud master and worker 2 exhibit diminishing bandwidth gains beyond two threads, consistent with the earlier resource contention observations without establishing a unique causal mechanism.
+
+![Measured memory bandwidth](results/analysis/memory_bandwidth/plots/bandwidth_by_node.png)
+
+![Memory bandwidth thread scaling](results/analysis/memory_bandwidth/plots/bandwidth_thread_scaling.png)
+
+See the [complete memory bandwidth analysis](results/analysis/memory_bandwidth/README.md), [bandwidth summary](results/analysis/memory_bandwidth/bandwidth_summary.csv), and [step-time predictions](results/analysis/memory_bandwidth/memory_step_predictions.csv).
+
+This supplementary campaign does not alter the 1,956 frozen network and solver observations at `f403478`. No GPU memory bandwidth measurement was performed.
+
 
 Each launcher has four configured MPI slots and the workers provide two and four, for ten slots total. Open MPI 4.1.6, GCC 13.3.0, CMake 3.28.3 and Python 3.12.3 were recorded in the experimental environment. Machines communicate through Tailscale using passwordless SSH and TCP. The original control explicitly uses `tcp,self`, including for ranks on the same host; the separate transport study compares it with `vader,tcp,self` under `ob1`.
 
