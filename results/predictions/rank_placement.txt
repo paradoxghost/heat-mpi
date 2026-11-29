@@ -1,0 +1,150 @@
+
+placement=node P=1
+[1,0]<stdout>:Vito
+
+placement=node P=2
+[1,0]<stdout>:Vito
+[1,1]<stdout>:heat-worker-1
+
+placement=node P=3
+[1,0]<stdout>:Vito
+[1,2]<stdout>:heat-worker-2
+[1,1]<stdout>:heat-worker-1
+
+placement=node P=4
+[1,0]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,2]<stdout>:heat-worker-2
+[1,1]<stdout>:heat-worker-1
+
+placement=node P=5
+[1,0]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,2]<stdout>:heat-worker-2
+[1,1]<stdout>:heat-worker-1
+[1,4]<stdout>:heat-worker-1
+
+placement=node P=6
+[1,0]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,2]<stdout>:heat-worker-2
+[1,5]<stdout>:heat-worker-2
+[1,1]<stdout>:heat-worker-1
+[1,4]<stdout>:heat-worker-1
+
+placement=node P=7
+[1,0]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,6]<stdout>:Vito
+[1,1]<stdout>:heat-worker-1
+[1,2]<stdout>:heat-worker-2
+[1,4]<stdout>:heat-worker-1
+[1,5]<stdout>:heat-worker-2
+
+placement=node P=8
+[1,0]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,6]<stdout>:Vito
+[1,7]<stdout>:Vito
+[1,2]<stdout>:heat-worker-2
+[1,5]<stdout>:heat-worker-2
+[1,1]<stdout>:heat-worker-1
+[1,4]<stdout>:heat-worker-1
+
+placement=node P=9
+[1,6]<stdout>:Vito
+[1,0]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,8]<stdout>:Vito
+[1,2]<stdout>:heat-worker-2
+[1,5]<stdout>:heat-worker-2
+[1,7]<stdout>:heat-worker-2
+[1,1]<stdout>:heat-worker-1
+[1,4]<stdout>:heat-worker-1
+
+placement=node P=10
+[1,0]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,6]<stdout>:Vito
+[1,8]<stdout>:Vito
+[1,1]<stdout>:heat-worker-1
+[1,4]<stdout>:heat-worker-1
+[1,5]<stdout>:heat-worker-2
+[1,7]<stdout>:heat-worker-2
+[1,2]<stdout>:heat-worker-2
+[1,9]<stdout>:heat-worker-2
+
+placement=slot P=1
+[1,0]<stdout>:Vito
+
+placement=slot P=2
+[1,0]<stdout>:Vito
+[1,1]<stdout>:Vito
+
+placement=slot P=3
+[1,1]<stdout>:Vito
+[1,0]<stdout>:Vito
+[1,2]<stdout>:Vito
+
+placement=slot P=4
+[1,0]<stdout>:Vito
+[1,1]<stdout>:Vito
+[1,2]<stdout>:Vito
+[1,3]<stdout>:Vito
+
+placement=slot P=5
+[1,0]<stdout>:Vito
+[1,1]<stdout>:Vito
+[1,2]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,4]<stdout>:heat-worker-1
+
+placement=slot P=6
+[1,1]<stdout>:Vito
+[1,2]<stdout>:Vito
+[1,0]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,4]<stdout>:heat-worker-1
+[1,5]<stdout>:heat-worker-1
+
+placement=slot P=7
+[1,0]<stdout>:Vito
+[1,1]<stdout>:Vito
+[1,2]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,6]<stdout>:heat-worker-2
+[1,4]<stdout>:heat-worker-1
+[1,5]<stdout>:heat-worker-1
+
+placement=slot P=8
+[1,2]<stdout>:Vito
+[1,0]<stdout>:Vito
+[1,1]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,6]<stdout>:heat-worker-2
+[1,7]<stdout>:heat-worker-2
+[1,4]<stdout>:heat-worker-1
+[1,5]<stdout>:heat-worker-1
+
+placement=slot P=9
+[1,0]<stdout>:Vito
+[1,1]<stdout>:Vito
+[1,2]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,6]<stdout>:heat-worker-2
+[1,7]<stdout>:heat-worker-2
+[1,8]<stdout>:heat-worker-2
+[1,4]<stdout>:heat-worker-1
+[1,5]<stdout>:heat-worker-1
+
+placement=slot P=10
+[1,0]<stdout>:Vito
+[1,1]<stdout>:Vito
+[1,2]<stdout>:Vito
+[1,3]<stdout>:Vito
+[1,4]<stdout>:heat-worker-1
+[1,5]<stdout>:heat-worker-1
+[1,6]<stdout>:heat-worker-2
+[1,7]<stdout>:heat-worker-2
+[1,8]<stdout>:heat-worker-2
+[1,9]<stdout>:heat-worker-2
