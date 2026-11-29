@@ -1,0 +1,78 @@
+MATCHED STRONG SCALING: 48 groups / 144 runs per architecture
+Original 360 raw runs validated; only P=1,4,8,10 compared.
+Case 2, 500 steps, r=0.24; ranges are descriptive, not confidence intervals.
+Speedup uses each architecture own master serial reference.
+Gain > 1 means cloud is faster; hardware and network changed together.
+MPI communication includes waiting; rank interfaces are logical edges, not packets.
+Median runtime repetition supplies all additive timing components.
+
+ARCHITECTURE GAIN BY N
+   N  count  median    min     max  cloud_faster  original_faster
+ 512     16 22.0276 0.2732 53.2748            10                6
+2048     16 11.7209 0.4897 22.6168            10                6
+8192     16  3.1328 0.4772 11.1381            10                6
+
+BEST CONFIGURATIONS (matched P only; local/distributed separate)
+architecture    N  distributed  P placement decomp  median_seconds  speedup  efficiency  spread_percent
+       cloud  512        False  4      slot blocks          0.1727   0.9947      0.2487         33.7133
+       cloud  512         True  4      node strips          0.7073   0.2429      0.0607          7.2519
+       cloud 2048        False  4      slot strips          1.9519   2.1114      0.5279         19.0795
+       cloud 2048         True 10      slot strips          1.9256   2.1403      0.2140          2.1409
+       cloud 8192        False  4      slot blocks         33.0632   2.1257      0.5314          5.0967
+       cloud 8192         True 10      slot blocks         15.0206   4.6790      0.4679          1.3862
+    original  512        False  4      slot blocks          0.0478   1.4910      0.3727         32.9483
+    original  512         True  8      slot strips         28.7450   0.0025      0.0003          3.8858
+    original 2048        False  4      slot blocks          1.1350   1.9399      0.4850         11.6598
+    original 2048         True 10      slot blocks         29.4958   0.0746      0.0075          4.1420
+    original 8192        False  4      slot blocks         18.9286   1.9181      0.4795          2.1638
+    original 8192         True 10      slot blocks         35.8667   1.0123      0.1012          1.8915
+
+MODEL ERROR (matched groups)
+architecture    N  distributed  groups  mean_abs_error_pct  median_abs_error_pct  max_abs_error_pct  mean_signed_error_pct
+       cloud  512        False       6             29.5306               14.7510            71.6551               -29.5306
+       cloud  512         True      10             55.0683               58.3343            73.2346               -55.0683
+       cloud 2048        False       6             22.5296               14.2709            52.4151               -22.5296
+       cloud 2048         True      10             50.2357               55.6107            63.7017               -50.2357
+       cloud 8192        False       6             19.7973                8.6295            46.7523               -19.7973
+       cloud 8192         True      10             46.0587               49.3628            60.5356               -46.0587
+    original  512        False       6             34.8223               41.1454            58.2600               -34.8223
+    original  512         True      10              1.2638                1.4017             2.5558                 0.1084
+    original 2048        False       6             21.5622                8.4991            56.4298               -19.7206
+    original 2048         True      10              1.3999                1.0398             3.3229                 1.2367
+    original 8192        False       6             21.8641                8.6321            58.9028               -20.9997
+    original 8192         True      10             47.8757               58.3146            62.4076               -46.5770
+
+P=4 AND P=10 LARGE GRID DETAILS
+architecture  P placement decomp  median_seconds  median_run_comp  median_run_comm  median_run_comm_percent                                                                rank_mapping  cross_machine_interfaces
+    original  4      node blocks        182.8680          17.9525         164.9149                  90.1825                                               master;worker1;worker2;master                         4
+    original 10      node blocks        178.5117          12.4265         166.0843                  93.0383 master;worker1;worker2;master;worker1;worker2;master;worker2;master;worker2                        10
+    original  4      node strips        106.3689          17.6566          88.7115                  83.3998                                               master;worker1;worker2;master                         3
+    original 10      node strips         99.5452          10.6620          88.8827                  89.2888 master;worker1;worker2;master;worker1;worker2;master;worker2;master;worker2                         9
+    original  4      slot blocks         18.9286          18.3649           0.5631                   2.9749                                                 master;master;master;master                         0
+    original 10      slot blocks         35.8667          11.8610          24.0048                  66.9278 master;master;master;master;worker1;worker1;worker2;worker2;worker2;worker2                         4
+    original  4      slot strips         22.1270          21.3825           0.7440                   3.3626                                                 master;master;master;master                         0
+    original 10      slot strips         92.6817          14.2487          78.4322                  84.6254 master;master;master;master;worker1;worker1;worker2;worker2;worker2;worker2                         2
+       cloud  4      node blocks         22.4994          20.1555           2.3434                  10.4155                                               master;worker1;worker2;master                         4
+       cloud 10      node blocks         16.0271          12.5032           3.5232                  21.9829 master;worker1;worker2;master;worker1;worker2;master;worker2;master;worker2                        10
+       cloud  4      node strips         24.7408          21.2577           3.4824                  14.0756                                               master;worker1;worker2;master                         3
+       cloud 10      node strips         19.7546          10.8346           8.9193                  45.1505 master;worker1;worker2;master;worker1;worker2;master;worker2;master;worker2                         9
+       cloud  4      slot blocks         33.0632          31.5600           1.5026                   4.5445                                                 master;master;master;master                         0
+       cloud 10      slot blocks         15.0206          12.2478           2.7721                  18.4552 master;master;master;master;worker1;worker1;worker2;worker2;worker2;worker2                         4
+       cloud  4      slot strips         33.0714          30.8911           2.1798                   6.5911                                                 master;master;master;master                         0
+       cloud 10      slot strips         16.1630          11.6598           4.5026                  27.8573 master;master;master;master;worker1;worker1;worker2;worker2;worker2;worker2                         2
+
+LARGEST CLOUD GAINS
+  N  P placement decomp  median_seconds_original  median_seconds_cloud  architecture_gain
+512  4      node blocks                  58.6808                1.1015            53.2748
+512  4      node strips                  29.5223                0.7073            41.7386
+512  8      node blocks                  57.5452                1.6792            34.2688
+512 10      node blocks                  58.8782                1.8372            32.0477
+512  8      slot strips                  28.7450                1.0095            28.4741
+
+SMALLEST CLOUD GAINS / REGRESSIONS
+   N  P placement decomp  median_seconds_original  median_seconds_cloud  architecture_gain
+ 512  4      slot strips                   0.0552                0.2019             0.2732
+ 512  4      slot blocks                   0.0478                0.1727             0.2767
+ 512  1      node blocks                   0.0754                0.1954             0.3857
+8192  1      slot blocks                  35.3894               74.1569             0.4772
+ 512  1      slot blocks                   0.0889                0.1822             0.4879
