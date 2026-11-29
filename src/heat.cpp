@@ -10,9 +10,14 @@
 #include <string>
 #include <vector>
 
+#ifdef HEAT_ENABLE_CUDA
+#include "heat_cuda.hpp"
+#endif
+
 struct Options {
     std::string problem, decomp = "serial", out;
     std::string halo = "blocking";
+    std::string device = "cpu";
     int N = -1;
     double r = -1.0, T = -1.0;
     long long steps = 0;
@@ -62,6 +67,7 @@ Options parse_args(int argc, char** argv) {
         else if (key == "--out") o.out = value;
         else if (key == "--decomp") o.decomp = value;
         else if (key == "--halo") o.halo = value;
+        else if (key == "--device") o.device = value;
         else throw std::runtime_error("Unknown option: " + key);
     }
 
@@ -96,6 +102,19 @@ Options parse_args(int argc, char** argv) {
 
     if (o.decomp == "serial" && o.halo != "blocking")
         throw std::runtime_error("Nonblocking halo modes require strips or blocks");
+
+    if (o.device != "cpu" && o.device != "gpu")
+        throw std::runtime_error("--device must be cpu or gpu");
+
+    if (o.device == "gpu" && o.decomp != "serial")
+        throw std::runtime_error(
+            "GPU currently supports serial decomposition only"
+        );
+
+#ifndef HEAT_ENABLE_CUDA
+    if (o.device == "gpu")
+        throw std::runtime_error("CUDA support not compiled");
+#endif
 
     return o;
 }
@@ -194,31 +213,46 @@ int main(int argc, char** argv) {
         std::vector<double> current(width * width, 0.0);
         initialize(current, o.N, o.problem);
 
-        // Copy only once, so both buffers preserve the fixed boundaries.
-        std::vector<double> next = current;
+        double seconds = 0.0;
 
-        auto begin = std::chrono::steady_clock::now();
+#ifdef HEAT_ENABLE_CUDA
+        CudaTimings gpu_timing;
 
-        for (long long step = 0; step < steps; ++step) {
-            for (int j = 1; j < o.N; ++j) {
-                for (int i = 1; i < o.N; ++i) {
-                    std::size_t k = idx(i, j, width);
+        if (o.device == "gpu") {
+            gpu_timing = run_cuda(
+                current, o.N, r, steps
+            );
+            seconds = gpu_timing.total;
+        } else
+#endif
+        {
+            // Copy only once, so both buffers preserve the fixed boundaries.
+            std::vector<double> next = current;
 
-                    const double neighbors =
-                        current[k - 1] + current[k + 1] +
-                        current[k - width] + current[k + width];
+            auto begin = std::chrono::steady_clock::now();
 
-                    next[k] = (1.0 - 4.0 * r) * current[k]
-                              + r * neighbors;
+            for (long long step = 0; step < steps; ++step) {
+                for (int j = 1; j < o.N; ++j) {
+                    for (int i = 1; i < o.N; ++i) {
+                        std::size_t k = idx(i, j, width);
+
+                        const double neighbors =
+                            current[k - 1] + current[k + 1] +
+                            current[k - width] + current[k + width];
+
+                        next[k] = (1.0 - 4.0 * r) * current[k]
+                                  + r * neighbors;
+                    }
                 }
+
+                current.swap(next);
             }
 
-            current.swap(next);
-        }
+            auto end = std::chrono::steady_clock::now();
+            seconds =
+                std::chrono::duration<double>(end - begin).count();
 
-        auto end = std::chrono::steady_clock::now();
-        double seconds =
-            std::chrono::duration<double>(end - begin).count();
+        }
 
         double err_inf = 0.0;
         double err_sum = 0.0;
@@ -254,8 +288,27 @@ int main(int argc, char** argv) {
                   << " r=" << r
                   << " t_final=" << final_time
                   << " t_total=" << seconds
-                  << " t_comp=" << seconds
+                  << " t_comp=" <<
+#ifdef HEAT_ENABLE_CUDA
+                     (o.device == "gpu" ?
+                      gpu_timing.kernel : seconds)
+#else
+                     seconds
+#endif
                   << " t_comm=0";
+
+#ifdef HEAT_ENABLE_CUDA
+        if (o.device == "gpu") {
+            std::cout
+                << " device=gpu"
+                << " t_kernel=" << gpu_timing.kernel
+                << " t_h2d=" << gpu_timing.h2d
+                << " t_d2d=" << gpu_timing.d2d
+                << " t_d2h=" << gpu_timing.d2h
+                << " block_x=" << gpu_timing.block_x
+                << " block_y=" << gpu_timing.block_y;
+        }
+#endif
 
         if (o.problem == "V")
             std::cout << " err_inf=" << err_inf

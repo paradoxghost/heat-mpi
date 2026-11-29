@@ -1,0 +1,804 @@
+$ nvidia-smi
+Sun Nov 29 23:04:59 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.126.09             Driver Version: 580.126.09     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4090        On  |   00000000:C1:00.0 Off |                  Off |
+| 63%   27C    P8             19W /  450W |      22MiB /  49140MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+exit_code=0
+
+$ cmake -S /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/source -B /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build -DCMAKE_BUILD_TYPE=Release -DHEAT_ENABLE_CUDA=ON -DHEAT_CUDA_FMAD=OFF -DCMAKE_CUDA_ARCHITECTURES=89
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found MPI_CXX: /usr/lib/x86_64-linux-gnu/openmpi/lib/libmpi_cxx.so (found version "3.1") 
+-- Found MPI: TRUE (found version "3.1") found components: CXX 
+-- The CUDA compiler identification is NVIDIA 13.0.88
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Configuring done (4.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build
+
+exit_code=0
+
+$ cmake --build /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build -j4
+[ 33%] Building CXX object CMakeFiles/heat.dir/src/heat.cpp.o
+[ 66%] Building CUDA object CMakeFiles/heat.dir/src/heat_cuda.cu.o
+[100%] Linking CXX executable heat
+[100%] Built target heat
+/workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/source/src/heat_cuda.cu(132): warning #177-D: function "<unnamed>::heat_step" was declared but never referenced
+  __attribute__((global)) void heat_step(
+                               ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 127 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=127 steps=50 r=0.25 t_final=0.000775001550003 t_total=0.000486706 t_comp=0.00028876799345 t_comm=0 device=gpu t_kernel=0.00028876799345 t_h2d=0.000101747 t_d2d=2.198e-05 t_d2h=4.6248e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 127 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=127 steps=1 r=0.2 t_final=1.24000248e-05 t_total=0.000501373 t_comp=0.000162816002965 t_comm=0 device=gpu t_kernel=0.000162816002965 t_h2d=0.000253229 t_d2d=1.9593e-05 t_d2h=4.0005e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 15 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=15 steps=50 r=0.25 t_final=0.0555555555556 t_total=0.000343094 t_comp=0.000254976004362 t_comm=0 device=gpu t_kernel=0.000254976004362 t_h2d=3.9237e-05 t_d2d=1.9564e-05 t_d2h=1.255e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 15 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=15 steps=1 r=0.2 t_final=0.000888888888889 t_total=0.000225915 t_comp=0.000135168001056 t_comm=0 device=gpu t_kernel=0.000135168001056 t_h2d=4.0327e-05 t_d2d=1.9879e-05 t_d2h=1.2153e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 16 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=16 steps=50 r=0.25 t_final=0.048828125 t_total=0.000393303 t_comp=0.000292863994837 t_comm=0 device=gpu t_kernel=0.000292863994837 t_h2d=4.0161e-05 t_d2d=2.132e-05 t_d2h=1.2983e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 16 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=16 steps=1 r=0.2 t_final=0.00078125 t_total=0.000217672 t_comp=0.00011264000088 t_comm=0 device=gpu t_kernel=0.00011264000088 t_h2d=4.2011e-05 t_d2d=3.1356e-05 t_d2h=1.2135e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 17 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=17 steps=50 r=0.25 t_final=0.0432525951557 t_total=0.000397026 t_comp=0.000302080005407 t_comm=0 device=gpu t_kernel=0.000302080005407 t_h2d=4.1642e-05 t_d2d=2.207e-05 t_d2h=1.1825e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 17 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=17 steps=1 r=0.2 t_final=0.000692041522491 t_total=0.000195546 t_comp=0.000113471999764 t_comm=0 device=gpu t_kernel=0.000113471999764 t_h2d=3.1027e-05 t_d2d=2.0831e-05 t_d2h=1.2115e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 2 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=2 steps=50 r=0.25 t_final=3.125 t_total=0.000379109 t_comp=0.000283648014069 t_comm=0 device=gpu t_kernel=0.000283648014069 t_h2d=2.9528e-05 t_d2d=2.34e-05 t_d2h=2.0971e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 2 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=2 steps=1 r=0.2 t_final=0.05 t_total=0.000225725 t_comp=0.000120832003653 t_comm=0 device=gpu t_kernel=0.000120832003653 t_h2d=3.2327e-05 t_d2d=2.257e-05 t_d2h=2.324e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 3 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=3 steps=50 r=0.25 t_final=1.38888888889 t_total=0.000390698 t_comp=0.000278528004885 t_comm=0 device=gpu t_kernel=0.000278528004885 t_h2d=4.6711e-05 t_d2d=2.345e-05 t_d2h=2.0641e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 3 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=3 steps=1 r=0.2 t_final=0.0222222222222 t_total=0.000204316 t_comp=0.000110592000186 t_comm=0 device=gpu t_kernel=0.000110592000186 t_h2d=3.1927e-05 t_d2d=2.2461e-05 t_d2h=1.9732e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 64 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=64 steps=50 r=0.25 t_final=0.0030517578125 t_total=0.000404561 t_comp=0.000287743985653 t_comm=0 device=gpu t_kernel=0.000287743985653 t_h2d=5.7487e-05 t_d2d=2.0662e-05 t_d2h=1.7313e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 1 --N 64 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=1 N=64 steps=1 r=0.2 t_final=4.8828125e-05 t_total=0.000221193 t_comp=0.00011264000088 t_comm=0 device=gpu t_kernel=0.00011264000088 t_h2d=4.6552e-05 t_d2d=2.0841e-05 t_d2h=1.6344e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 127 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=127 steps=50 r=0.25 t_final=0.000775001550003 t_total=0.000468623 t_comp=0.000283648014069 t_comm=0 device=gpu t_kernel=0.000283648014069 t_h2d=9.7733e-05 t_d2d=2.1502e-05 t_d2h=3.7316e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 127 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=127 steps=1 r=0.2 t_final=1.24000248e-05 t_total=0.000306565 t_comp=0.000116832002997 t_comm=0 device=gpu t_kernel=0.000116832002997 t_h2d=0.000101791 t_d2d=2.3012e-05 t_d2h=4.3524e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 15 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=15 steps=50 r=0.25 t_final=0.0555555555556 t_total=0.00040833 t_comp=0.000299872010946 t_comm=0 device=gpu t_kernel=0.000299872010946 t_h2d=5.1392e-05 t_d2d=2.6631e-05 t_d2h=1.3805e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 15 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=15 steps=1 r=0.2 t_final=0.000888888888889 t_total=0.000223247 t_comp=0.000134143993258 t_comm=0 device=gpu t_kernel=0.000134143993258 t_h2d=3.066e-05 t_d2d=2.4342e-05 t_d2h=1.2636e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 16 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=16 steps=50 r=0.25 t_final=0.048828125 t_total=0.000367482 t_comp=0.000282624006271 t_comm=0 device=gpu t_kernel=0.000282624006271 t_h2d=2.8491e-05 t_d2d=2.2663e-05 t_d2h=1.2496e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 16 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=16 steps=1 r=0.2 t_final=0.00078125 t_total=0.000211574 t_comp=0.000112511999905 t_comm=0 device=gpu t_kernel=0.000112511999905 t_h2d=4.0497e-05 t_d2d=2.0674e-05 t_d2h=1.2286e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 17 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=17 steps=50 r=0.25 t_final=0.0432525951557 t_total=0.000382014 t_comp=0.000292863994837 t_comm=0 device=gpu t_kernel=0.000292863994837 t_h2d=3.382e-05 t_d2d=2.1669e-05 t_d2h=1.221e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 17 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=17 steps=1 r=0.2 t_final=0.000692041522491 t_total=0.000247389 t_comp=0.000147456005216 t_comm=0 device=gpu t_kernel=0.000147456005216 t_h2d=4.4627e-05 t_d2d=2.1952e-05 t_d2h=1.3202e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 2 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=2 steps=50 r=0.25 t_final=3.125 t_total=0.000404093 t_comp=0.000252896010876 t_comm=0 device=gpu t_kernel=0.000252896010876 t_h2d=4.5546e-05 t_d2d=6.5902e-05 t_d2h=2.1229e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 2 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=2 steps=1 r=0.2 t_final=0.05 t_total=0.000198918 t_comp=0.00011264000088 t_comm=0 device=gpu t_kernel=0.00011264000088 t_h2d=2.9091e-05 t_d2d=2.0032e-05 t_d2h=2.0754e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 3 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=3 steps=50 r=0.25 t_final=1.38888888889 t_total=0.00037443 t_comp=0.000259072005749 t_comm=0 device=gpu t_kernel=0.000259072005749 t_h2d=4.9868e-05 t_d2d=1.9419e-05 t_d2h=2.0471e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 3 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=3 steps=1 r=0.2 t_final=0.0222222222222 t_total=0.000185746 t_comp=0.00010342399776 t_comm=0 device=gpu t_kernel=0.00010342399776 t_h2d=2.7851e-05 t_d2d=1.9517e-05 t_d2h=1.9196e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 64 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=64 steps=50 r=0.25 t_final=0.0030517578125 t_total=0.000402117 t_comp=0.000279552012682 t_comm=0 device=gpu t_kernel=0.000279552012682 t_h2d=5.6024e-05 t_d2d=2.7762e-05 t_d2h=2.1189e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 64 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=2 N=64 steps=1 r=0.2 t_final=4.8828125e-05 t_total=0.000260439 t_comp=0.000136032000184 t_comm=0 device=gpu t_kernel=0.000136032000184 t_h2d=6.5187e-05 t_d2d=2.167e-05 t_d2h=1.9525e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 127 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=127 steps=50 r=0.25 t_final=0.000775001550003 t_total=0.000402774 t_comp=0.000262367993593 t_comm=0 device=gpu t_kernel=0.000262367993593 t_h2d=6.9061e-05 t_d2d=1.9734e-05 t_d2h=3.3198e-05 block_x=16 block_y=16 err_inf=1.53650387602e-06 err_l2_h=7.68369476595e-07
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 127 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=127 steps=1 r=0.2 t_final=1.24000248e-05 t_total=0.000250552 t_comp=0.000103551998734 t_comm=0 device=gpu t_kernel=0.000103551998734 t_h2d=7.0787e-05 t_d2d=1.9582e-05 t_d2h=3.9204e-05 block_x=16 block_y=16 err_inf=1.74691000554e-08 err_l2_h=8.73588637358e-09
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 128 --r 0.2 --decomp serial --T 0.05 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=128 steps=4096 r=0.2 t_final=0.05 t_total=0.01568 t_comp=0.0153342075348 t_comm=0 device=gpu t_kernel=0.0153342075348 t_h2d=0.000240969 t_d2d=2.2764e-05 t_d2h=4.3376e-05 block_x=16 block_y=16 err_inf=2.58541870065e-05 err_l2_h=1.29270935042e-05
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 15 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=15 steps=50 r=0.25 t_final=0.0555555555556 t_total=0.00037387 t_comp=0.000275456011295 t_comm=0 device=gpu t_kernel=0.000275456011295 t_h2d=4.3406e-05 t_d2d=2.2243e-05 t_d2h=1.2423e-05 block_x=16 block_y=16 err_inf=0.00266902581882 err_l2_h=0.00134925514043
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 15 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=15 steps=1 r=0.2 t_final=0.000888888888889 t_total=0.000211781 t_comp=0.00011264000088 t_comm=0 device=gpu t_kernel=0.00011264000088 t_h2d=4.4977e-05 t_d2d=2.1472e-05 t_d2h=1.2353e-05 block_x=16 block_y=16 err_inf=8.80177745911e-05 err_l2_h=4.44950490845e-05
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 16 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=16 steps=50 r=0.25 t_final=0.048828125 t_total=0.000362437 t_comp=0.000270336002111 t_comm=0 device=gpu t_kernel=0.000270336002111 t_h2d=3.3234e-05 t_d2d=2.2663e-05 t_d2h=1.3213e-05 block_x=16 block_y=16 err_inf=0.00237935525779 err_l2_h=0.00118967762889
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 16 --r 0.2 --decomp serial --T 0.05 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=16 steps=64 r=0.2 t_final=0.05 t_total=0.000417122 t_comp=0.000326528012753 t_comm=0 device=gpu t_kernel=0.000326528012753 t_h2d=2.6797e-05 t_d2d=2.3724e-05 t_d2h=1.3143e-05 block_x=16 block_y=16 err_inf=0.00166337050329 err_l2_h=0.000831685251643
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 16 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=16 steps=1 r=0.2 t_final=0.00078125 t_total=0.000205041 t_comp=0.000108543999493 t_comm=0 device=gpu t_kernel=0.000108543999493 t_h2d=3.2502e-05 t_d2d=2.2202e-05 t_d2h=1.3113e-05 block_x=16 block_y=16 err_inf=6.88174970069e-05 err_l2_h=3.44087485035e-05
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 17 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=17 steps=50 r=0.25 t_final=0.0432525951557 t_total=0.000375009 t_comp=0.00027436798811 t_comm=0 device=gpu t_kernel=0.00027436798811 t_h2d=4.3803e-05 t_d2d=2.3013e-05 t_d2h=1.2793e-05 block_x=16 block_y=16 err_inf=0.00206540239895 err_l2_h=0.00104156854134
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 17 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=17 steps=1 r=0.2 t_final=0.000692041522491 t_total=0.00021352 t_comp=0.000119808003306 t_comm=0 device=gpu t_kernel=0.000119808003306 t_h2d=3.7417e-05 t_d2d=2.2612e-05 t_d2h=1.3133e-05 block_x=16 block_y=16 err_inf=5.35872192567e-05 err_l2_h=2.70236743328e-05
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 2 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=2 steps=50 r=0.25 t_final=3.125 t_total=0.00037803 t_comp=0.000277503997087 t_comm=0 device=gpu t_kernel=0.000277503997087 t_h2d=3.6054e-05 t_d2d=2.2932e-05 t_d2h=2.0059e-05 block_x=16 block_y=16 err_inf=1.62380149809e-27 err_l2_h=8.11900749047e-28
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 2 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=2 steps=1 r=0.2 t_final=0.05 t_total=0.000213454 t_comp=0.000119808003306 t_comm=0 device=gpu t_kernel=0.000119808003306 t_h2d=2.8567e-05 t_d2d=2.3473e-05 t_d2h=2.03e-05 block_x=16 block_y=16 err_inf=0.172707838853 err_l2_h=0.0863539194267
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 32 --r 0.2 --decomp serial --T 0.05 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=32 steps=256 r=0.2 t_final=0.05 t_total=0.001079679 t_comp=0.000982016026974 t_comm=0 device=gpu t_kernel=0.000982016026974 t_h2d=3.1088e-05 t_d2d=2.3112e-05 t_d2h=1.3662e-05 block_x=16 block_y=16 err_inf=0.00041418242671 err_l2_h=0.000207091213355
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 3 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=3 steps=50 r=0.25 t_final=1.38888888889 t_total=0.00036701 t_comp=0.000269311994314 t_comm=0 device=gpu t_kernel=0.000269311994314 t_h2d=2.5854e-05 t_d2d=2.3692e-05 t_d2h=2.0089e-05 block_x=16 block_y=16 err_inf=9.29651939188e-13 err_l2_h=6.19767959459e-13
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 3 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=3 steps=1 r=0.2 t_final=0.0222222222222 t_total=0.000209394 t_comp=0.00011571200192 t_comm=0 device=gpu t_kernel=0.00011571200192 t_h2d=3.1459e-05 t_d2d=2.207e-05 t_d2h=1.9257e-05 block_x=16 block_y=16 err_inf=0.033680285858 err_l2_h=0.0224535239054
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 64 --r 0.25 --decomp serial --steps 50 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=64 steps=50 r=0.25 t_final=0.0030517578125 t_total=0.000380132 t_comp=0.000273407995701 t_comm=0 device=gpu t_kernel=0.000273407995701 t_h2d=4.531e-05 t_d2d=2.244e-05 t_d2h=1.7686e-05 block_x=16 block_y=16 err_inf=2.27919077866e-05 err_l2_h=1.13959538934e-05
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 64 --r 0.2 --decomp serial --T 0.05 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=64 steps=1024 r=0.2 t_final=0.05 t_total=0.003747658 t_comp=0.00364224004745 t_comm=0 device=gpu t_kernel=0.00364224004745 t_h2d=3.6112e-05 t_d2d=2.3691e-05 t_d2h=1.9897e-05 block_x=16 block_y=16 err_inf=0.000103442487814 err_l2_h=5.1721243907e-05
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case V --N 64 --r 0.2 --decomp serial --steps 1 --device gpu --out /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/validation.bin
+decomp=serial P=1 case=V N=64 steps=1 r=0.2 t_final=4.8828125e-05 t_total=0.000218737 t_comp=0.000123903997242 t_comm=0 device=gpu t_kernel=0.000123903997242 t_h2d=3.1448e-05 t_d2d=2.1109e-05 t_d2h=1.7006e-05 block_x=16 block_y=16 err_inf=2.70814618397e-07 err_l2_h=1.35407309213e-07
+
+exit_code=0
+
+$ nvcc -O3 -arch=sm_89 /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/gpu_bandwidth.cu -o /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/gpu_bandwidth
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/gpu_bandwidth
+rep=1 seconds=0.017521664 GBps=919.212220
+rep=2 seconds=0.017526848 GBps=918.940331
+rep=3 seconds=0.017525761 GBps=918.997337
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 20
+decomp=serial P=1 case=2 N=64 steps=20 r=0.24 t_final=0.001171875 t_total=4.5589e-05 t_comp=4.5589e-05 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=64 steps=20 r=0.24 t_final=0.001171875 t_total=0.000246709 t_comp=0.000148479998112 t_comm=0 device=gpu t_kernel=0.000148479998112 t_h2d=3.9324e-05 t_d2d=2.1568e-05 t_d2h=1.6344e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=64 steps=20 r=0.24 t_final=0.001171875 t_total=0.000296634 t_comp=0.000177184000611 t_comm=0 device=gpu t_kernel=0.000177184000611 t_h2d=4.758e-05 t_d2d=2.464e-05 t_d2h=1.8665e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=64 steps=500 r=0.24 t_final=0.029296875 t_total=0.001642871 t_comp=0.001642871 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=64 steps=500 r=0.24 t_final=0.029296875 t_total=0.001813241 t_comp=0.00171519994736 t_comm=0 device=gpu t_kernel=0.00171519994736 t_h2d=4.0193e-05 t_d2d=2.0427e-05 t_d2h=1.6253e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=64 steps=500 r=0.24 t_final=0.029296875 t_total=0.001873671 t_comp=0.00177152001858 t_comm=0 device=gpu t_kernel=0.00177152001858 t_h2d=3.7891e-05 t_d2d=2.2269e-05 t_d2h=1.9486e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=64 steps=500 r=0.24 t_final=0.029296875 t_total=0.001834785 t_comp=0.00172953605652 t_comm=0 device=gpu t_kernel=0.00172953605652 t_h2d=4.4436e-05 t_d2d=2.2358e-05 t_d2h=1.6413e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=64 steps=500 r=0.24 t_final=0.029296875 t_total=0.001922915 t_comp=0.00179916799068 t_comm=0 device=gpu t_kernel=0.00179916799068 t_h2d=5.1762e-05 t_d2d=3.1515e-05 t_d2h=1.8394e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=64 steps=500 r=0.24 t_final=0.029296875 t_total=0.001584865 t_comp=0.001584865 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=64 steps=500 r=0.24 t_final=0.029296875 t_total=0.001843379 t_comp=0.00175007998943 t_comm=0 device=gpu t_kernel=0.00175007998943 t_h2d=3.2055e-05 t_d2d=2.2277e-05 t_d2h=1.7524e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=64 steps=500 r=0.24 t_final=0.029296875 t_total=0.00159915 t_comp=0.00159915 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 64 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=64 steps=500 r=0.24 t_final=0.029296875 t_total=0.00187023 t_comp=0.00175398397446 t_comm=0 device=gpu t_kernel=0.00175398397446 t_h2d=4.1983e-05 t_d2d=2.2417e-05 t_d2h=1.7834e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 20
+decomp=serial P=1 case=2 N=128 steps=20 r=0.24 t_final=0.00029296875 t_total=0.00025785 t_comp=0.00025785 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=128 steps=20 r=0.24 t_final=0.00029296875 t_total=0.000295749 t_comp=0.000153600007296 t_comm=0 device=gpu t_kernel=0.000153600007296 t_h2d=5.4412e-05 t_d2d=2.1897e-05 t_d2h=3.3696e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=128 steps=20 r=0.24 t_final=0.00029296875 t_total=0.000314787 t_comp=0.000184351995587 t_comm=0 device=gpu t_kernel=0.000184351995587 t_h2d=5.4381e-05 t_d2d=2.2286e-05 t_d2h=3.3446e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=128 steps=500 r=0.24 t_final=0.00732421875 t_total=0.006687583 t_comp=0.006687583 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=128 steps=500 r=0.24 t_final=0.00732421875 t_total=0.00187258 t_comp=0.00173977601528 t_comm=0 device=gpu t_kernel=0.00173977601528 t_h2d=4.9998e-05 t_d2d=2.2597e-05 t_d2h=3.7268e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=128 steps=500 r=0.24 t_final=0.00732421875 t_total=0.00189946 t_comp=0.00175907194614 t_comm=0 device=gpu t_kernel=0.00175907194614 t_h2d=6.0886e-05 t_d2d=2.1026e-05 t_d2h=3.7319e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=128 steps=500 r=0.24 t_final=0.00732421875 t_total=0.002091769 t_comp=0.00195583999157 t_comm=0 device=gpu t_kernel=0.00195583999157 t_h2d=5.374e-05 t_d2d=2.1165e-05 t_d2h=3.9799e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=128 steps=500 r=0.24 t_final=0.00732421875 t_total=0.001935915 t_comp=0.00178796803951 t_comm=0 device=gpu t_kernel=0.00178796803951 t_h2d=6.1305e-05 t_d2d=2.2086e-05 t_d2h=4.2061e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=128 steps=500 r=0.24 t_final=0.00732421875 t_total=0.008884023 t_comp=0.008884023 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=128 steps=500 r=0.24 t_final=0.00732421875 t_total=0.001883737 t_comp=0.00174796795845 t_comm=0 device=gpu t_kernel=0.00174796795845 t_h2d=5.9093e-05 t_d2d=2.0735e-05 t_d2h=3.2954e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=128 steps=500 r=0.24 t_final=0.00732421875 t_total=0.006752534 t_comp=0.006752534 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 128 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=128 steps=500 r=0.24 t_final=0.00732421875 t_total=0.00184502 t_comp=0.00170086395741 t_comm=0 device=gpu t_kernel=0.00170086395741 t_h2d=5.8071e-05 t_d2d=2.1626e-05 t_d2h=4.2311e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 20
+decomp=serial P=1 case=2 N=256 steps=20 r=0.24 t_final=7.32421875e-05 t_total=0.001108987 t_comp=0.001108987 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=256 steps=20 r=0.24 t_final=7.32421875e-05 t_total=0.000404407 t_comp=0.000156672000885 t_comm=0 device=gpu t_kernel=0.000156672000885 t_h2d=0.00011238 t_d2d=2.2105e-05 t_d2h=9.4057e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=256 steps=20 r=0.24 t_final=7.32421875e-05 t_total=0.000432347 t_comp=0.000174079999328 t_comm=0 device=gpu t_kernel=0.000174079999328 t_h2d=0.000111619 t_d2d=2.2736e-05 t_d2h=9.7149e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=256 steps=500 r=0.24 t_final=0.0018310546875 t_total=0.026462033 t_comp=0.026462033 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=256 steps=500 r=0.24 t_final=0.0018310546875 t_total=0.002086368 t_comp=0.00179510402679 t_comm=0 device=gpu t_kernel=0.00179510402679 t_h2d=0.00011636 t_d2d=2.3796e-05 t_d2h=0.000127998 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=256 steps=500 r=0.24 t_final=0.0018310546875 t_total=0.002050824 t_comp=0.00177161598206 t_comm=0 device=gpu t_kernel=0.00177161598206 t_h2d=0.000117812 t_d2d=2.1314e-05 t_d2h=0.00011659 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=256 steps=500 r=0.24 t_final=0.0018310546875 t_total=0.002117268 t_comp=0.0018147200346 t_comm=0 device=gpu t_kernel=0.0018147200346 t_h2d=0.000129377 t_d2d=2.1234e-05 t_d2h=0.000114957 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=256 steps=500 r=0.24 t_final=0.0018310546875 t_total=0.002118018 t_comp=0.00184636795521 t_comm=0 device=gpu t_kernel=0.00184636795521 t_h2d=0.00010462 t_d2d=2.3226e-05 t_d2h=0.000122071 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=256 steps=500 r=0.24 t_final=0.0018310546875 t_total=0.029677904 t_comp=0.029677904 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=256 steps=500 r=0.24 t_final=0.0018310546875 t_total=0.002102418 t_comp=0.00181846404076 t_comm=0 device=gpu t_kernel=0.00181846404076 t_h2d=0.000115447 t_d2d=3.1982e-05 t_d2h=0.000115257 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=256 steps=500 r=0.24 t_final=0.0018310546875 t_total=0.019690316 t_comp=0.019690316 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 256 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=256 steps=500 r=0.24 t_final=0.0018310546875 t_total=0.002023106 t_comp=0.00177561604977 t_comm=0 device=gpu t_kernel=0.00177561604977 t_h2d=0.000106729 t_d2d=2.1264e-05 t_d2h=9.7924e-05 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 20
+decomp=serial P=1 case=2 N=512 steps=20 r=0.24 t_final=1.8310546875e-05 t_total=0.004527845 t_comp=0.004527845 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=512 steps=20 r=0.24 t_final=1.8310546875e-05 t_total=0.000859979 t_comp=0.000208895996213 t_comm=0 device=gpu t_kernel=0.000208895996213 t_h2d=0.000317416 t_d2d=2.7839e-05 t_d2h=0.000284095 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=512 steps=20 r=0.24 t_final=1.8310546875e-05 t_total=0.000880042 t_comp=0.000229376003146 t_comm=0 device=gpu t_kernel=0.000229376003146 t_h2d=0.000280192 t_d2d=2.6427e-05 t_d2h=0.00032285 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.08379376 t_comp=0.08379376 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.003621768 t_comp=0.00288665604591 t_comm=0 device=gpu t_kernel=0.00288665604591 t_h2d=0.000296247 t_d2d=2.6997e-05 t_d2h=0.00037933 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.003864752 t_comp=0.00316928005219 t_comm=0 device=gpu t_kernel=0.00316928005219 t_h2d=0.000304237 t_d2d=2.6646e-05 t_d2h=0.000331954 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.003546438 t_comp=0.00288460803032 t_comm=0 device=gpu t_kernel=0.00288460803032 t_h2d=0.000285065 t_d2d=2.6616e-05 t_d2h=0.000326541 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.003850664 t_comp=0.00318668794632 t_comm=0 device=gpu t_kernel=0.00318668794632 t_h2d=0.000328182 t_d2d=2.5696e-05 t_d2h=0.000287776 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.078159426 t_comp=0.078159426 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.003880145 t_comp=0.00316928005219 t_comm=0 device=gpu t_kernel=0.00316928005219 t_h2d=0.0003189 t_d2d=2.5945e-05 t_d2h=0.000341864 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.083898567 t_comp=0.083898567 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 512 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.0035539 t_comp=0.00290406394005 t_comm=0 device=gpu t_kernel=0.00290406394005 t_h2d=0.000280027 t_d2d=2.6405e-05 t_d2h=0.000320561 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 20
+decomp=serial P=1 case=2 N=1024 steps=20 r=0.24 t_final=4.57763671875e-06 t_total=0.018449865 t_comp=0.018449865 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=1024 steps=20 r=0.24 t_final=4.57763671875e-06 t_total=0.002314251 t_comp=0.00043520000577 t_comm=0 device=gpu t_kernel=0.00043520000577 t_h2d=0.000847571 t_d2d=2.7706e-05 t_d2h=0.000981959 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=1024 steps=20 r=0.24 t_final=4.57763671875e-06 t_total=0.002289927 t_comp=0.000468896001577 t_comm=0 device=gpu t_kernel=0.000468896001577 t_h2d=0.000814632 t_d2d=3.1819e-05 t_d2h=0.000951771 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.393981939 t_comp=0.393981939 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.010594938 t_comp=0.00878592014313 t_comm=0 device=gpu t_kernel=0.00878592014313 t_h2d=0.000759778 t_d2d=3.7381e-05 t_d2h=0.000968155 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.010885912 t_comp=0.00904806423187 t_comm=0 device=gpu t_kernel=0.00904806423187 t_h2d=0.000809166 t_d2d=3.0377e-05 t_d2h=0.000963063 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.010629309 t_comp=0.00871420764923 t_comm=0 device=gpu t_kernel=0.00871420764923 t_h2d=0.000855899 t_d2d=4.3333e-05 t_d2h=0.000988291 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.010939698 t_comp=0.0090573759079 t_comm=0 device=gpu t_kernel=0.0090573759079 t_h2d=0.000847634 t_d2d=3.0626e-05 t_d2h=0.000977345 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.392049837 t_comp=0.392049837 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.010887453 t_comp=0.00905113601685 t_comm=0 device=gpu t_kernel=0.00905113601685 t_h2d=0.000842688 t_d2d=3.0276e-05 t_d2h=0.000926823 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.394748136 t_comp=0.394748136 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 1024 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=1024 steps=500 r=0.24 t_final=0.000114440917969 t_total=0.0104394 t_comp=0.00873267173767 t_comm=0 device=gpu t_kernel=0.00873267173767 t_h2d=0.000773991 t_d2d=2.7454e-05 t_d2h=0.000878064 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 20
+decomp=serial P=1 case=2 N=2048 steps=20 r=0.24 t_final=1.14440917969e-06 t_total=0.075897537 t_comp=0.075897537 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=2048 steps=20 r=0.24 t_final=1.14440917969e-06 t_total=0.008435193 t_comp=0.00146329605579 t_comm=0 device=gpu t_kernel=0.00146329605579 t_h2d=0.00344165 t_d2d=5.4888e-05 t_d2h=0.00344182 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=2048 steps=20 r=0.24 t_final=1.14440917969e-06 t_total=0.007691728 t_comp=0.00152371203899 t_comm=0 device=gpu t_kernel=0.00152371203899 t_h2d=0.002720458 t_d2d=5.7789e-05 t_d2h=0.003350945 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=2048 steps=500 r=0.24 t_final=2.86102294922e-05 t_total=2.065026083 t_comp=2.065026083 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=2048 steps=500 r=0.24 t_final=2.86102294922e-05 t_total=0.039373937 t_comp=0.0321372146606 t_comm=0 device=gpu t_kernel=0.0321372146606 t_h2d=0.002894956 t_d2d=5.1644e-05 t_d2h=0.004224008 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=2048 steps=500 r=0.24 t_final=2.86102294922e-05 t_total=0.039674481 t_comp=0.0325744628906 t_comm=0 device=gpu t_kernel=0.0325744628906 t_h2d=0.00335231 t_d2d=5.1574e-05 t_d2h=0.003645515 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=2048 steps=500 r=0.24 t_final=2.86102294922e-05 t_total=0.039703684 t_comp=0.0321361274719 t_comm=0 device=gpu t_kernel=0.0321361274719 t_h2d=0.003746512 t_d2d=5.2914e-05 t_d2h=0.003717509 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=2048 steps=500 r=0.24 t_final=2.86102294922e-05 t_total=0.040593196 t_comp=0.0325928955078 t_comm=0 device=gpu t_kernel=0.0325928955078 t_h2d=0.003748383 t_d2d=8.3058e-05 t_d2h=0.004128078 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=2048 steps=500 r=0.24 t_final=2.86102294922e-05 t_total=1.900432197 t_comp=1.900432197 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=2048 steps=500 r=0.24 t_final=2.86102294922e-05 t_total=0.040510643 t_comp=0.0326184959412 t_comm=0 device=gpu t_kernel=0.0326184959412 t_h2d=0.00347854 t_d2d=5.2152e-05 t_d2h=0.004295737 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=2048 steps=500 r=0.24 t_final=2.86102294922e-05 t_total=1.950774168 t_comp=1.950774168 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 2048 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=2048 steps=500 r=0.24 t_final=2.86102294922e-05 t_total=0.03948537 t_comp=0.0321277122498 t_comm=0 device=gpu t_kernel=0.0321277122498 t_h2d=0.003454301 t_d2d=0.000242548 t_d2h=0.00359968 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 20
+decomp=serial P=1 case=2 N=4096 steps=20 r=0.24 t_final=2.86102294922e-07 t_total=0.334719582 t_comp=0.334719582 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=4096 steps=20 r=0.24 t_final=2.86102294922e-07 t_total=0.036817857 t_comp=0.00599961614609 t_comm=0 device=gpu t_kernel=0.00599961614609 t_h2d=0.014322002 t_d2d=0.000272557 t_d2h=0.016185292 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=4096 steps=20 r=0.24 t_final=2.86102294922e-07 t_total=0.037231369 t_comp=0.00605286407471 t_comm=0 device=gpu t_kernel=0.00605286407471 t_h2d=0.01468248 t_d2d=0.000271893 t_d2h=0.016189284 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=7.780169564 t_comp=7.780169564 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=0.172377683 t_comp=0.145604614258 t_comm=0 device=gpu t_kernel=0.145604614258 t_h2d=0.011823777 t_d2d=0.000273024 t_d2h=0.014592846 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=0.171753303 t_comp=0.146131713867 t_comm=0 device=gpu t_kernel=0.146131713867 t_h2d=0.011617332 t_d2d=0.000271441 t_d2h=0.013645112 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=0.170693391 t_comp=0.145712127686 t_comm=0 device=gpu t_kernel=0.145712127686 t_h2d=0.011219736 t_d2d=0.00027276 t_d2h=0.013387111 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=0.177471476 t_comp=0.145946624756 t_comm=0 device=gpu t_kernel=0.145946624756 t_h2d=0.009102766 t_d2d=0.00027121 t_d2h=0.022061453 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=7.525793585 t_comp=7.525793585 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=0.178088119 t_comp=0.146060287476 t_comm=0 device=gpu t_kernel=0.146060287476 t_h2d=0.015132873 t_d2d=0.000271053 t_d2h=0.016541662 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=9.040384783 t_comp=9.040384783 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 4096 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=4096 steps=500 r=0.24 t_final=7.15255737305e-06 t_total=0.171283267 t_comp=0.145468414307 t_comm=0 device=gpu t_kernel=0.145468414307 t_h2d=0.010923789 t_d2d=0.000274691 t_d2h=0.014526778 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 20
+decomp=serial P=1 case=2 N=8192 steps=20 r=0.24 t_final=7.15255737305e-08 t_total=1.280468264 t_comp=1.280468264 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=8192 steps=20 r=0.24 t_final=7.15255737305e-08 t_total=0.113986155 t_comp=0.0234239997864 t_comm=0 device=gpu t_kernel=0.0234239997864 t_h2d=0.036262046 t_d2d=0.001148369 t_d2h=0.053110747 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 20 --device gpu
+decomp=serial P=1 case=2 N=8192 steps=20 r=0.24 t_final=7.15255737305e-08 t_total=0.121588643 t_comp=0.0234636478424 t_comm=0 device=gpu t_kernel=0.0234636478424 t_h2d=0.041240373 t_d2d=0.001146979 t_d2h=0.055699493 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=31.625029995 t_comp=31.625029995 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=0.679884253 t_comp=0.581213195801 t_comm=0 device=gpu t_kernel=0.581213195801 t_h2d=0.036242416 t_d2d=0.00114636 t_d2h=0.061030821 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=0.686832752 t_comp=0.581313537598 t_comm=0 device=gpu t_kernel=0.581313537598 t_h2d=0.043522239 t_d2d=0.001160081 t_d2h=0.053701482 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=0.695134616 t_comp=0.580901672363 t_comm=0 device=gpu t_kernel=0.580901672363 t_h2d=0.050794064 t_d2d=0.001157991 t_d2h=0.055735497 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=0.687234211 t_comp=0.581467163086 t_comm=0 device=gpu t_kernel=0.581467163086 t_h2d=0.038033314 t_d2d=0.001154336 t_d2h=0.060612834 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=34.617553754 t_comp=34.617553754 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/results/cuda_final/20261129T230459Z/build/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=0.761194982 t_comp=0.581331970215 t_comm=0 device=gpu t_kernel=0.581331970215 t_h2d=0.118572804 t_d2d=0.001146077 t_d2h=0.059327403 block_x=16 block_y=16
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-cpu/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 500
+decomp=serial P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=33.855830313 t_comp=33.855830313 t_comm=0
+
+exit_code=0
+
+$ /workspace/heat-cuda-dev/build-gpu/heat --case 2 --N 8192 --r 0.24 --decomp serial --steps 500 --device gpu
+decomp=serial P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=0.765955335 t_comp=0.581018615723 t_comm=0 device=gpu t_kernel=0.581018615723 t_h2d=0.123212316 t_d2d=0.001151616 t_d2h=0.060173512 block_x=16 block_y=16
+
+exit_code=0
+
+$ nvidia-smi
+Sun Nov 29 23:09:49 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.126.09             Driver Version: 580.126.09     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4090        On  |   00000000:C1:00.0 Off |                  Off |
+| 63%   38C    P2             95W /  450W |      22MiB /  49140MiB |      3%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+exit_code=0
+

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500" y="35" text-anchor="middle" font-size="23" font-family="Arial">Shared-memory kernel speedup</text>
+<line x1="100" y1="470.0" x2="960" y2="470.0" stroke="#dddddd"/>
+<text x="88" y="475.0" text-anchor="end" font-family="Arial" font-size="13">0</text>
+<line x1="100" y1="392.0" x2="960" y2="392.0" stroke="#dddddd"/>
+<text x="88" y="397.0" text-anchor="end" font-family="Arial" font-size="13">0.22</text>
+<line x1="100" y1="314.0" x2="960" y2="314.0" stroke="#dddddd"/>
+<text x="88" y="319.0" text-anchor="end" font-family="Arial" font-size="13">0.44</text>
+<line x1="100" y1="236.0" x2="960" y2="236.0" stroke="#dddddd"/>
+<text x="88" y="241.0" text-anchor="end" font-family="Arial" font-size="13">0.66</text>
+<line x1="100" y1="158.0" x2="960" y2="158.0" stroke="#dddddd"/>
+<text x="88" y="163.0" text-anchor="end" font-family="Arial" font-size="13">0.88</text>
+<line x1="100" y1="80.0" x2="960" y2="80.0" stroke="#dddddd"/>
+<text x="88" y="85.0" text-anchor="end" font-family="Arial" font-size="13">1.1</text>
+<text x="100.0" y="495" text-anchor="middle" font-family="Arial" font-size="14">64</text>
+<text x="222.85714285714286" y="495" text-anchor="middle" font-family="Arial" font-size="14">128</text>
+<text x="345.7142857142857" y="495" text-anchor="middle" font-family="Arial" font-size="14">256</text>
+<text x="468.57142857142856" y="495" text-anchor="middle" font-family="Arial" font-size="14">512</text>
+<text x="591.4285714285714" y="495" text-anchor="middle" font-family="Arial" font-size="14">1024</text>
+<text x="714.2857142857143" y="495" text-anchor="middle" font-family="Arial" font-size="14">2048</text>
+<text x="837.1428571428571" y="495" text-anchor="middle" font-family="Arial" font-size="14">4096</text>
+<text x="960.0" y="495" text-anchor="middle" font-family="Arial" font-size="14">8192</text>
+<line x1="100" y1="115.2633322854773" x2="960" y2="115.2633322854773" stroke="#777" stroke-dasharray="6 4"/>
+<polyline points="100.0,123.67037857477368 222.85714285714286,119.15457404437541 345.7142857142857,119.82028437677036 468.57142857142856,146.89736164006752 591.4285714285714,127.74474422891825 714.2857142857143,120.23473382710768 837.1428571428571,116.37002597828979 960.0,115.4545454545455" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100.0" cy="123.67037857477368" r="5" fill="#2563eb"/>
+<circle cx="222.85714285714286" cy="119.15457404437541" r="5" fill="#2563eb"/>
+<circle cx="345.7142857142857" cy="119.82028437677036" r="5" fill="#2563eb"/>
+<circle cx="468.57142857142856" cy="146.89736164006752" r="5" fill="#2563eb"/>
+<circle cx="591.4285714285714" cy="127.74474422891825" r="5" fill="#2563eb"/>
+<circle cx="714.2857142857143" cy="120.23473382710768" r="5" fill="#2563eb"/>
+<circle cx="837.1428571428571" cy="116.37002597828979" r="5" fill="#2563eb"/>
+<circle cx="960.0" cy="115.4545454545455" r="5" fill="#2563eb"/>
+<line x1="140" y1="565" x2="172" y2="565" stroke="#2563eb" stroke-width="4"/>
+<text x="182" y="570" font-family="Arial" font-size="14">Shared vs global</text>
+<text x="530" y="525" text-anchor="middle" font-family="Arial" font-size="16">Grid resolution N</text>
+</svg>

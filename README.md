@@ -385,3 +385,8 @@ Other analysis/plotting entry points include `analyze_network.py DIRECTORY`, `co
 This project is coursework in parallel programming. The original assignment and numerical background notes are the primary requirements for the scientific implementation and deliverables. The original setup uses WSL2 rather than a conventional standalone master VM; its measured architecture is described as it was actually used. The all-cloud experiment is an extension, not a retroactive replacement. No formal course grade or instructor approval is asserted here.
 
 Pending documentation includes the academic report, short summary, three-slide presentation, team identification/contributions, complete LLM interaction logs (including unused suggestions and available agentic transcripts), and final demonstration/submission checks. CUDA is deferred. Keep access to infrastructure details and private transcripts restricted to authorized recipients; do not commit credentials, keys, tokens or unrelated private conversations.
+
+
+## CUDA extension
+
+See [CUDA results and reproducibility](CUDA_RESULTS.md).

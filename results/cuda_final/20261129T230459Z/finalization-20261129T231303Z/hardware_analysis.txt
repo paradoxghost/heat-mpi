@@ -1,0 +1,8 @@
+GPU copy bandwidth: 918.997 GB/s
+Measured FP64 microbenchmark: 1083.729 GFLOPS
+N=8192 nominal stencil bandwidth: 923.791 GB/s
+N=8192 nominal stencil throughput: 346.422 GFLOPS
+Nominal bandwidth / copy benchmark: 100.52%
+Nominal arithmetic / FP64 benchmark: 31.97%
+Best global GPU speedup: 49.405x
+PLOTS GENERATED: 3/3

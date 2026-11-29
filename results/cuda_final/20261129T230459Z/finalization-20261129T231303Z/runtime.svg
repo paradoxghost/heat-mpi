@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500" y="35" text-anchor="middle" font-size="23" font-family="Arial">CPU and GPU runtime (seconds, logarithmic)</text>
+<line x1="100" y1="470.0" x2="960" y2="470.0" stroke="#dddddd"/>
+<text x="88" y="475.0" text-anchor="end" font-family="Arial" font-size="13">0.001</text>
+<line x1="100" y1="392.0" x2="960" y2="392.0" stroke="#dddddd"/>
+<text x="88" y="397.0" text-anchor="end" font-family="Arial" font-size="13">0.01</text>
+<line x1="100" y1="314.0" x2="960" y2="314.0" stroke="#dddddd"/>
+<text x="88" y="319.0" text-anchor="end" font-family="Arial" font-size="13">0.1</text>
+<line x1="100" y1="236.0" x2="960" y2="236.0" stroke="#dddddd"/>
+<text x="88" y="241.0" text-anchor="end" font-family="Arial" font-size="13">1</text>
+<line x1="100" y1="158.0" x2="960" y2="158.0" stroke="#dddddd"/>
+<text x="88" y="163.0" text-anchor="end" font-family="Arial" font-size="13">10</text>
+<line x1="100" y1="80.0" x2="960" y2="80.0" stroke="#dddddd"/>
+<text x="88" y="85.0" text-anchor="end" font-family="Arial" font-size="13">100</text>
+<text x="100.0" y="495" text-anchor="middle" font-family="Arial" font-size="14">64</text>
+<text x="222.85714285714286" y="495" text-anchor="middle" font-family="Arial" font-size="14">128</text>
+<text x="345.7142857142857" y="495" text-anchor="middle" font-family="Arial" font-size="14">256</text>
+<text x="468.57142857142856" y="495" text-anchor="middle" font-family="Arial" font-size="14">512</text>
+<text x="591.4285714285714" y="495" text-anchor="middle" font-family="Arial" font-size="14">1024</text>
+<text x="714.2857142857143" y="495" text-anchor="middle" font-family="Arial" font-size="14">2048</text>
+<text x="837.1428571428571" y="495" text-anchor="middle" font-family="Arial" font-size="14">4096</text>
+<text x="960.0" y="495" text-anchor="middle" font-family="Arial" font-size="14">8192</text>
+<polyline points="100.0,454.0966422123335 222.85714285714286,405.30159119108555 345.7142857142857,359.03538987753865 468.57142857142856,319.98948907286 591.4285714285714,267.55284756524236 714.2857142857143,213.3638543070228 837.1428571428571,166.50285314267705 960.0,116.68858939301379" fill="none" stroke="#64748b" stroke-width="3"/>
+<circle cx="100.0" cy="454.0966422123335" r="5" fill="#64748b"/>
+<circle cx="222.85714285714286" cy="405.30159119108555" r="5" fill="#64748b"/>
+<circle cx="345.7142857142857" cy="359.03538987753865" r="5" fill="#64748b"/>
+<circle cx="468.57142857142856" cy="319.98948907286" r="5" fill="#64748b"/>
+<circle cx="591.4285714285714" cy="267.55284756524236" r="5" fill="#64748b"/>
+<circle cx="714.2857142857143" cy="213.3638543070228" r="5" fill="#64748b"/>
+<circle cx="837.1428571428571" cy="166.50285314267705" r="5" fill="#64748b"/>
+<circle cx="960.0" cy="116.68858939301379" r="5" fill="#64748b"/>
+<line x1="140" y1="565" x2="172" y2="565" stroke="#64748b" stroke-width="4"/>
+<text x="182" y="570" font-family="Arial" font-size="14">Serial CPU</text>
+<polyline points="100.0,449.4403558845486 222.85714285714286,448.74965031221984 345.7142857142857,445.08750878269024 468.57142857142856,427.04499413332877 591.4285714285714,390.04232326904787 714.2857142857143,345.477975467874 837.1428571428571,295.7702348396101 960.0,248.31862456379235" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100.0" cy="449.4403558845486" r="5" fill="#2563eb"/>
+<circle cx="222.85714285714286" cy="448.74965031221984" r="5" fill="#2563eb"/>
+<circle cx="345.7142857142857" cy="445.08750878269024" r="5" fill="#2563eb"/>
+<circle cx="468.57142857142856" cy="427.04499413332877" r="5" fill="#2563eb"/>
+<circle cx="591.4285714285714" cy="390.04232326904787" r="5" fill="#2563eb"/>
+<circle cx="714.2857142857143" cy="345.477975467874" r="5" fill="#2563eb"/>
+<circle cx="837.1428571428571" cy="295.7702348396101" r="5" fill="#2563eb"/>
+<circle cx="960.0" cy="248.31862456379235" r="5" fill="#2563eb"/>
+<line x1="425" y1="565" x2="457" y2="565" stroke="#2563eb" stroke-width="4"/>
+<text x="467" y="570" font-family="Arial" font-size="14">GPU global</text>
+<polyline points="100.0,448.72991987084487 222.85714285714286,448.26684811701017 345.7142857142857,444.8279128412014 468.57142857142856,424.20451281326257 591.4285714285714,389.11974912917174 714.2857142857143,344.60960735129055 837.1428571428571,294.56797222083594 960.0,248.70582787412275" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="100.0" cy="448.72991987084487" r="5" fill="#16a34a"/>
+<circle cx="222.85714285714286" cy="448.26684811701017" r="5" fill="#16a34a"/>
+<circle cx="345.7142857142857" cy="444.8279128412014" r="5" fill="#16a34a"/>
+<circle cx="468.57142857142856" cy="424.20451281326257" r="5" fill="#16a34a"/>
+<circle cx="591.4285714285714" cy="389.11974912917174" r="5" fill="#16a34a"/>
+<circle cx="714.2857142857143" cy="344.60960735129055" r="5" fill="#16a34a"/>
+<circle cx="837.1428571428571" cy="294.56797222083594" r="5" fill="#16a34a"/>
+<circle cx="960.0" cy="248.70582787412275" r="5" fill="#16a34a"/>
+<line x1="710" y1="565" x2="742" y2="565" stroke="#16a34a" stroke-width="4"/>
+<text x="752" y="570" font-family="Arial" font-size="14">GPU shared</text>
+<text x="530" y="525" text-anchor="middle" font-family="Arial" font-size="16">Grid resolution N</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500" y="35" text-anchor="middle" font-size="23" font-family="Arial">GPU speedup relative to serial CPU</text>
+<line x1="100" y1="470.0" x2="960" y2="470.0" stroke="#dddddd"/>
+<text x="88" y="475.0" text-anchor="end" font-family="Arial" font-size="13">0</text>
+<line x1="100" y1="392.0" x2="960" y2="392.0" stroke="#dddddd"/>
+<text x="88" y="397.0" text-anchor="end" font-family="Arial" font-size="13">10.9</text>
+<line x1="100" y1="314.0" x2="960" y2="314.0" stroke="#dddddd"/>
+<text x="88" y="319.0" text-anchor="end" font-family="Arial" font-size="13">21.7</text>
+<line x1="100" y1="236.0" x2="960" y2="236.0" stroke="#dddddd"/>
+<text x="88" y="241.0" text-anchor="end" font-family="Arial" font-size="13">32.6</text>
+<line x1="100" y1="158.0" x2="960" y2="158.0" stroke="#dddddd"/>
+<text x="88" y="163.0" text-anchor="end" font-family="Arial" font-size="13">43.5</text>
+<line x1="100" y1="80.0" x2="960" y2="80.0" stroke="#dddddd"/>
+<text x="88" y="85.0" text-anchor="end" font-family="Arial" font-size="13">54.3</text>
+<text x="100.0" y="495" text-anchor="middle" font-family="Arial" font-size="14">64</text>
+<text x="222.85714285714286" y="495" text-anchor="middle" font-family="Arial" font-size="14">128</text>
+<text x="345.7142857142857" y="495" text-anchor="middle" font-family="Arial" font-size="14">256</text>
+<text x="468.57142857142856" y="495" text-anchor="middle" font-family="Arial" font-size="14">512</text>
+<text x="591.4285714285714" y="495" text-anchor="middle" font-family="Arial" font-size="14">1024</text>
+<text x="714.2857142857143" y="495" text-anchor="middle" font-family="Arial" font-size="14">2048</text>
+<text x="837.1428571428571" y="495" text-anchor="middle" font-family="Arial" font-size="14">4096</text>
+<text x="960.0" y="495" text-anchor="middle" font-family="Arial" font-size="14">8192</text>
+<line x1="100" y1="462.82369087914566" x2="960" y2="462.82369087914566" stroke="#777" stroke-dasharray="6 4"/>
+<polyline points="100.0,463.74531908064745 222.85714285714286,444.12218899428643 345.7142857142857,378.9807125232707 468.57142857142856,300.7971737644052 591.4285714285714,203.1427345495008 714.2857142857143,115.4545454545455 837.1428571428571,144.03177915840075 960.0,120.48510277428193" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100.0" cy="463.74531908064745" r="5" fill="#2563eb"/>
+<circle cx="222.85714285714286" cy="444.12218899428643" r="5" fill="#2563eb"/>
+<circle cx="345.7142857142857" cy="378.9807125232707" r="5" fill="#2563eb"/>
+<circle cx="468.57142857142856" cy="300.7971737644052" r="5" fill="#2563eb"/>
+<circle cx="591.4285714285714" cy="203.1427345495008" r="5" fill="#2563eb"/>
+<circle cx="714.2857142857143" cy="115.4545454545455" r="5" fill="#2563eb"/>
+<circle cx="837.1428571428571" cy="144.03177915840075" r="5" fill="#2563eb"/>
+<circle cx="960.0" cy="120.48510277428193" r="5" fill="#2563eb"/>
+<line x1="140" y1="565" x2="172" y2="565" stroke="#2563eb" stroke-width="4"/>
+<text x="182" y="570" font-family="Arial" font-size="14">GPU global</text>
+<polyline points="100.0,463.87512816785113 222.85714285714286,444.4883960004006 345.7142857142857,379.67555986761494 468.57142857142856,314.4065947417376 591.4285714285714,210.3124328254201 714.2857142857143,124.42764128563812 837.1428571428571,155.39788442438714 960.0,116.46709959950027" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="100.0" cy="463.87512816785113" r="5" fill="#16a34a"/>
+<circle cx="222.85714285714286" cy="444.4883960004006" r="5" fill="#16a34a"/>
+<circle cx="345.7142857142857" cy="379.67555986761494" r="5" fill="#16a34a"/>
+<circle cx="468.57142857142856" cy="314.4065947417376" r="5" fill="#16a34a"/>
+<circle cx="591.4285714285714" cy="210.3124328254201" r="5" fill="#16a34a"/>
+<circle cx="714.2857142857143" cy="124.42764128563812" r="5" fill="#16a34a"/>
+<circle cx="837.1428571428571" cy="155.39788442438714" r="5" fill="#16a34a"/>
+<circle cx="960.0" cy="116.46709959950027" r="5" fill="#16a34a"/>
+<line x1="425" y1="565" x2="457" y2="565" stroke="#16a34a" stroke-width="4"/>
+<text x="467" y="570" font-family="Arial" font-size="14">GPU shared</text>
+<text x="530" y="525" text-anchor="middle" font-family="Arial" font-size="16">Grid resolution N</text>
+</svg>
