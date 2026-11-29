@@ -1,0 +1,71 @@
+CONTENTION AND MODEL EVALUATION
+48 batches, 102 jobs; 16 groups, each with 3 independent batches.
+Per-process statistic: median of batch medians. Throughput: median of measured batch throughputs.
+M0 reconstructed from archived calibration, topology and original cost equations; all 48 archived predictions matched.
+M1: arithmetic average of the two measured contention factors for the machine and concurrency.
+M2: equivalent N=1+sqrt(nx*ny), log-N interpolation, endpoint clamping.
+Both: linear interpolation for concurrency 3; no fitting to MPI observations.
+Only computation is corrected; original communication and max-rank aggregation preserved.
+Square serial workloads approximate rectangular MPI subdomains; correction is empirical, not causal proof.
+Observed ranges are descriptive, not confidence intervals.
+
+CONTENTION FACTORS
+('master', 1024, 1): factor=1.000000 throughput gain=1.000000 spread=4.06%
+('master', 1024, 2): factor=1.055567 throughput gain=1.853208 spread=15.88%
+('master', 1024, 4): factor=1.760827 throughput gain=2.219606 spread=3.56%
+('master', 4096, 1): factor=1.000000 throughput gain=1.000000 spread=3.54%
+('master', 4096, 2): factor=1.026775 throughput gain=1.947059 spread=3.56%
+('master', 4096, 4): factor=1.625097 throughput gain=2.421696 spread=18.19%
+('worker1', 1024, 1): factor=1.000000 throughput gain=1.000000 spread=20.28%
+('worker1', 1024, 2): factor=1.692646 throughput gain=1.184959 spread=20.06%
+('worker1', 4096, 1): factor=1.000000 throughput gain=1.000000 spread=6.31%
+('worker1', 4096, 2): factor=1.513457 throughput gain=1.318499 spread=22.15%
+('worker2', 1024, 1): factor=1.000000 throughput gain=1.000000 spread=5.83%
+('worker2', 1024, 2): factor=1.012407 throughput gain=1.884611 spread=3.48%
+('worker2', 1024, 4): factor=1.671889 throughput gain=2.372066 spread=1.45%
+('worker2', 4096, 1): factor=1.000000 throughput gain=1.000000 spread=2.00%
+('worker2', 4096, 2): factor=1.015231 throughput gain=1.961725 spread=1.53%
+('worker2', 4096, 4): factor=1.637403 throughput gain=2.434530 spread=1.20%
+
+MODEL ERROR SUMMARY (percent; signed=(predicted/measured-1)*100)
+all                M0 n=48 MARE=40.5161 signed=-40.5161 median_abs=48.8968 max_abs=73.2346 improved=0 worsened=0 unchanged=48
+all                M1 n=48 MARE=29.6884 signed=-29.6884 median_abs=22.7455 max_abs=72.4996 improved=33 worsened=0 unchanged=15
+all                M2 n=48 MARE=29.5609 signed=-29.5609 median_abs=22.9742 max_abs=72.4276 improved=33 worsened=0 unchanged=15
+local              M0 n=18 MARE=23.9525 signed=-23.9525 median_abs=12.8907 max_abs=71.6551 improved=0 worsened=0 unchanged=18
+local              M1 n=18 MARE=14.2680 signed=-14.2680 median_abs=9.8961 max_abs=56.8828 improved=6 worsened=0 unchanged=12
+local              M2 n=18 MARE=14.1215 signed=-14.1215 median_abs=11.4538 max_abs=55.4361 improved=6 worsened=0 unchanged=12
+distributed        M0 n=30 MARE=50.4542 signed=-50.4542 median_abs=54.9408 max_abs=73.2346 improved=0 worsened=0 unchanged=30
+distributed        M1 n=30 MARE=38.9406 signed=-38.9406 median_abs=37.5824 max_abs=72.4996 improved=27 worsened=0 unchanged=3
+distributed        M2 n=30 MARE=38.8245 signed=-38.8245 median_abs=37.3271 max_abs=72.4276 improved=27 worsened=0 unchanged=3
+512                M0 n=16 MARE=45.4916 signed=-45.4916 median_abs=55.8702 max_abs=73.2346 improved=0 worsened=0 unchanged=16
+512                M1 n=16 MARE=43.0087 signed=-43.0087 median_abs=52.5090 max_abs=72.4996 improved=11 worsened=0 unchanged=5
+512                M2 n=16 MARE=42.7519 signed=-42.7519 median_abs=52.3820 max_abs=72.4276 improved=11 worsened=0 unchanged=5
+local_512          M0 n= 6 MARE=29.5306 signed=-29.5306 median_abs=14.7510 max_abs=71.6551 improved=0 worsened=0 unchanged=6
+local_512          M1 n= 6 MARE=24.1854 signed=-24.1854 median_abs=14.7510 max_abs=56.8828 improved=2 worsened=0 unchanged=4
+local_512          M2 n= 6 MARE=23.6619 signed=-23.6619 median_abs=14.7510 max_abs=55.4361 improved=2 worsened=0 unchanged=4
+distributed_512    M0 n=10 MARE=55.0683 signed=-55.0683 median_abs=58.3343 max_abs=73.2346 improved=0 worsened=0 unchanged=10
+distributed_512    M1 n=10 MARE=54.3027 signed=-54.3027 median_abs=57.5029 max_abs=72.4996 improved=9 worsened=0 unchanged=1
+distributed_512    M2 n=10 MARE=54.2058 signed=-54.2058 median_abs=57.4109 max_abs=72.4276 improved=9 worsened=0 unchanged=1
+2048               M0 n=16 MARE=39.8459 signed=-39.8459 median_abs=49.5424 max_abs=63.7017 improved=0 worsened=0 unchanged=16
+2048               M1 n=16 MARE=29.5291 signed=-29.5291 median_abs=32.7827 max_abs=53.8151 improved=10 worsened=0 unchanged=6
+2048               M2 n=16 MARE=28.2139 signed=-28.2139 median_abs=31.7398 max_abs=52.3463 improved=10 worsened=0 unchanged=6
+local_2048         M0 n= 6 MARE=22.5296 signed=-22.5296 median_abs=14.2709 max_abs=52.4151 improved=0 worsened=0 unchanged=6
+local_2048         M1 n= 6 MARE=11.0971 signed=-11.0971 median_abs=11.6550 max_abs=20.4163 improved=2 worsened=0 unchanged=4
+local_2048         M2 n= 6 MARE=9.9788 signed=-9.9788 median_abs=9.8649 max_abs=17.2869 improved=2 worsened=0 unchanged=4
+distributed_2048   M0 n=10 MARE=50.2357 signed=-50.2357 median_abs=55.6107 max_abs=63.7017 improved=0 worsened=0 unchanged=10
+distributed_2048   M1 n=10 MARE=40.5883 signed=-40.5883 median_abs=42.0377 max_abs=53.8151 improved=8 worsened=0 unchanged=2
+distributed_2048   M2 n=10 MARE=39.1550 signed=-39.1550 median_abs=40.0212 max_abs=52.3463 improved=8 worsened=0 unchanged=2
+8192               M0 n=16 MARE=36.2106 signed=-36.2106 median_abs=46.8740 max_abs=60.5356 improved=0 worsened=0 unchanged=16
+8192               M1 n=16 MARE=16.5273 signed=-16.5273 median_abs=14.7299 max_abs=36.0496 improved=12 worsened=0 unchanged=4
+8192               M2 n=16 MARE=17.7168 signed=-17.7168 median_abs=15.8890 max_abs=37.2496 improved=12 worsened=0 unchanged=4
+local_8192         M0 n= 6 MARE=19.7973 signed=-19.7973 median_abs=8.6295 max_abs=46.7523 improved=0 worsened=0 unchanged=6
+local_8192         M1 n= 6 MARE=7.5216 signed=-7.5216 median_abs=8.6295 max_abs=9.9319 improved=2 worsened=0 unchanged=4
+local_8192         M2 n= 6 MARE=8.7238 signed=-8.7238 median_abs=8.6295 max_abs=13.5379 improved=2 worsened=0 unchanged=4
+distributed_8192   M0 n=10 MARE=46.0587 signed=-46.0587 median_abs=49.3628 max_abs=60.5356 improved=0 worsened=0 unchanged=10
+distributed_8192   M1 n=10 MARE=21.9308 signed=-21.9308 median_abs=19.5209 max_abs=36.0496 improved=10 worsened=0 unchanged=0
+distributed_8192   M2 n=10 MARE=23.1126 signed=-23.1126 median_abs=20.5266 max_abs=37.2496 improved=10 worsened=0 unchanged=0
+
+WORKLOAD CORRECTION COVERAGE (rank/configuration rows)
+{'below': 166, 'within': 94, 'above': 16}
+Interpolated concurrency rows: 0/276
+Bottleneck rank changes: M1=0/48, M2=0/48
