@@ -1,0 +1,9 @@
+campaign,N,P,placement,decomp,median_seconds,min_seconds,max_seconds
+original baseline,8192,10,slot,blocks,35.86666556,35.577644299,36.256059231
+cloud baseline,8192,10,slot,blocks,15.020610749,14.84181632,15.050027567
+original halo,8192,10,slot,blocks,16.008258523,15.489882167,16.050087859
+cloud halo,8192,10,slot,blocks,13.719539444,13.169519768,15.967344478
+transport: TCP blocking,8192,10,slot,blocks,14.630801539,14.545888277,15.107775318
+transport: TCP overlap,8192,10,slot,blocks,12.968522882,12.558102714,13.564408883
+transport: Shared blocking,8192,10,slot,blocks,15.026072923,14.718800041,25.484614639
+transport: Shared overlap,8192,10,slot,blocks,13.061018178,12.836629359,13.1186499

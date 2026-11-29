@@ -1,0 +1,51 @@
+CONTROLLED CLOUD TRANSPORT: 84 runs, 28 groups, 42 transport pairs, 7 base configurations
+All gains use ratios of medians unless explicitly paired. Ranges are observed, not confidence intervals.
+Communication includes MPI waiting; stacked timing uses one rank of the median-runtime repetition.
+Historical comparisons are descriptive across separate campaigns.
+
+TRANSPORT COMPARISONS
+(2048, 4, 'slot', 'strips'): blocking gain=1.101956x overlap transport gain=1.140867x combined=1.155080x interaction=1.035311; fastest=shared overlap
+(2048, 4, 'slot', 'blocks'): blocking gain=1.100708x overlap transport gain=1.017484x combined=1.181269x interaction=0.924391; fastest=shared overlap
+(2048, 4, 'node', 'strips'): blocking gain=0.997685x overlap transport gain=0.979733x combined=1.460451x interaction=0.982006; fastest=tcp overlap
+(2048, 4, 'node', 'blocks'): blocking gain=1.000448x overlap transport gain=1.008424x combined=1.720191x interaction=1.007972; fastest=shared overlap
+(8192, 4, 'slot', 'blocks'): blocking gain=1.013458x overlap transport gain=1.089540x combined=1.057112x interaction=1.075071; fastest=shared overlap
+(8192, 10, 'slot', 'strips'): blocking gain=1.204971x overlap transport gain=1.061947x combined=1.433767x interaction=0.881305; fastest=shared overlap
+(8192, 10, 'slot', 'blocks'): blocking gain=0.973694x overlap transport gain=0.992918x combined=1.120188x interaction=1.019743; fastest=tcp overlap
+
+BEST CONFIGURATIONS
+(2048, 4, 'node', 'blocks') shared overlap 1.569955137s
+(8192, 10, 'slot', 'blocks') tcp overlap 12.968522882s
+Largest combined gain: 1.720191x (2048, 4, 'node', 'blocks')
+
+OBSERVED RANGE SEPARATION (candidate all faster)
+transport_blocking: 0/7
+transport_overlap: 0/7
+tcp_overlap: 3/7
+shared_overlap: 4/7
+combined: 4/7
+
+HIGHEST VARIABILITY
+(8192, 10, 'slot', 'blocks') shared blocking: 71.6476%
+(2048, 4, 'slot', 'strips') shared blocking: 31.7267%
+(8192, 10, 'slot', 'strips') tcp blocking: 31.0207%
+(2048, 4, 'node', 'blocks') shared blocking: 30.2191%
+(2048, 4, 'slot', 'blocks') tcp blocking: 30.1278%
+(2048, 4, 'slot', 'strips') tcp blocking: 29.0761%
+(2048, 4, 'node', 'strips') shared blocking: 28.1503%
+(8192, 10, 'slot', 'strips') shared blocking: 26.3884%
+
+PAIRED TRANSPORT GAINS
+(2048, 4, 'slot', 'strips') transport_blocking_gain: ratio of medians=1.101956 paired median=1.059975 paired range=[1.047180, 1.101956]
+(2048, 4, 'slot', 'strips') transport_overlap_gain: ratio of medians=1.140867 paired median=1.140867 paired range=[1.046007, 1.143372]
+(2048, 4, 'slot', 'blocks') transport_blocking_gain: ratio of medians=1.100708 paired median=1.142293 paired range=[0.946926, 1.196746]
+(2048, 4, 'slot', 'blocks') transport_overlap_gain: ratio of medians=1.017484 paired median=1.037796 paired range=[0.924882, 1.139284]
+(2048, 4, 'node', 'strips') transport_blocking_gain: ratio of medians=0.997685 paired median=0.991223 paired range=[0.862232, 1.048776]
+(2048, 4, 'node', 'strips') transport_overlap_gain: ratio of medians=0.979733 paired median=0.979733 paired range=[0.870286, 0.996064]
+(2048, 4, 'node', 'blocks') transport_blocking_gain: ratio of medians=1.000448 paired median=0.994304 paired range=[0.885940, 1.000448]
+(2048, 4, 'node', 'blocks') transport_overlap_gain: ratio of medians=1.008424 paired median=1.075183 paired range=[0.995354, 1.108482]
+(8192, 4, 'slot', 'blocks') transport_blocking_gain: ratio of medians=1.013458 paired median=1.009083 paired range=[0.990468, 1.018417]
+(8192, 4, 'slot', 'blocks') transport_overlap_gain: ratio of medians=1.089540 paired median=1.020707 paired range=[0.964175, 1.089540]
+(8192, 10, 'slot', 'strips') transport_blocking_gain: ratio of medians=1.204971 paired median=1.047182 paired range=[1.017228, 1.337910]
+(8192, 10, 'slot', 'strips') transport_overlap_gain: ratio of medians=1.061947 paired median=1.069016 paired range=[1.047557, 1.132936]
+(8192, 10, 'slot', 'blocks') transport_blocking_gain: ratio of medians=0.973694 paired median=0.968043 paired range=[0.592819, 0.994021]
+(8192, 10, 'slot', 'blocks') transport_overlap_gain: ratio of medians=0.992918 paired median=0.992918 paired range=[0.957271, 1.056696]
