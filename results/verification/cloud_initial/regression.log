@@ -1,0 +1,310 @@
+===== REGRESSION METADATA =====
+Sun Nov 29 13:14:43 UTC 2026
+heat-master
+59e75235a10796fa58f10f96888d3df05e6a45bb
+33ac882fbc028282c4a79a661754dd20a086deef0fa19ab9cb29fc85615f31f5  /home/kassisvito/heat-mpi-cloud-builds/baseline-build/heat
+f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef  /home/kassisvito/heat-mpi-cloud-builds/halo-build/heat
+23a21eed4989c256dd2235473c71c10590f32a8d580e2842c09c1145c0580108  /home/kassisvito/heat-mpi/hosts.cloud
+===== TEST A: THIN STRIPS =====
+
+===== CONFIGURATION: thin_C1_N11_P10_node =====
+decomp=serial P=1 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.687e-06 t_comp=1.687e-06 t_comm=0
+decomp=serial P=1 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.657e-06 t_comp=1.657e-06 t_comm=0
+SERIAL REFERENCES: PASS
+===== TEST: thin_C1_N11_P10_node_baseline_strips =====
+decomp=strips P=10 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.022117087 t_comp=1.4578e-05 t_comm=0.022108799 slowest_rank=2 t_comp_slowest=2.64399999999e-06 t_comm_slowest=0.022108799 gathered=1
+PASS [1/80]: thin_C1_N11_P10_node_baseline_strips
+===== TEST: thin_C1_N11_P10_node_halo_strips_blocking =====
+decomp=strips halo=blocking P=10 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.018204111 t_comp=3.764e-06 t_comm=0.018196946 slowest_rank=3 t_comp_slowest=2.47799999999e-06 t_comm_slowest=0.018196946 gathered=1
+PASS [2/80]: thin_C1_N11_P10_node_halo_strips_blocking
+===== TEST: thin_C1_N11_P10_node_halo_strips_nonblocking =====
+decomp=strips halo=nonblocking P=10 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.01476105 t_comp=3.666e-06 t_comm=0.014754116 slowest_rank=8 t_comp_slowest=2.167e-06 t_comm_slowest=0.014754116 gathered=1
+PASS [3/80]: thin_C1_N11_P10_node_halo_strips_nonblocking
+===== TEST: thin_C1_N11_P10_node_halo_strips_overlap =====
+decomp=strips halo=overlap P=10 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.019989964 t_comp=4.745e-06 t_comm=0.019980226 slowest_rank=0 t_comp_slowest=4.083e-06 t_comm_slowest=0.019980226 gathered=1
+PASS [4/80]: thin_C1_N11_P10_node_halo_strips_overlap
+===== TEST: thin_C1_N11_P10_node_baseline_blocks =====
+decomp=blocks P=10 px=2 py=5 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.02302577 t_comp=4.392e-06 t_comm=0.023018378 slowest_rank=5 t_comp_slowest=4.043e-06 t_comm_slowest=0.023018378 gathered=1
+PASS [5/80]: thin_C1_N11_P10_node_baseline_blocks
+===== TEST: thin_C1_N11_P10_node_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.031039349 t_comp=4.796e-06 t_comm=0.031031277 slowest_rank=5 t_comp_slowest=3.184e-06 t_comm_slowest=0.031031277 gathered=1
+PASS [6/80]: thin_C1_N11_P10_node_halo_blocks_blocking
+===== TEST: thin_C1_N11_P10_node_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.016058785 t_comp=0.000256577 t_comm=0.016050536 slowest_rank=7 t_comp_slowest=3.736e-06 t_comm_slowest=0.016050536 gathered=1
+PASS [7/80]: thin_C1_N11_P10_node_halo_blocks_nonblocking
+===== TEST: thin_C1_N11_P10_node_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.022708004 t_comp=5.008e-06 t_comm=0.022697592 slowest_rank=5 t_comp_slowest=5.008e-06 t_comm_slowest=0.022697592 gathered=1
+PASS [8/80]: thin_C1_N11_P10_node_halo_blocks_overlap
+
+===== CONFIGURATION: thin_C1_N11_P10_slot =====
+decomp=serial P=1 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.801e-06 t_comp=1.801e-06 t_comm=0
+decomp=serial P=1 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.556e-06 t_comp=1.556e-06 t_comm=0
+SERIAL REFERENCES: PASS
+===== TEST: thin_C1_N11_P10_slot_baseline_strips =====
+decomp=strips P=10 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.020408263 t_comp=8.3598e-05 t_comm=0.020366346 slowest_rank=3 t_comp_slowest=8.3598e-05 t_comm_slowest=0.020319076 gathered=1
+PASS [9/80]: thin_C1_N11_P10_slot_baseline_strips
+===== TEST: thin_C1_N11_P10_slot_halo_strips_blocking =====
+decomp=strips halo=blocking P=10 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.019562423 t_comp=5.4386e-05 t_comm=0.019555329 slowest_rank=6 t_comp_slowest=2.629e-06 t_comm_slowest=0.019555329 gathered=1
+PASS [10/80]: thin_C1_N11_P10_slot_halo_strips_blocking
+===== TEST: thin_C1_N11_P10_slot_halo_strips_nonblocking =====
+decomp=strips halo=nonblocking P=10 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.009896795 t_comp=2.681e-06 t_comm=0.009890203 slowest_rank=4 t_comp_slowest=2.481e-06 t_comm_slowest=0.009890203 gathered=1
+PASS [11/80]: thin_C1_N11_P10_slot_halo_strips_nonblocking
+===== TEST: thin_C1_N11_P10_slot_halo_strips_overlap =====
+decomp=strips halo=overlap P=10 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.012852054 t_comp=4.262e-06 t_comm=0.012842503 slowest_rank=3 t_comp_slowest=4.202e-06 t_comm_slowest=0.012842503 gathered=1
+PASS [12/80]: thin_C1_N11_P10_slot_halo_strips_overlap
+===== TEST: thin_C1_N11_P10_slot_baseline_blocks =====
+decomp=blocks P=10 px=2 py=5 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.022639643 t_comp=3.388e-06 t_comm=0.022634649 slowest_rank=2 t_comp_slowest=2.019e-06 t_comm_slowest=0.022634649 gathered=1
+PASS [13/80]: thin_C1_N11_P10_slot_baseline_blocks
+===== TEST: thin_C1_N11_P10_slot_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.022152216 t_comp=5.293e-06 t_comm=0.022144862 slowest_rank=4 t_comp_slowest=2.662e-06 t_comm_slowest=0.022144862 gathered=1
+PASS [14/80]: thin_C1_N11_P10_slot_halo_blocks_blocking
+===== TEST: thin_C1_N11_P10_slot_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.016001612 t_comp=4.508e-06 t_comm=0.015994833 slowest_rank=3 t_comp_slowest=2.561e-06 t_comm_slowest=0.015994833 gathered=1
+PASS [15/80]: thin_C1_N11_P10_slot_halo_blocks_nonblocking
+===== TEST: thin_C1_N11_P10_slot_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=1 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.031027625 t_comp=5.984e-06 t_comm=0.031013571 slowest_rank=4 t_comp_slowest=5.984e-06 t_comm_slowest=0.031013571 gathered=1
+PASS [16/80]: thin_C1_N11_P10_slot_halo_blocks_overlap
+
+===== CONFIGURATION: thin_C2_N11_P10_node =====
+decomp=serial P=1 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.665e-06 t_comp=1.665e-06 t_comm=0
+decomp=serial P=1 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.601e-06 t_comp=1.601e-06 t_comm=0
+SERIAL REFERENCES: PASS
+===== TEST: thin_C2_N11_P10_node_baseline_strips =====
+decomp=strips P=10 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.030751073 t_comp=3.613e-06 t_comm=0.030743096 slowest_rank=2 t_comp_slowest=2.003e-06 t_comm_slowest=0.030743096 gathered=1
+PASS [17/80]: thin_C2_N11_P10_node_baseline_strips
+===== TEST: thin_C2_N11_P10_node_halo_strips_blocking =====
+decomp=strips halo=blocking P=10 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.028500449 t_comp=3.444e-06 t_comm=0.028491912 slowest_rank=5 t_comp_slowest=2.712e-06 t_comm_slowest=0.028491912 gathered=1
+PASS [18/80]: thin_C2_N11_P10_node_halo_strips_blocking
+===== TEST: thin_C2_N11_P10_node_halo_strips_nonblocking =====
+decomp=strips halo=nonblocking P=10 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.033006107 t_comp=5.25300000006e-06 t_comm=0.032994052 slowest_rank=3 t_comp_slowest=4.43299999999e-06 t_comm_slowest=0.032994052 gathered=1
+PASS [19/80]: thin_C2_N11_P10_node_halo_strips_nonblocking
+===== TEST: thin_C2_N11_P10_node_halo_strips_overlap =====
+decomp=strips halo=overlap P=10 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.01956142 t_comp=3.446e-05 t_comm=0.019551354 slowest_rank=2 t_comp_slowest=3.662e-06 t_comm_slowest=0.019551354 gathered=1
+PASS [20/80]: thin_C2_N11_P10_node_halo_strips_overlap
+===== TEST: thin_C2_N11_P10_node_baseline_blocks =====
+decomp=blocks P=10 px=2 py=5 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.040914481 t_comp=4.459e-06 t_comm=0.040905996 slowest_rank=5 t_comp_slowest=2.812e-06 t_comm_slowest=0.040905996 gathered=1
+PASS [21/80]: thin_C2_N11_P10_node_baseline_blocks
+===== TEST: thin_C2_N11_P10_node_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.03105256 t_comp=4.214e-06 t_comm=0.031045682 slowest_rank=4 t_comp_slowest=2.539e-06 t_comm_slowest=0.031045682 gathered=1
+PASS [22/80]: thin_C2_N11_P10_node_halo_blocks_blocking
+===== TEST: thin_C2_N11_P10_node_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.018696858 t_comp=4.266e-06 t_comm=0.018688069 slowest_rank=0 t_comp_slowest=3.322e-06 t_comm_slowest=0.018688069 gathered=1
+PASS [23/80]: thin_C2_N11_P10_node_halo_blocks_nonblocking
+===== TEST: thin_C2_N11_P10_node_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.0177843 t_comp=6.797e-06 t_comm=0.017772816 slowest_rank=3 t_comp_slowest=5.447e-06 t_comm_slowest=0.017772816 gathered=1
+PASS [24/80]: thin_C2_N11_P10_node_halo_blocks_overlap
+
+===== CONFIGURATION: thin_C2_N11_P10_slot =====
+decomp=serial P=1 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.675e-06 t_comp=1.675e-06 t_comm=0
+decomp=serial P=1 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.553e-06 t_comp=1.553e-06 t_comm=0
+SERIAL REFERENCES: PASS
+===== TEST: thin_C2_N11_P10_slot_baseline_strips =====
+decomp=strips P=10 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.014563467 t_comp=4.436e-06 t_comm=0.01455676 slowest_rank=4 t_comp_slowest=2.007e-06 t_comm_slowest=0.01455676 gathered=1
+PASS [25/80]: thin_C2_N11_P10_slot_baseline_strips
+===== TEST: thin_C2_N11_P10_slot_halo_strips_blocking =====
+decomp=strips halo=blocking P=10 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.014394199 t_comp=3.802e-06 t_comm=0.01438728 slowest_rank=5 t_comp_slowest=2.392e-06 t_comm_slowest=0.01438728 gathered=1
+PASS [26/80]: thin_C2_N11_P10_slot_halo_strips_blocking
+===== TEST: thin_C2_N11_P10_slot_halo_strips_nonblocking =====
+decomp=strips halo=nonblocking P=10 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.010676191 t_comp=3.695e-06 t_comm=0.01066839 slowest_rank=2 t_comp_slowest=2.302e-06 t_comm_slowest=0.01066839 gathered=1
+PASS [27/80]: thin_C2_N11_P10_slot_halo_strips_nonblocking
+===== TEST: thin_C2_N11_P10_slot_halo_strips_overlap =====
+decomp=strips halo=overlap P=10 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.016251123 t_comp=4.843e-06 t_comm=0.016240127 slowest_rank=4 t_comp_slowest=4.589e-06 t_comm_slowest=0.016240127 gathered=1
+PASS [28/80]: thin_C2_N11_P10_slot_halo_strips_overlap
+===== TEST: thin_C2_N11_P10_slot_baseline_blocks =====
+decomp=blocks P=10 px=2 py=5 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.024416522 t_comp=3.685e-06 t_comm=0.024411861 slowest_rank=6 t_comp_slowest=1.679e-06 t_comm_slowest=0.024411861 gathered=1
+PASS [29/80]: thin_C2_N11_P10_slot_baseline_blocks
+===== TEST: thin_C2_N11_P10_slot_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.023484495 t_comp=3.5e-06 t_comm=0.023477775 slowest_rank=2 t_comp_slowest=2.721e-06 t_comm_slowest=0.023477775 gathered=1
+PASS [30/80]: thin_C2_N11_P10_slot_halo_blocks_blocking
+===== TEST: thin_C2_N11_P10_slot_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.015069559 t_comp=3.419e-06 t_comm=0.015061821 slowest_rank=4 t_comp_slowest=3.395e-06 t_comm_slowest=0.015061821 gathered=1
+PASS [31/80]: thin_C2_N11_P10_slot_halo_blocks_nonblocking
+===== TEST: thin_C2_N11_P10_slot_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=2 N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.018223474 t_comp=4.544e-06 t_comm=0.018213494 slowest_rank=4 t_comp_slowest=4.544e-06 t_comm_slowest=0.018213494 gathered=1
+PASS [32/80]: thin_C2_N11_P10_slot_halo_blocks_overlap
+
+===== CONFIGURATION: thin_CV_N11_P10_node =====
+decomp=serial P=1 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.852e-06 t_comp=1.852e-06 t_comm=0 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+decomp=serial P=1 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.828e-06 t_comp=1.828e-06 t_comm=0 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+SERIAL REFERENCES: PASS
+===== TEST: thin_CV_N11_P10_node_baseline_strips =====
+decomp=strips P=10 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.043753932 t_comp=4.195e-06 t_comm=0.043746101 slowest_rank=5 t_comp_slowest=3.33500000016e-06 t_comm_slowest=0.043746101 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [33/80]: thin_CV_N11_P10_node_baseline_strips
+===== TEST: thin_CV_N11_P10_node_halo_strips_blocking =====
+decomp=strips halo=blocking P=10 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.031381217 t_comp=0.00029608 t_comm=0.031371857 slowest_rank=2 t_comp_slowest=3.17200000004e-06 t_comm_slowest=0.031371857 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [34/80]: thin_CV_N11_P10_node_halo_strips_blocking
+===== TEST: thin_CV_N11_P10_node_halo_strips_nonblocking =====
+decomp=strips halo=nonblocking P=10 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.026907045 t_comp=4.02000000001e-06 t_comm=0.026897299 slowest_rank=0 t_comp_slowest=4.02000000001e-06 t_comm_slowest=0.026897299 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [35/80]: thin_CV_N11_P10_node_halo_strips_nonblocking
+===== TEST: thin_CV_N11_P10_node_halo_strips_overlap =====
+decomp=strips halo=overlap P=10 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.023394978 t_comp=4.329e-06 t_comm=0.023386792 slowest_rank=5 t_comp_slowest=2.776e-06 t_comm_slowest=0.023386792 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [36/80]: thin_CV_N11_P10_node_halo_strips_overlap
+===== TEST: thin_CV_N11_P10_node_baseline_blocks =====
+decomp=blocks P=10 px=2 py=5 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.027153421 t_comp=3.2612e-05 t_comm=0.027146474 slowest_rank=5 t_comp_slowest=2.90899999999e-06 t_comm_slowest=0.027146474 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [37/80]: thin_CV_N11_P10_node_baseline_blocks
+===== TEST: thin_CV_N11_P10_node_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.028695252 t_comp=3.758e-06 t_comm=0.028686917 slowest_rank=0 t_comp_slowest=3.758e-06 t_comm_slowest=0.028686917 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [38/80]: thin_CV_N11_P10_node_halo_blocks_blocking
+===== TEST: thin_CV_N11_P10_node_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.016464298 t_comp=3.521e-06 t_comm=0.016455811 slowest_rank=1 t_comp_slowest=2.991e-06 t_comm_slowest=0.016455811 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [39/80]: thin_CV_N11_P10_node_halo_blocks_nonblocking
+===== TEST: thin_CV_N11_P10_node_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.031038308 t_comp=1.6574e-05 t_comm=0.031025326 slowest_rank=1 t_comp_slowest=5.386e-06 t_comm_slowest=0.031025326 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [40/80]: thin_CV_N11_P10_node_halo_blocks_overlap
+
+===== CONFIGURATION: thin_CV_N11_P10_slot =====
+decomp=serial P=1 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.846e-06 t_comp=1.846e-06 t_comm=0 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+decomp=serial P=1 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=1.654e-06 t_comp=1.654e-06 t_comm=0 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+SERIAL REFERENCES: PASS
+===== TEST: thin_CV_N11_P10_slot_baseline_strips =====
+decomp=strips P=10 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.012988739 t_comp=3.7547e-05 t_comm=0.012981968 slowest_rank=3 t_comp_slowest=3.281e-06 t_comm_slowest=0.012981968 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [41/80]: thin_CV_N11_P10_slot_baseline_strips
+===== TEST: thin_CV_N11_P10_slot_halo_strips_blocking =====
+decomp=strips halo=blocking P=10 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.021193718 t_comp=2.964e-06 t_comm=0.021187083 slowest_rank=5 t_comp_slowest=2.74400000002e-06 t_comm_slowest=0.021187083 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [42/80]: thin_CV_N11_P10_slot_halo_strips_blocking
+===== TEST: thin_CV_N11_P10_slot_halo_strips_nonblocking =====
+decomp=strips halo=nonblocking P=10 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.01737098 t_comp=3.304e-06 t_comm=0.01736413 slowest_rank=3 t_comp_slowest=2.744e-06 t_comm_slowest=0.01736413 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [43/80]: thin_CV_N11_P10_slot_halo_strips_nonblocking
+===== TEST: thin_CV_N11_P10_slot_halo_strips_overlap =====
+decomp=strips halo=overlap P=10 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.016130486 t_comp=4.765e-06 t_comm=0.016118442 slowest_rank=3 t_comp_slowest=4.765e-06 t_comm_slowest=0.016118442 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [44/80]: thin_CV_N11_P10_slot_halo_strips_overlap
+===== TEST: thin_CV_N11_P10_slot_baseline_blocks =====
+decomp=blocks P=10 px=2 py=5 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.015924649 t_comp=3.059e-06 t_comm=0.015919708 slowest_rank=2 t_comp_slowest=2.524e-06 t_comm_slowest=0.015919708 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [45/80]: thin_CV_N11_P10_slot_baseline_blocks
+===== TEST: thin_CV_N11_P10_slot_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.02071671 t_comp=3.775e-06 t_comm=0.02070908 slowest_rank=4 t_comp_slowest=3.09e-06 t_comm_slowest=0.02070908 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [46/80]: thin_CV_N11_P10_slot_halo_blocks_blocking
+===== TEST: thin_CV_N11_P10_slot_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.019410972 t_comp=4.188e-06 t_comm=0.019402027 slowest_rank=4 t_comp_slowest=3.125e-06 t_comm_slowest=0.019402027 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [47/80]: thin_CV_N11_P10_slot_halo_blocks_nonblocking
+===== TEST: thin_CV_N11_P10_slot_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=V N=11 steps=10 r=0.25 t_final=0.0206611570248 t_total=0.016012442 t_comp=4.823e-06 t_comm=0.016003276 slowest_rank=4 t_comp_slowest=4.22700000001e-06 t_comm_slowest=0.016003276 gathered=1 err_inf=0.0036829075317 err_l2_h=0.00187952066238
+PASS [48/80]: thin_CV_N11_P10_slot_halo_blocks_overlap
+===== TEST B: FIXED PHYSICAL TIME =====
+
+===== CONFIGURATION: fixedT_C1_N17_P6_node =====
+decomp=serial P=1 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=5.85e-06 t_comp=5.85e-06 t_comm=0
+decomp=serial P=1 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=5.675e-06 t_comp=5.675e-06 t_comm=0
+SERIAL REFERENCES: PASS
+===== TEST: fixedT_C1_N17_P6_node_baseline_strips =====
+decomp=strips P=6 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.026228156 t_comp=8.81899999999e-06 t_comm=0.026197733 slowest_rank=3 t_comp_slowest=8.32799999999e-06 t_comm_slowest=0.026197733 gathered=1
+PASS [49/80]: fixedT_C1_N17_P6_node_baseline_strips
+===== TEST: fixedT_C1_N17_P6_node_halo_strips_blocking =====
+decomp=strips halo=blocking P=6 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.025235002 t_comp=8.7989999998e-06 t_comm=0.025218951 slowest_rank=0 t_comp_slowest=8.7989999998e-06 t_comm_slowest=0.025218951 gathered=1
+PASS [50/80]: fixedT_C1_N17_P6_node_halo_strips_blocking
+===== TEST: fixedT_C1_N17_P6_node_halo_strips_nonblocking =====
+decomp=strips halo=nonblocking P=6 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.038051708 t_comp=1.1896e-05 t_comm=0.038029483 slowest_rank=1 t_comp_slowest=1.1896e-05 t_comm_slowest=0.038029483 gathered=1
+PASS [51/80]: fixedT_C1_N17_P6_node_halo_strips_nonblocking
+===== TEST: fixedT_C1_N17_P6_node_halo_strips_overlap =====
+decomp=strips halo=overlap P=6 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.024022332 t_comp=1.309e-05 t_comm=0.024000749 slowest_rank=3 t_comp_slowest=1.16e-05 t_comm_slowest=0.024000749 gathered=1
+PASS [52/80]: fixedT_C1_N17_P6_node_halo_strips_overlap
+===== TEST: fixedT_C1_N17_P6_node_baseline_blocks =====
+decomp=blocks P=6 px=2 py=3 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.037443564 t_comp=1.1919e-05 t_comm=0.037424638 slowest_rank=0 t_comp_slowest=1.1919e-05 t_comm_slowest=0.037424638 gathered=1
+PASS [53/80]: fixedT_C1_N17_P6_node_baseline_blocks
+===== TEST: fixedT_C1_N17_P6_node_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=6 px=2 py=3 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.035826397 t_comp=1.1507e-05 t_comm=0.035808541 slowest_rank=0 t_comp_slowest=1.0031e-05 t_comm_slowest=0.035808541 gathered=1
+PASS [54/80]: fixedT_C1_N17_P6_node_halo_blocks_blocking
+===== TEST: fixedT_C1_N17_P6_node_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=6 px=2 py=3 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.024733858 t_comp=1.158e-05 t_comm=0.024713017 slowest_rank=3 t_comp_slowest=1.056e-05 t_comm_slowest=0.024713017 gathered=1
+PASS [55/80]: fixedT_C1_N17_P6_node_halo_blocks_nonblocking
+===== TEST: fixedT_C1_N17_P6_node_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=6 px=2 py=3 case=1 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.019078362 t_comp=2.844e-05 t_comm=0.01904093 slowest_rank=0 t_comp_slowest=2.844e-05 t_comm_slowest=0.01904093 gathered=1
+PASS [56/80]: fixedT_C1_N17_P6_node_halo_blocks_overlap
+
+===== CONFIGURATION: fixedT_C2_N17_P6_node =====
+decomp=serial P=1 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=5.63e-06 t_comp=5.63e-06 t_comm=0
+decomp=serial P=1 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=5.543e-06 t_comp=5.543e-06 t_comm=0
+SERIAL REFERENCES: PASS
+===== TEST: fixedT_C2_N17_P6_node_baseline_strips =====
+decomp=strips P=6 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.043141311 t_comp=1.34320000001e-05 t_comm=0.043126827 slowest_rank=3 t_comp_slowest=7.63e-06 t_comm_slowest=0.043126827 gathered=1
+PASS [57/80]: fixedT_C2_N17_P6_node_baseline_strips
+===== TEST: fixedT_C2_N17_P6_node_halo_strips_blocking =====
+decomp=strips halo=blocking P=6 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.028858626 t_comp=1.0842e-05 t_comm=0.028839508 slowest_rank=0 t_comp_slowest=1.0842e-05 t_comm_slowest=0.028839508 gathered=1
+PASS [58/80]: fixedT_C2_N17_P6_node_halo_strips_blocking
+===== TEST: fixedT_C2_N17_P6_node_halo_strips_nonblocking =====
+decomp=strips halo=nonblocking P=6 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.022095291 t_comp=1.731e-05 t_comm=0.022082193 slowest_rank=2 t_comp_slowest=6.87599999999e-06 t_comm_slowest=0.022082193 gathered=1
+PASS [59/80]: fixedT_C2_N17_P6_node_halo_strips_nonblocking
+===== TEST: fixedT_C2_N17_P6_node_halo_strips_overlap =====
+decomp=strips halo=overlap P=6 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.033237915 t_comp=1.3659e-05 t_comm=0.03321348 slowest_rank=1 t_comp_slowest=1.3659e-05 t_comm_slowest=0.03321348 gathered=1
+PASS [60/80]: fixedT_C2_N17_P6_node_halo_strips_overlap
+===== TEST: fixedT_C2_N17_P6_node_baseline_blocks =====
+decomp=blocks P=6 px=2 py=3 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.042615862 t_comp=1.2366e-05 t_comm=0.042598404 slowest_rank=0 t_comp_slowest=1.1542e-05 t_comm_slowest=0.042598404 gathered=1
+PASS [61/80]: fixedT_C2_N17_P6_node_baseline_blocks
+===== TEST: fixedT_C2_N17_P6_node_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=6 px=2 py=3 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.034645374 t_comp=1.0285e-05 t_comm=0.034627629 slowest_rank=0 t_comp_slowest=9.756e-06 t_comm_slowest=0.034627629 gathered=1
+PASS [62/80]: fixedT_C2_N17_P6_node_halo_blocks_blocking
+===== TEST: fixedT_C2_N17_P6_node_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=6 px=2 py=3 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.024878016 t_comp=1.2623e-05 t_comm=0.02486297 slowest_rank=0 t_comp_slowest=9.106e-06 t_comm_slowest=0.024860908 gathered=1
+PASS [63/80]: fixedT_C2_N17_P6_node_halo_blocks_nonblocking
+===== TEST: fixedT_C2_N17_P6_node_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=6 px=2 py=3 case=2 N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.026512701 t_comp=2.0955e-05 t_comm=0.026489581 slowest_rank=3 t_comp_slowest=1.2616e-05 t_comm_slowest=0.026489581 gathered=1
+PASS [64/80]: fixedT_C2_N17_P6_node_halo_blocks_overlap
+
+===== CONFIGURATION: fixedT_CV_N17_P6_node =====
+decomp=serial P=1 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=5.578e-06 t_comp=5.578e-06 t_comm=0 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+decomp=serial P=1 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=5.505e-06 t_comp=5.505e-06 t_comm=0 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+SERIAL REFERENCES: PASS
+===== TEST: fixedT_CV_N17_P6_node_baseline_strips =====
+decomp=strips P=6 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.027390647 t_comp=7.74600000001e-06 t_comm=0.027378689 slowest_rank=3 t_comp_slowest=6.29400000001e-06 t_comm_slowest=0.027378689 gathered=1 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+PASS [65/80]: fixedT_CV_N17_P6_node_baseline_strips
+===== TEST: fixedT_CV_N17_P6_node_halo_strips_blocking =====
+decomp=strips halo=blocking P=6 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.0352193 t_comp=2.6297e-05 t_comm=0.035185452 slowest_rank=3 t_comp_slowest=2.6297e-05 t_comm_slowest=0.035185452 gathered=1 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+PASS [66/80]: fixedT_CV_N17_P6_node_halo_strips_blocking
+===== TEST: fixedT_CV_N17_P6_node_halo_strips_nonblocking =====
+decomp=strips halo=nonblocking P=6 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.02468844 t_comp=9.227e-06 t_comm=0.024673606 slowest_rank=3 t_comp_slowest=7.439e-06 t_comm_slowest=0.024673606 gathered=1 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+PASS [67/80]: fixedT_CV_N17_P6_node_halo_strips_nonblocking
+===== TEST: fixedT_CV_N17_P6_node_halo_strips_overlap =====
+decomp=strips halo=overlap P=6 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.03209976 t_comp=4.2698e-05 t_comm=0.032074997 slowest_rank=1 t_comp_slowest=1.3953e-05 t_comm_slowest=0.032074997 gathered=1 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+PASS [68/80]: fixedT_CV_N17_P6_node_halo_strips_overlap
+===== TEST: fixedT_CV_N17_P6_node_baseline_blocks =====
+decomp=blocks P=6 px=2 py=3 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.039337398 t_comp=1.112e-05 t_comm=0.03931898 slowest_rank=4 t_comp_slowest=1.1049e-05 t_comm_slowest=0.03931898 gathered=1 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+PASS [69/80]: fixedT_CV_N17_P6_node_baseline_blocks
+===== TEST: fixedT_CV_N17_P6_node_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=6 px=2 py=3 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.045819648 t_comp=1.9789e-05 t_comm=0.045801135 slowest_rank=0 t_comp_slowest=1.14569999998e-05 t_comm_slowest=0.045801135 gathered=1 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+PASS [70/80]: fixedT_CV_N17_P6_node_halo_blocks_blocking
+===== TEST: fixedT_CV_N17_P6_node_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=6 px=2 py=3 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.034917088 t_comp=1.6246e-05 t_comm=0.034901152 slowest_rank=5 t_comp_slowest=8.67499999999e-06 t_comm_slowest=0.034901152 gathered=1 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+PASS [71/80]: fixedT_CV_N17_P6_node_halo_blocks_nonblocking
+===== TEST: fixedT_CV_N17_P6_node_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=6 px=2 py=3 case=V N=17 steps=19 r=0.197736842105 t_final=0.013 t_total=0.026403997 t_comp=1.731e-05 t_comm=0.026363433 slowest_rank=3 t_comp_slowest=1.5398e-05 t_comm_slowest=0.026363433 gathered=1 err_inf=0.000773742331229 err_l2_h=0.000390193054738
+PASS [72/80]: fixedT_CV_N17_P6_node_halo_blocks_overlap
+===== TEST C: THIN CARTESIAN BLOCKS =====
+
+===== CONFIGURATION: thinblocks_CV_N6_P10_node =====
+decomp=serial P=1 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=7.95e-07 t_comp=7.95e-07 t_comm=0 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+decomp=serial P=1 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=1.036e-06 t_comp=1.036e-06 t_comm=0 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+SERIAL REFERENCES: PASS
+===== TEST: thinblocks_CV_N6_P10_node_baseline_blocks =====
+decomp=blocks P=10 px=2 py=5 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=0.036693059 t_comp=3.4811e-05 t_comm=0.03668397 slowest_rank=4 t_comp_slowest=3.717e-06 t_comm_slowest=0.03668397 gathered=1 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+PASS [73/80]: thinblocks_CV_N6_P10_node_baseline_blocks
+===== TEST: thinblocks_CV_N6_P10_node_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=0.02750218 t_comp=4.092e-06 t_comm=0.027496998 slowest_rank=5 t_comp_slowest=2.23899999999e-06 t_comm_slowest=0.027496998 gathered=1 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+PASS [74/80]: thinblocks_CV_N6_P10_node_halo_blocks_blocking
+===== TEST: thinblocks_CV_N6_P10_node_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=0.019311725 t_comp=3.411e-06 t_comm=0.019304844 slowest_rank=0 t_comp_slowest=2.621e-06 t_comm_slowest=0.019304844 gathered=1 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+PASS [75/80]: thinblocks_CV_N6_P10_node_halo_blocks_nonblocking
+===== TEST: thinblocks_CV_N6_P10_node_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=0.022915037 t_comp=0.000175348 t_comm=0.022904346 slowest_rank=2 t_comp_slowest=4.099e-06 t_comm_slowest=0.022904346 gathered=1 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+PASS [76/80]: thinblocks_CV_N6_P10_node_halo_blocks_overlap
+
+===== CONFIGURATION: thinblocks_CV_N6_P10_slot =====
+decomp=serial P=1 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=8.33e-07 t_comp=8.33e-07 t_comm=0 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+decomp=serial P=1 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=8.75e-07 t_comp=8.75e-07 t_comm=0 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+SERIAL REFERENCES: PASS
+===== TEST: thinblocks_CV_N6_P10_slot_baseline_blocks =====
+decomp=blocks P=10 px=2 py=5 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=0.014168287 t_comp=2.905e-06 t_comm=0.01416207 slowest_rank=2 t_comp_slowest=2.117e-06 t_comm_slowest=0.01416207 gathered=1 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+PASS [77/80]: thinblocks_CV_N6_P10_slot_baseline_blocks
+===== TEST: thinblocks_CV_N6_P10_slot_halo_blocks_blocking =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=0.019494013 t_comp=2.904e-06 t_comm=0.019488307 slowest_rank=2 t_comp_slowest=1.856e-06 t_comm_slowest=0.019488307 gathered=1 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+PASS [78/80]: thinblocks_CV_N6_P10_slot_halo_blocks_blocking
+===== TEST: thinblocks_CV_N6_P10_slot_halo_blocks_nonblocking =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=0.02289869 t_comp=3.725e-06 t_comm=0.022890295 slowest_rank=2 t_comp_slowest=2.574e-06 t_comm_slowest=0.022890295 gathered=1 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+PASS [79/80]: thinblocks_CV_N6_P10_slot_halo_blocks_nonblocking
+===== TEST: thinblocks_CV_N6_P10_slot_halo_blocks_overlap =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=V N=6 steps=10 r=0.25 t_final=0.0694444444444 t_total=0.019348285 t_comp=0.000186345 t_comm=0.019336835 slowest_rank=2 t_comp_slowest=4.537e-06 t_comm_slowest=0.019336835 gathered=1 err_inf=0.0166045549408 err_l2_h=0.00830227747042
+PASS [80/80]: thinblocks_CV_N6_P10_slot_halo_blocks_overlap
+
+========================================
+REGRESSION TESTS PASSED: 80/80
+========================================
+ALL CLOUD REGRESSION TESTS PASSED

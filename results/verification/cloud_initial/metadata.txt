@@ -1,0 +1,24 @@
+Architecture: three-node cloud cluster
+Total MPI slots: 10
+Smoke comparisons: 24/24
+Regression comparisons: 80/80
+Distributed comparisons: 104/104
+Comparison method: bit-for-bit equality
+Transport: TCP,self over tailscale0
+Binding: none
+
+Repository commit:
+59e75235a10796fa58f10f96888d3df05e6a45bb
+
+Baseline source commit:
+72f75860cb2696ad57cde73b677aaae5304841f2
+
+Halo solver source commit:
+2f6d8965e1c06a3dfafdcced7a5a950944ad25a0
+
+Executable fingerprints:
+33ac882fbc028282c4a79a661754dd20a086deef0fa19ab9cb29fc85615f31f5  /home/kassisvito/heat-mpi-cloud-builds/baseline-build/heat
+f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef  /home/kassisvito/heat-mpi-cloud-builds/halo-build/heat
+
+Hostfile fingerprint:
+23a21eed4989c256dd2235473c71c10590f32a8d580e2842c09c1145c0580108  hosts.cloud

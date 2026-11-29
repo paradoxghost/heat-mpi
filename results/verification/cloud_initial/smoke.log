@@ -1,0 +1,140 @@
+===== EXPERIMENT METADATA =====
+Sun Nov 29 13:12:29 UTC 2026
+heat-master
+59e75235a10796fa58f10f96888d3df05e6a45bb
+33ac882fbc028282c4a79a661754dd20a086deef0fa19ab9cb29fc85615f31f5  /home/kassisvito/heat-mpi-cloud-builds/baseline-build/heat
+f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef  /home/kassisvito/heat-mpi-cloud-builds/halo-build/heat
+23a21eed4989c256dd2235473c71c10590f32a8d580e2842c09c1145c0580108  /home/kassisvito/heat-mpi/hosts.cloud
+===== BASELINE SERIAL REFERENCE =====
+decomp=serial P=1 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=7.247e-06 t_comp=7.247e-06 t_comm=0
+===== OPTIMIZED SERIAL REFERENCE =====
+decomp=serial P=1 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=1.2731e-05 t_comp=1.2731e-05 t_comm=0
+SERIAL COMPARISON: PASS
+
+===== TEST: baseline_strips_3_node =====
+decomp=strips P=3 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.03544075 t_comp=1.1466e-05 t_comm=0.035422026 slowest_rank=1 t_comp_slowest=1.1466e-05 t_comm_slowest=0.035422026 gathered=1
+PASS: baseline_strips_3_node
+
+===== TEST: halo_strips_blocking_3_node =====
+decomp=strips halo=blocking P=3 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.026300854 t_comp=1.3239e-05 t_comm=0.026283265 slowest_rank=1 t_comp_slowest=1.0772e-05 t_comm_slowest=0.026283265 gathered=1
+PASS: halo_strips_blocking_3_node
+
+===== TEST: halo_strips_nonblocking_3_node =====
+decomp=strips halo=nonblocking P=3 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.020929163 t_comp=1.074e-05 t_comm=0.020910489 slowest_rank=1 t_comp_slowest=1.074e-05 t_comm_slowest=0.020910489 gathered=1
+PASS: halo_strips_nonblocking_3_node
+
+===== TEST: halo_strips_overlap_3_node =====
+decomp=strips halo=overlap P=3 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.023996267 t_comp=1.6026e-05 t_comm=0.023970892 slowest_rank=1 t_comp_slowest=1.4468e-05 t_comm_slowest=0.023970892 gathered=1
+PASS: halo_strips_overlap_3_node
+
+===== TEST: baseline_blocks_3_node =====
+decomp=blocks P=3 px=1 py=3 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.019336686 t_comp=1.0649e-05 t_comm=0.019320227 slowest_rank=1 t_comp_slowest=1.0649e-05 t_comm_slowest=0.019320227 gathered=1
+PASS: baseline_blocks_3_node
+
+===== TEST: halo_blocks_blocking_3_node =====
+decomp=blocks halo=blocking P=3 px=1 py=3 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.020127246 t_comp=1.071e-05 t_comm=0.019993069 slowest_rank=0 t_comp_slowest=9.23e-06 t_comm_slowest=0.019993069 gathered=1
+PASS: halo_blocks_blocking_3_node
+
+===== TEST: halo_blocks_nonblocking_3_node =====
+decomp=blocks halo=nonblocking P=3 px=1 py=3 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.010913564 t_comp=1.0428e-05 t_comm=0.010901422 slowest_rank=2 t_comp_slowest=6.904e-06 t_comm_slowest=0.010901422 gathered=1
+PASS: halo_blocks_nonblocking_3_node
+
+===== TEST: halo_blocks_overlap_3_node =====
+decomp=blocks halo=overlap P=3 px=1 py=3 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.011549189 t_comp=1.6576e-05 t_comm=0.011522748 slowest_rank=1 t_comp_slowest=1.6576e-05 t_comm_slowest=0.011522748 gathered=1
+PASS: halo_blocks_overlap_3_node
+
+===== TEST: baseline_strips_10_slot =====
+decomp=strips P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.0495602 t_comp=1.157e-05 t_comm=0.049546311 slowest_rank=2 t_comp_slowest=7.25e-06 t_comm_slowest=0.049546311 gathered=1
+PASS: baseline_strips_10_slot
+
+===== TEST: halo_strips_blocking_10_slot =====
+decomp=strips halo=blocking P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.077354098 t_comp=2.8798e-05 t_comm=0.077333607 slowest_rank=3 t_comp_slowest=9.52499999999e-06 t_comm_slowest=0.077333607 gathered=1
+PASS: halo_strips_blocking_10_slot
+
+===== TEST: halo_strips_nonblocking_10_slot =====
+decomp=strips halo=nonblocking P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.039781536 t_comp=2.5846e-05 t_comm=0.039765211 slowest_rank=3 t_comp_slowest=7.834e-06 t_comm_slowest=0.039765211 gathered=1
+PASS: halo_strips_nonblocking_10_slot
+
+===== TEST: halo_strips_overlap_10_slot =====
+decomp=strips halo=overlap P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.064422461 t_comp=1.677e-05 t_comm=0.064403624 slowest_rank=1 t_comp_slowest=1.0189e-05 t_comm_slowest=0.064403624 gathered=1
+PASS: halo_strips_overlap_10_slot
+
+===== TEST: baseline_blocks_10_slot =====
+decomp=blocks P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.032759869 t_comp=8.18400000001e-06 t_comm=0.032716289 slowest_rank=4 t_comp_slowest=5.70800000001e-06 t_comm_slowest=0.032716289 gathered=1
+PASS: baseline_blocks_10_slot
+
+===== TEST: halo_blocks_blocking_10_slot =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.121197368 t_comp=1.7258e-05 t_comm=0.121175089 slowest_rank=1 t_comp_slowest=1.286e-05 t_comm_slowest=0.121175089 gathered=1
+PASS: halo_blocks_blocking_10_slot
+
+===== TEST: halo_blocks_nonblocking_10_slot =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.032146363 t_comp=8.3799e-05 t_comm=0.03213035 slowest_rank=4 t_comp_slowest=6.91999999999e-06 t_comm_slowest=0.03213035 gathered=1
+PASS: halo_blocks_nonblocking_10_slot
+
+===== TEST: halo_blocks_overlap_10_slot =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.032520625 t_comp=0.000186583 t_comm=0.032323309 slowest_rank=2 t_comp_slowest=0.000186583 t_comm_slowest=0.032323309 gathered=1
+PASS: halo_blocks_overlap_10_slot
+
+===== TEST: baseline_strips_10_node =====
+decomp=strips P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.036788654 t_comp=1.0896e-05 t_comm=0.036771302 slowest_rank=2 t_comp_slowest=1.0255e-05 t_comm_slowest=0.036771302 gathered=1
+PASS: baseline_strips_10_node
+
+===== TEST: halo_strips_blocking_10_node =====
+decomp=strips halo=blocking P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.037019358 t_comp=0.000124373 t_comm=0.036970709 slowest_rank=3 t_comp_slowest=4.0891e-05 t_comm_slowest=0.036970709 gathered=1
+PASS: halo_strips_blocking_10_node
+
+===== TEST: halo_strips_nonblocking_10_node =====
+decomp=strips halo=nonblocking P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.034024954 t_comp=9.62899999999e-06 t_comm=0.034006138 slowest_rank=5 t_comp_slowest=9.01899999999e-06 t_comm_slowest=0.034006138 gathered=1
+PASS: halo_strips_nonblocking_10_node
+
+===== TEST: halo_strips_overlap_10_node =====
+decomp=strips halo=overlap P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.050156612 t_comp=1.6484e-05 t_comm=0.050127412 slowest_rank=0 t_comp_slowest=1.6484e-05 t_comm_slowest=0.050127412 gathered=1
+PASS: halo_strips_overlap_10_node
+
+===== TEST: baseline_blocks_10_node =====
+decomp=blocks P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.046358098 t_comp=0.00036942 t_comm=0.046341054 slowest_rank=0 t_comp_slowest=8.412e-06 t_comm_slowest=0.046341054 gathered=1
+PASS: baseline_blocks_10_node
+
+===== TEST: halo_blocks_blocking_10_node =====
+decomp=blocks halo=blocking P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.058670735 t_comp=0.000150008 t_comm=0.058653072 slowest_rank=5 t_comp_slowest=9.69700000001e-06 t_comm_slowest=0.058653072 gathered=1
+PASS: halo_blocks_blocking_10_node
+
+===== TEST: halo_blocks_nonblocking_10_node =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.038509261 t_comp=1.3767e-05 t_comm=0.038488478 slowest_rank=4 t_comp_slowest=8.96599999999e-06 t_comm_slowest=0.038488478 gathered=1
+PASS: halo_blocks_nonblocking_10_node
+
+===== TEST: halo_blocks_overlap_10_node =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.032673248 t_comp=7.2589e-05 t_comm=0.032642003 slowest_rank=2 t_comp_slowest=2.1829e-05 t_comm_slowest=0.032642003 gathered=1
+PASS: halo_blocks_overlap_10_node
+
+========================================
+DISTRIBUTED TESTS PASSED: 24/24
+========================================
+===== NUMERICAL OUTPUT CHECKSUMS =====
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/baseline_blocks_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/baseline_blocks_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/baseline_blocks_3_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/baseline_strips_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/baseline_strips_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/baseline_strips_3_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_blocks_blocking_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_blocks_blocking_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_blocks_blocking_3_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_blocks_nonblocking_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_blocks_nonblocking_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_blocks_nonblocking_3_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_blocks_overlap_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_blocks_overlap_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_blocks_overlap_3_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_strips_blocking_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_strips_blocking_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_strips_blocking_3_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_strips_nonblocking_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_strips_nonblocking_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_strips_nonblocking_3_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_strips_overlap_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_strips_overlap_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/halo_strips_overlap_3_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/serial.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/serial_halo.bin
+ALL CLOUD SMOKE TESTS PASSED
