@@ -1,0 +1,19 @@
+Sun Nov 29 13:20:28 UTC 2026
+heat-worker-2
+7.0.0-1017-gcp
+ 13:20:28 up 17:58,  1 user,  load average: 0.02, 0.17, 0.16
+100.67.132.85
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+mpirun (Open MPI) 4.1.6
+libc6:amd64	2.39-0ubuntu8.12
+===== ORIGINAL EXECUTABLES =====
+33ac882fbc028282c4a79a661754dd20a086deef0fa19ab9cb29fc85615f31f5  /home/kassisvito/heat-mpi/build/heat
+f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef  /home/kassisvito/heat-mpi/build/halo-opt/heat
+===== CLOUD EXECUTABLES =====
+33ac882fbc028282c4a79a661754dd20a086deef0fa19ab9cb29fc85615f31f5  /home/kassisvito/heat-mpi-cloud-builds/baseline-build/heat
+f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef  /home/kassisvito/heat-mpi-cloud-builds/halo-build/heat
+===== ACTIVE SOLVER PROCESSES =====
+    PID USER     COMMAND         COMMAND
+===== TAILSCALE SERVICE =====
+enabled
+active

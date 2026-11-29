@@ -1,0 +1,31 @@
+Sun Nov 29 13:40:29 UTC 2026
+===== TAILSCALE STATUS =====
+100.125.107.110  heat-master-1  kassisvito@  linux  -                                                       
+100.109.239.72   heat-master    kassisvito@  linux  active; direct 94.187.19.231:1149, tx 547680 rx 545944  
+100.92.162.8     heat-worker-1  kassisvito@  linux  idle, tx 416624 rx 403384                               
+100.67.132.85    heat-worker-2  kassisvito@  linux  idle, tx 445244 rx 429292                               
+===== MASTER TO WORKER 1 =====
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 2ms
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 1ms
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 1ms
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 1ms
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 1ms
+===== MASTER TO WORKER 2 =====
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+===== WORKER 1 TO WORKER 2 =====
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms
+===== WORKER 2 TO WORKER 1 =====
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 1ms
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 1ms
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 1ms
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 1ms
+pong from heat-worker-1 (100.92.162.8) via 10.156.0.2:41641 in 1ms
+NETWORK DIAGNOSTICS: COMPLETE

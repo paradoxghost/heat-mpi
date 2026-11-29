@@ -1,0 +1,63 @@
+===== METADATA =====
+Sun Nov 29 13:37:23 UTC 2026
+5604cb1f420dc63ce293a730c9c72e10ed89c674
+33ac882fbc028282c4a79a661754dd20a086deef0fa19ab9cb29fc85615f31f5  /home/kassisvito/heat-mpi-cloud-builds/baseline-build/heat
+f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef  /home/kassisvito/heat-mpi-cloud-builds/halo-build/heat
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/cloud-smoke-ARpqD0/serial.bin
+23a21eed4989c256dd2235473c71c10590f32a8d580e2842c09c1145c0580108  /home/kassisvito/heat-mpi/hosts.cloud
+===== SERIAL REFERENCE CHECK =====
+decomp=serial P=1 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=6.376e-06 t_comp=6.376e-06 t_comm=0
+POST-RESTART SERIAL: PASS
+===== TEST: strips_baseline_10_node =====
+decomp=strips P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.038492029 t_comp=2.472e-05 t_comm=0.038459654 slowest_rank=4 t_comp_slowest=2.472e-05 t_comm_slowest=0.038459654 gathered=1
+PASS [1/12]: strips_baseline_10_node
+===== TEST: strips_nonblocking_10_node =====
+decomp=strips halo=nonblocking P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.037523548 t_comp=3.1799e-05 t_comm=0.03750848 slowest_rank=7 t_comp_slowest=5.97e-06 t_comm_slowest=0.03750848 gathered=1
+PASS [2/12]: strips_nonblocking_10_node
+===== TEST: strips_overlap_10_node =====
+decomp=strips halo=overlap P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.033905938 t_comp=1.9471e-05 t_comm=0.033886072 slowest_rank=1 t_comp_slowest=9.54999999999e-06 t_comm_slowest=0.033886072 gathered=1
+PASS [3/12]: strips_overlap_10_node
+===== TEST: blocks_baseline_10_node =====
+decomp=blocks P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.045604371 t_comp=1.0835e-05 t_comm=0.045590028 slowest_rank=4 t_comp_slowest=7.286e-06 t_comm_slowest=0.045590028 gathered=1
+PASS [4/12]: blocks_baseline_10_node
+===== TEST: blocks_nonblocking_10_node =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.037312306 t_comp=9.99299999999e-06 t_comm=0.037292173 slowest_rank=7 t_comp_slowest=8.545e-06 t_comm_slowest=0.037292173 gathered=1
+PASS [5/12]: blocks_nonblocking_10_node
+===== TEST: blocks_overlap_10_node =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.03910609 t_comp=4.1982e-05 t_comm=0.039052428 slowest_rank=5 t_comp_slowest=4.1982e-05 t_comm_slowest=0.039052428 gathered=1
+PASS [6/12]: blocks_overlap_10_node
+===== TEST: strips_baseline_10_slot =====
+decomp=strips P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.028523242 t_comp=8.143e-06 t_comm=0.028510533 slowest_rank=5 t_comp_slowest=5.92e-06 t_comm_slowest=0.028510533 gathered=1
+PASS [7/12]: strips_baseline_10_slot
+===== TEST: strips_nonblocking_10_slot =====
+decomp=strips halo=nonblocking P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.022083414 t_comp=7.96200000001e-06 t_comm=0.022067548 slowest_rank=3 t_comp_slowest=7.138e-06 t_comm_slowest=0.022067548 gathered=1
+PASS [8/12]: strips_nonblocking_10_slot
+===== TEST: strips_overlap_10_slot =====
+decomp=strips halo=overlap P=10 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.02135549 t_comp=0.000161174 t_comm=0.021184706 slowest_rank=4 t_comp_slowest=0.000161174 t_comm_slowest=0.021184706 gathered=1
+PASS [9/12]: strips_overlap_10_slot
+===== TEST: blocks_baseline_10_slot =====
+decomp=blocks P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.0342681 t_comp=7.206e-06 t_comm=0.034256432 slowest_rank=4 t_comp_slowest=6.53599999999e-06 t_comm_slowest=0.034256432 gathered=1
+PASS [10/12]: blocks_baseline_10_slot
+===== TEST: blocks_nonblocking_10_slot =====
+decomp=blocks halo=nonblocking P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.029639422 t_comp=3.8882e-05 t_comm=0.029623781 slowest_rank=2 t_comp_slowest=7.64300000001e-06 t_comm_slowest=0.029623781 gathered=1
+PASS [11/12]: blocks_nonblocking_10_slot
+===== TEST: blocks_overlap_10_slot =====
+decomp=blocks halo=overlap P=10 px=2 py=5 case=2 N=18 steps=20 r=0.24 t_final=0.0148148148148 t_total=0.02782589 t_comp=1.5265e-05 t_comm=0.027804363 slowest_rank=4 t_comp_slowest=1.1618e-05 t_comm_slowest=0.027804363 gathered=1
+PASS [12/12]: blocks_overlap_10_slot
+========================================
+POST-RESTART TESTS PASSED: 12/12
+========================================
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/blocks_baseline_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/blocks_baseline_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/blocks_nonblocking_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/blocks_nonblocking_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/blocks_overlap_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/blocks_overlap_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/serial.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/strips_baseline_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/strips_baseline_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/strips_nonblocking_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/strips_nonblocking_10_slot.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/strips_overlap_10_node.bin
+3dbbd3fe7a8ca461b0688ce1f7a37e0730794a68a56f9f5b77f63d2a56c019ef  /home/kassisvito/heat-mpi-cloud-builds/post-restart-tests-p9WW13/strips_overlap_10_slot.bin
+ALL POST-RESTART TESTS PASSED
