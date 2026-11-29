@@ -1,0 +1,172 @@
+scripts/predict_performance_cloud.py: OK
+hosts.cloud: OK
+results/raw/cloud_network_20261129T134852588384Z/network_model.csv: OK
+results/raw/cloud_serial_master_20261129T140144167638Z/summary.csv: OK
+results/raw/cloud_serial_worker1_20261129T140635407277Z/summary.csv: OK
+results/raw/cloud_serial_worker2_20261129T141107505954Z/summary.csv: OK
+ALL OPTIMIZED SOURCES AND BINARIES VERIFIED
+RUN N=2048 P=4 placement=slot decomp=strips halo=blocking transport=tcp rep=1
+PASS [1/84] runtime=2.432588s comm=16.04% saved=9/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=blocking transport=shared rep=1
+PASS [2/84] runtime=2.322989s comm=11.61% saved=10/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=overlap transport=shared rep=1
+PASS [3/84] runtime=1.838304s comm=3.45% saved=11/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=overlap transport=tcp rep=1
+PASS [4/84] runtime=2.101864s comm=5.76% saved=12/84
+SKIP [5/84] N2048_P04_slot_blocks_overlap_tcp_rep1.txt
+SKIP [6/84] N2048_P04_slot_blocks_overlap_shared_rep1.txt
+SKIP [7/84] N2048_P04_slot_blocks_blocking_shared_rep1.txt
+SKIP [8/84] N2048_P04_slot_blocks_blocking_tcp_rep1.txt
+RUN N=2048 P=4 placement=node decomp=strips halo=blocking transport=tcp rep=1
+PASS [9/84] runtime=2.377994s comm=34.73% saved=13/84
+RUN N=2048 P=4 placement=node decomp=strips halo=blocking transport=shared rep=1
+PASS [10/84] runtime=2.757952s comm=35.53% saved=14/84
+RUN N=2048 P=4 placement=node decomp=strips halo=overlap transport=shared rep=1
+PASS [11/84] runtime=1.901774s comm=3.54% saved=15/84
+RUN N=2048 P=4 placement=node decomp=strips halo=overlap transport=tcp rep=1
+PASS [12/84] runtime=1.655087s comm=10.37% saved=16/84
+SKIP [13/84] N2048_P04_node_blocks_overlap_tcp_rep1.txt
+SKIP [14/84] N2048_P04_node_blocks_overlap_shared_rep1.txt
+SKIP [15/84] N2048_P04_node_blocks_blocking_shared_rep1.txt
+SKIP [16/84] N2048_P04_node_blocks_blocking_tcp_rep1.txt
+RUN N=8192 P=4 placement=slot decomp=blocks halo=blocking transport=tcp rep=1
+PASS [17/84] runtime=35.693228s comm=4.65% saved=17/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=blocking transport=shared rep=1
+PASS [18/84] runtime=35.371950s comm=4.93% saved=18/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=overlap transport=shared rep=1
+PASS [19/84] runtime=32.361089s comm=5.83% saved=19/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=overlap transport=tcp rep=1
+PASS [20/84] runtime=31.201757s comm=4.70% saved=20/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=overlap transport=tcp rep=1
+PASS [21/84] runtime=16.927486s comm=26.15% saved=21/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=overlap transport=shared rep=1
+PASS [22/84] runtime=14.941254s comm=13.18% saved=22/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=blocking transport=shared rep=1
+PASS [23/84] runtime=19.455312s comm=30.70% saved=23/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=blocking transport=tcp rep=1
+PASS [24/84] runtime=19.790480s comm=29.64% saved=24/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=blocking transport=tcp rep=1
+PASS [25/84] runtime=14.545888s comm=17.97% saved=25/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=blocking transport=shared rep=1
+PASS [26/84] runtime=15.026073s comm=24.49% saved=26/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=overlap transport=shared rep=1
+PASS [27/84] runtime=12.836629s comm=10.57% saved=27/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=overlap transport=tcp rep=1
+PASS [28/84] runtime=13.564409s comm=8.69% saved=28/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=overlap transport=tcp rep=2
+PASS [29/84] runtime=2.036026s comm=9.87% saved=29/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=overlap transport=shared rep=2
+PASS [30/84] runtime=1.784629s comm=2.64% saved=30/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=blocking transport=shared rep=2
+PASS [31/84] runtime=1.870664s comm=6.66% saved=31/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=blocking transport=tcp rep=2
+PASS [32/84] runtime=2.061390s comm=9.13% saved=32/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=blocking transport=tcp rep=2
+PASS [33/84] runtime=2.244106s comm=15.41% saved=33/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=blocking transport=shared rep=2
+PASS [34/84] runtime=1.964562s comm=10.70% saved=34/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=overlap transport=shared rep=2
+PASS [35/84] runtime=2.089950s comm=9.98% saved=35/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=overlap transport=tcp rep=2
+PASS [36/84] runtime=1.932957s comm=9.70% saved=36/84
+RUN N=2048 P=4 placement=node decomp=strips halo=overlap transport=tcp rep=2
+PASS [37/84] runtime=1.564192s comm=8.96% saved=37/84
+RUN N=2048 P=4 placement=node decomp=strips halo=overlap transport=shared rep=2
+PASS [38/84] runtime=1.570373s comm=8.22% saved=38/84
+RUN N=2048 P=4 placement=node decomp=strips halo=blocking transport=shared rep=2
+PASS [39/84] runtime=2.383511s comm=34.42% saved=39/84
+RUN N=2048 P=4 placement=node decomp=strips halo=blocking transport=tcp rep=2
+PASS [40/84] runtime=2.499770s comm=42.43% saved=40/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=blocking transport=tcp rep=2
+PASS [41/84] runtime=2.700623s comm=51.40% saved=41/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=blocking transport=shared rep=2
+PASS [42/84] runtime=2.699415s comm=52.02% saved=42/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=overlap transport=shared rep=2
+PASS [43/84] runtime=1.590569s comm=8.76% saved=43/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=overlap transport=tcp rep=2
+PASS [44/84] runtime=1.583180s comm=10.62% saved=44/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=overlap transport=tcp rep=2
+PASS [45/84] runtime=30.253503s comm=1.58% saved=45/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=overlap transport=shared rep=2
+PASS [46/84] runtime=27.767229s comm=5.15% saved=46/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=blocking transport=shared rep=2
+PASS [47/84] runtime=28.822243s comm=3.56% saved=47/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=blocking transport=tcp rep=2
+PASS [48/84] runtime=29.353069s comm=7.33% saved=48/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=blocking transport=tcp rep=2
+PASS [49/84] runtime=15.834729s comm=24.86% saved=49/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=blocking transport=shared rep=2
+PASS [50/84] runtime=15.121275s comm=24.10% saved=50/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=overlap transport=shared rep=2
+PASS [51/84] runtime=13.803132s comm=21.63% saved=51/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=overlap transport=tcp rep=2
+PASS [52/84] runtime=14.459562s comm=28.20% saved=52/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=overlap transport=tcp rep=2
+PASS [53/84] runtime=12.968523s comm=6.85% saved=53/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=overlap transport=shared rep=2
+PASS [54/84] runtime=13.061018s comm=18.61% saved=54/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=blocking transport=shared rep=2
+PASS [55/84] runtime=25.484615s comm=36.14% saved=55/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=blocking transport=tcp rep=2
+PASS [56/84] runtime=15.107775s comm=19.94% saved=56/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=blocking transport=tcp rep=3
+PASS [57/84] runtime=1.833216s comm=5.36% saved=57/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=blocking transport=shared rep=3
+PASS [58/84] runtime=1.729489s comm=5.48% saved=58/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=overlap transport=shared rep=3
+PASS [59/84] runtime=1.662693s comm=5.36% saved=59/84
+RUN N=2048 P=4 placement=slot decomp=strips halo=overlap transport=tcp rep=3
+PASS [60/84] runtime=1.739190s comm=2.88% saved=60/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=overlap transport=tcp rep=3
+PASS [61/84] runtime=1.700333s comm=6.31% saved=61/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=overlap transport=shared rep=3
+PASS [62/84] runtime=1.638408s comm=5.65% saved=62/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=blocking transport=shared rep=3
+PASS [63/84] runtime=2.038785s comm=6.74% saved=63/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=blocking transport=tcp rep=3
+PASS [64/84] runtime=1.930578s comm=11.26% saved=64/84
+RUN N=2048 P=4 placement=node decomp=strips halo=blocking transport=tcp rep=3
+PASS [65/84] runtime=2.068671s comm=37.73% saved=65/84
+RUN N=2048 P=4 placement=node decomp=strips halo=blocking transport=shared rep=3
+PASS [66/84] runtime=2.086987s comm=37.71% saved=66/84
+RUN N=2048 P=4 placement=node decomp=strips halo=overlap transport=shared rep=3
+PASS [67/84] runtime=1.628260s comm=5.31% saved=67/84
+RUN N=2048 P=4 placement=node decomp=strips halo=overlap transport=tcp rep=3
+PASS [68/84] runtime=1.595260s comm=20.18% saved=68/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=overlap transport=tcp rep=3
+PASS [69/84] runtime=1.563689s comm=5.76% saved=69/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=overlap transport=shared rep=3
+PASS [70/84] runtime=1.454347s comm=15.70% saved=70/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=blocking transport=shared rep=3
+PASS [71/84] runtime=2.512601s comm=50.81% saved=71/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=blocking transport=tcp rep=3
+PASS [72/84] runtime=2.498289s comm=39.86% saved=72/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=blocking transport=tcp rep=3
+PASS [73/84] runtime=28.687191s comm=5.50% saved=73/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=blocking transport=shared rep=3
+PASS [74/84] runtime=28.963272s comm=4.31% saved=74/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=overlap transport=shared rep=3
+PASS [75/84] runtime=26.792302s comm=6.52% saved=75/84
+RUN N=8192 P=4 placement=slot decomp=blocks halo=overlap transport=tcp rep=3
+PASS [76/84] runtime=27.347085s comm=3.76% saved=76/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=overlap transport=tcp rep=3
+PASS [77/84] runtime=14.658197s comm=22.88% saved=77/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=overlap transport=shared rep=3
+PASS [78/84] runtime=13.711855s comm=13.29% saved=78/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=blocking transport=shared rep=3
+PASS [79/84] runtime=16.424033s comm=27.34% saved=79/84
+RUN N=8192 P=10 placement=slot decomp=strips halo=blocking transport=tcp rep=3
+PASS [80/84] runtime=21.973879s comm=27.64% saved=80/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=blocking transport=tcp rep=3
+PASS [81/84] runtime=14.630802s comm=22.38% saved=81/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=blocking transport=shared rep=3
+PASS [82/84] runtime=14.718800s comm=21.73% saved=82/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=overlap transport=shared rep=3
+PASS [83/84] runtime=13.118650s comm=10.81% saved=83/84
+RUN N=8192 P=10 placement=slot decomp=blocks halo=overlap transport=tcp rep=3
+PASS [84/84] runtime=12.558103s comm=7.99% saved=84/84
+
+===== CLOUD TRANSPORT BENCHMARK SUMMARY =====
+SELECTED BATCH: 84/84
+TOTAL SAVED: 84/84
+Results directory: /home/kassisvito/heat-mpi/results/raw/cloud_transport_500steps

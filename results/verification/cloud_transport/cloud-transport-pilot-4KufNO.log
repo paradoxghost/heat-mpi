@@ -1,0 +1,28 @@
+scripts/predict_performance_cloud.py: OK
+hosts.cloud: OK
+results/raw/cloud_network_20261129T134852588384Z/network_model.csv: OK
+results/raw/cloud_serial_master_20261129T140144167638Z/summary.csv: OK
+results/raw/cloud_serial_worker1_20261129T140635407277Z/summary.csv: OK
+results/raw/cloud_serial_worker2_20261129T141107505954Z/summary.csv: OK
+ALL OPTIMIZED SOURCES AND BINARIES VERIFIED
+RUN N=2048 P=4 placement=slot decomp=blocks halo=overlap transport=tcp rep=1
+PASS [1/8] runtime=2.164344s comm=9.09% saved=1/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=overlap transport=shared rep=1
+PASS [2/8] runtime=1.899741s comm=10.33% saved=2/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=blocking transport=shared rep=1
+PASS [3/8] runtime=2.178136s comm=13.39% saved=3/84
+RUN N=2048 P=4 placement=slot decomp=blocks halo=blocking transport=tcp rep=1
+PASS [4/8] runtime=2.606677s comm=18.85% saved=4/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=overlap transport=tcp rep=1
+PASS [5/8] runtime=1.740267s comm=23.83% saved=5/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=overlap transport=shared rep=1
+PASS [6/8] runtime=1.569955s comm=8.50% saved=6/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=blocking transport=shared rep=1
+PASS [7/8] runtime=3.328341s comm=51.02% saved=7/84
+RUN N=2048 P=4 placement=node decomp=blocks halo=blocking transport=tcp rep=1
+PASS [8/8] runtime=2.948711s comm=44.35% saved=8/84
+
+===== CLOUD TRANSPORT BENCHMARK SUMMARY =====
+SELECTED BATCH: 8/8
+TOTAL SAVED: 8/84
+Results directory: /home/kassisvito/heat-mpi/results/raw/cloud_transport_500steps

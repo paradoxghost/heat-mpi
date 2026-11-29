@@ -1,0 +1,59 @@
+Experimental provenance: PASS
+Unique measurements: 84/84
+Independent log cross-checks: 84/84
+Base configurations: 7/7
+Three-repetition groups: 28/28
+Controlled transport pairs: 42/42
+MPI command consistency: PASS
+Rank placement and topology: PASS
+Numerical parameters and timings: PASS
+No grid gathering: PASS
+No partial execution logs: PASS
+
+===== TRANSPORT MODE STATISTICS =====
+N,P,placement,decomp,halo,transport,median_s,spread_pct,median_run_comm_pct
+2048,4,node,blocks,blocking,shared,2.699415,30.22,52.02
+2048,4,node,blocks,blocking,tcp,2.700623,16.68,51.40
+2048,4,node,blocks,overlap,shared,1.569955,8.68,8.50
+2048,4,node,blocks,overlap,tcp,1.583180,11.15,10.62
+2048,4,node,strips,blocking,shared,2.383511,28.15,34.42
+2048,4,node,strips,blocking,tcp,2.377994,18.13,34.73
+2048,4,node,strips,overlap,shared,1.628260,20.35,5.31
+2048,4,node,strips,overlap,tcp,1.595260,5.70,20.18
+2048,4,slot,blocks,blocking,shared,2.038785,10.48,6.74
+2048,4,slot,blocks,blocking,tcp,2.244106,30.13,15.41
+2048,4,slot,blocks,overlap,shared,1.899741,23.77,10.33
+2048,4,slot,blocks,overlap,tcp,1.932957,24.01,9.70
+2048,4,slot,strips,blocking,shared,1.870664,31.73,6.66
+2048,4,slot,strips,blocking,tcp,2.061390,29.08,9.13
+2048,4,slot,strips,overlap,shared,1.784629,9.84,2.64
+2048,4,slot,strips,overlap,tcp,2.036026,17.81,9.87
+8192,4,slot,blocks,blocking,shared,28.963272,22.61,4.31
+8192,4,slot,blocks,blocking,tcp,29.353069,23.87,7.33
+8192,4,slot,blocks,overlap,shared,27.767229,20.06,5.15
+8192,4,slot,blocks,overlap,tcp,30.253503,12.74,1.58
+8192,10,slot,blocks,blocking,shared,15.026073,71.65,24.49
+8192,10,slot,blocks,blocking,tcp,14.630802,3.84,22.38
+8192,10,slot,blocks,overlap,shared,13.061018,2.16,18.61
+8192,10,slot,blocks,overlap,tcp,12.968523,7.76,6.85
+8192,10,slot,strips,blocking,shared,16.424033,26.39,27.34
+8192,10,slot,strips,blocking,tcp,19.790480,31.02,29.64
+8192,10,slot,strips,overlap,shared,13.803132,8.91,21.63
+8192,10,slot,strips,overlap,tcp,14.658197,16.84,22.88
+
+===== TRANSPORT OPTIMIZATION SPEEDUPS =====
+N,P,placement,decomp,tcp_blocking_s,tcp_overlap_s,shared_blocking_s,shared_overlap_s,transport_blocking_gain,transport_overlap_gain,tcp_overlap_gain,shared_overlap_gain,combined_gain,interaction_factor
+2048,4,node,blocks,2.700623,1.583180,2.699415,1.569955,1.0004,1.0084,1.7058,1.7194,1.7202,1.0080
+2048,4,node,strips,2.377994,1.595260,2.383511,1.628260,0.9977,0.9797,1.4907,1.4638,1.4605,0.9820
+2048,4,slot,blocks,2.244106,1.932957,2.038785,1.899741,1.1007,1.0175,1.1610,1.0732,1.1813,0.9244
+2048,4,slot,strips,2.061390,2.036026,1.870664,1.784629,1.1020,1.1409,1.0125,1.0482,1.1551,1.0353
+8192,4,slot,blocks,29.353069,30.253503,28.963272,27.767229,1.0135,1.0895,0.9702,1.0431,1.0571,1.0751
+8192,10,slot,blocks,14.630802,12.968523,15.026073,13.061018,0.9737,0.9929,1.1282,1.1505,1.1202,1.0197
+8192,10,slot,strips,19.790480,14.658197,16.424033,13.803132,1.2050,1.0619,1.3501,1.1899,1.4338,0.8813
+
+Largest combined gain configuration: (2048, 4, 'node', 'blocks')
+Largest combined gain: 1.720191x
+Fastest N8192 configuration: (8192, 10, 'slot', 'blocks', 'overlap', 'tcp')
+Fastest N8192 runtime: 12.968522882s
+
+CLOUD TRANSPORT DATASET: 84/84 PASS
