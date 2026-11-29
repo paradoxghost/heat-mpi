@@ -1,0 +1,66 @@
+ Data for JOB [9023,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 7 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:BENCH_RANK=0 BENCH_HOST=Vito
+[1,1]<stdout>:BENCH_RANK=1 BENCH_HOST=Vito
+[1,2]<stdout>:BENCH_RANK=2 BENCH_HOST=Vito
+[1,3]<stdout>:BENCH_RANK=3 BENCH_HOST=Vito
+ Data for JOB [9023,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 7 Bound: N/A
+
+ =============================================================
+ Data for JOB [9023,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 3 Bound: N/A
+
+ Data for node: 100.92.162.8	Num slots: 2	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 4 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 5 Bound: N/A
+
+ Data for node: 100.67.132.85	Num slots: 4	Max slots: 0	Num procs: 2
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 6 Bound: N/A
+ 	Process OMPI jobid: [9023,1] App: 0 Process rank: 7 Bound: N/A
+
+ =============================================================
+[1,6]<stdout>:BENCH_RANK=6 BENCH_HOST=heat-worker-2
+[1,7]<stdout>:BENCH_RANK=7 BENCH_HOST=heat-worker-2
+[1,4]<stdout>:BENCH_RANK=4 BENCH_HOST=heat-worker-1
+[1,5]<stdout>:BENCH_RANK=5 BENCH_HOST=heat-worker-1
+[1,0]<stdout>:decomp=blocks P=8 px=2 py=4 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=29.977183907 t_comp=0.055052794 t_comm=29.925520581 slowest_rank=4 t_comp_slowest=0.05138901 t_comm_slowest=29.925520581 gathered=0
