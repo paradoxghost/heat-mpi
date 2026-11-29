@@ -1,0 +1,63 @@
+MATCHED WEAK SCALING: 16 groups, 48 runs per architecture
+Fixed 500 steps; approximate fixed interior nodes per rank, not fixed physical time.
+Weak efficiency = matching MPI P=1 median / P median; ranges use observed min/max with fixed P=1 median.
+Gain = original / cloud median runtime. Communication includes waiting.
+
+ARCHITECTURE GAINS
+ P  count  median    min     max  cloud_faster  original_faster  ties
+ 1      4  0.3948 0.3462  0.5015             0                4     0
+ 4      4  6.4649 0.5051 20.7229             2                2     0
+ 8      4  8.8866 8.0602 14.6459             4                0     0
+10      4  8.3711 7.6499 13.7806             4                0     0
+
+MATCHED CONFIGURATIONS
+   N  P placement decomp  median_seconds_original  median_seconds_cloud  architecture_gain  weak_efficiency_pct_original  weak_efficiency_pct_cloud
+1025  1      node blocks                   0.3971                1.0971             0.3619                      100.0000                   100.0000
+2049  4      node blocks                  59.5340                2.8729            20.7229                        0.6670                    38.1888
+2897  8      node blocks                  59.3159                4.0500            14.6459                        0.6695                    27.0892
+3239 10      node blocks                  59.3830                4.3092            13.7806                        0.6687                    25.4599
+1025  1      node strips                   0.6073                1.2111             0.5015                      100.0000                   100.0000
+2049  4      node strips                  30.7164                2.4814            12.3789                        1.9772                    48.8090
+2897  8      node strips                  30.8577                3.8284             8.0602                        1.9682                    31.6351
+3239 10      node strips                  31.8246                4.1601             7.6499                        1.9084                    29.1127
+1025  1      slot blocks                   0.4076                1.1774             0.3462                      100.0000                   100.0000
+2049  4      slot blocks                   1.1100                2.1974             0.5051                       36.7201                    53.5787
+2897  8      slot blocks                  30.8117                3.3721             9.1374                        1.3228                    34.9150
+3239 10      slot blocks                  30.9020                3.7018             8.3479                        1.3190                    31.8051
+1025  1      slot strips                   0.5856                1.3695             0.4276                      100.0000                   100.0000
+2049  4      slot strips                   1.1863                2.1532             0.5509                       49.3667                    63.5999
+2897  8      slot strips                  30.5856                3.5417             8.6359                        1.9147                    38.6667
+3239 10      slot strips                  30.6426                3.6504             8.3943                        1.9112                    37.5149
+
+BEST RUNTIMES
+architecture    N  P placement decomp  median_seconds  weak_efficiency_pct
+       cloud 1025  1      node blocks          1.0971             100.0000
+       cloud 2049  4      slot strips          2.1532              63.5999
+       cloud 2897  8      slot blocks          3.3721              34.9150
+       cloud 3239 10      slot strips          3.6504              37.5149
+    original 1025  1      node blocks          0.3971             100.0000
+    original 2049  4      slot blocks          1.1100              36.7201
+    original 2897  8      slot strips         30.5856               1.9147
+    original 3239 10      slot strips         30.6426               1.9112
+
+P=10 TIMING DETAILS
+architecture placement decomp  median_seconds  median_run_comp  median_run_comm  median_run_comm_percent  spread_percent  cross_machine_interfaces
+    original      node blocks         59.3830           2.1978          57.1845                  96.2978          1.9461                        10
+    original      node strips         31.8246           1.7025          30.1215                  94.6485          2.2926                         9
+    original      slot blocks         30.9020           1.7784          29.1229                  94.2428          2.3343                         4
+    original      slot strips         30.6426           2.4579          28.1841                  91.9767          2.6618                         2
+       cloud      node blocks          4.3092           1.9826           2.3262                  53.9825         12.3841                        10
+       cloud      node strips          4.1601           2.1746           1.9849                  47.7124          7.7890                         9
+       cloud      slot blocks          3.7018           1.8110           1.8903                  51.0639         48.9881                         4
+       cloud      slot strips          3.6504           2.0236           1.6262                  44.5486         45.4891                         2
+
+HIGHEST VARIABILITY
+architecture    N  P placement decomp  spread_percent  min_seconds  median_seconds  max_seconds
+    original 1025  1      node strips         61.2311       0.5934          0.6073       0.9653
+       cloud 3239 10      slot blocks         48.9881       3.5221          3.7018       5.3356
+       cloud 3239 10      slot strips         45.4891       3.1139          3.6504       4.7745
+    original 2049  4      slot strips         25.3877       1.1277          1.1863       1.4289
+       cloud 1025  1      node blocks         18.6696       1.0496          1.0971       1.2545
+       cloud 2049  4      node blocks         18.0436       2.7869          2.8729       3.3053
+       cloud 2049  4      slot blocks         17.5171       2.0095          2.1974       2.3945
+       cloud 1025  1      slot strips         16.3967       1.2273          1.3695       1.4519
