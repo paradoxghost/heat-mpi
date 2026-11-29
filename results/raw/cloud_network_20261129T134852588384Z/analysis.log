@@ -1,0 +1,11 @@
+master_master        ts=      12.641 us tw=    0.3762 ns/B BW=  2658.136 MB/s halo_MAPE=14.18%
+worker1_worker1      ts=      24.252 us tw=    0.5146 ns/B BW=  1943.136 MB/s halo_MAPE=15.80%
+worker2_worker2      ts=      12.845 us tw=    0.3282 ns/B BW=  3046.656 MB/s halo_MAPE=15.83%
+master_worker1       ts=     383.375 us tw=    9.8154 ns/B BW=   101.881 MB/s halo_MAPE=24.70%
+master_worker2       ts=     322.726 us tw=    4.2635 ns/B BW=   234.549 MB/s halo_MAPE=33.64%
+worker1_worker2      ts=     291.573 us tw=    9.7962 ns/B BW=   102.081 MB/s halo_MAPE=25.52%
+
+===== ANALYSIS COMPLETE =====
+Connections fitted: 6/6
+Message-size summaries: 132/132
+Results directory: results/raw/cloud_network_20261129T134852588384Z

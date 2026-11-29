@@ -1,0 +1,10 @@
+Timestamp UTC: 20261129T134852588384Z
+Architecture: all-cloud Frankfurt cluster
+Repetitions: 3
+Executable SHA256: 995daed5e1d42fa1edb0c3536f8e92c1de538b4471454de9834fdff12767e958
+Executable path: /home/kassisvito/heat-mpi-cloud-builds/network-build/pingpong
+Git commit: cccc435a6e61186285f2b188ab1d424c189e55ac
+Transport: tcp,self via tailscale0
+Binding: none
+Source SHA256: d27b89cd14ef2031fd9e67a0fbbdab630c22bad003cd86173a4e5bed47407c2c
+MPI arguments: mpirun --map-by slot --nooversubscribe --bind-to none --mca oob_tcp_if_include tailscale0 --mca btl_tcp_if_include tailscale0 --mca btl tcp,self --wdir /home/kassisvito/heat-mpi-cloud-builds/network-build
