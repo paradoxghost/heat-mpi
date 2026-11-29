@@ -1,0 +1,108 @@
+scripts/predict_performance_cloud.py: OK
+hosts.cloud: OK
+results/raw/cloud_network_20261129T134852588384Z/network_model.csv: OK
+results/raw/cloud_serial_master_20261129T140144167638Z/summary.csv: OK
+results/raw/cloud_serial_worker1_20261129T140635407277Z/summary.csv: OK
+results/raw/cloud_serial_worker2_20261129T141107505954Z/summary.csv: OK
+ALL BASELINE EXECUTABLES VERIFIED
+RUN N=512 P=1 placement=node decomp=strips rep=1
+PASS [1/48] runtime=0.219134s comm=0.06% saved=1/144
+RUN N=512 P=1 placement=node decomp=blocks rep=1
+PASS [2/48] runtime=0.195437s comm=0.09% saved=2/144
+RUN N=512 P=1 placement=slot decomp=strips rep=1
+PASS [3/48] runtime=0.186955s comm=0.06% saved=3/144
+RUN N=512 P=1 placement=slot decomp=blocks rep=1
+PASS [4/48] runtime=0.182199s comm=0.09% saved=4/144
+RUN N=512 P=4 placement=node decomp=strips rep=1
+PASS [5/48] runtime=0.687778s comm=87.18% saved=5/144
+RUN N=512 P=4 placement=node decomp=blocks rep=1
+PASS [6/48] runtime=1.185692s comm=91.80% saved=6/144
+RUN N=512 P=4 placement=slot decomp=strips rep=1
+PASS [7/48] runtime=0.196798s comm=42.96% saved=7/144
+RUN N=512 P=4 placement=slot decomp=blocks rep=1
+PASS [8/48] runtime=0.157447s comm=52.96% saved=8/144
+RUN N=512 P=8 placement=node decomp=strips rep=1
+PASS [9/48] runtime=1.411023s comm=94.96% saved=9/144
+RUN N=512 P=8 placement=node decomp=blocks rep=1
+PASS [10/48] runtime=1.655480s comm=96.00% saved=10/144
+RUN N=512 P=8 placement=slot decomp=strips rep=1
+PASS [11/48] runtime=0.925412s comm=92.71% saved=11/144
+RUN N=512 P=8 placement=slot decomp=blocks rep=1
+PASS [12/48] runtime=1.114462s comm=94.55% saved=12/144
+RUN N=512 P=10 placement=node decomp=strips rep=1
+PASS [13/48] runtime=1.606912s comm=95.05% saved=13/144
+RUN N=512 P=10 placement=node decomp=blocks rep=1
+PASS [14/48] runtime=1.837205s comm=96.66% saved=14/144
+RUN N=512 P=10 placement=slot decomp=strips rep=1
+PASS [15/48] runtime=0.921632s comm=93.54% saved=15/144
+RUN N=512 P=10 placement=slot decomp=blocks rep=1
+PASS [16/48] runtime=1.182735s comm=96.68% saved=16/144
+RUN N=512 P=1 placement=node decomp=strips rep=2
+PASS [17/48] runtime=0.192604s comm=0.06% saved=17/144
+RUN N=512 P=1 placement=node decomp=blocks rep=2
+PASS [18/48] runtime=0.191841s comm=0.10% saved=18/144
+RUN N=512 P=1 placement=slot decomp=strips rep=2
+PASS [19/48] runtime=0.213411s comm=0.06% saved=19/144
+RUN N=512 P=1 placement=slot decomp=blocks rep=2
+PASS [20/48] runtime=0.176291s comm=0.08% saved=20/144
+RUN N=512 P=4 placement=node decomp=strips rep=2
+PASS [21/48] runtime=0.739071s comm=86.08% saved=21/144
+RUN N=512 P=4 placement=node decomp=blocks rep=2
+PASS [22/48] runtime=0.950726s comm=91.41% saved=22/144
+RUN N=512 P=4 placement=slot decomp=strips rep=2
+PASS [23/48] runtime=0.238604s comm=49.77% saved=23/144
+RUN N=512 P=4 placement=slot decomp=blocks rep=2
+PASS [24/48] runtime=0.172711s comm=55.45% saved=24/144
+RUN N=512 P=8 placement=node decomp=strips rep=2
+PASS [25/48] runtime=1.295334s comm=94.17% saved=25/144
+RUN N=512 P=8 placement=node decomp=blocks rep=2
+PASS [26/48] runtime=1.679228s comm=95.62% saved=26/144
+RUN N=512 P=8 placement=slot decomp=strips rep=2
+PASS [27/48] runtime=1.009516s comm=93.73% saved=27/144
+RUN N=512 P=8 placement=slot decomp=blocks rep=2
+PASS [28/48] runtime=1.187549s comm=94.12% saved=28/144
+RUN N=512 P=10 placement=node decomp=strips rep=2
+PASS [29/48] runtime=1.648169s comm=96.42% saved=29/144
+RUN N=512 P=10 placement=node decomp=blocks rep=2
+PASS [30/48] runtime=1.770318s comm=97.25% saved=30/144
+RUN N=512 P=10 placement=slot decomp=strips rep=2
+PASS [31/48] runtime=1.123531s comm=94.60% saved=31/144
+RUN N=512 P=10 placement=slot decomp=blocks rep=2
+PASS [32/48] runtime=1.304055s comm=96.83% saved=32/144
+RUN N=512 P=1 placement=node decomp=strips rep=3
+PASS [33/48] runtime=0.189929s comm=0.07% saved=33/144
+RUN N=512 P=1 placement=node decomp=blocks rep=3
+PASS [34/48] runtime=0.203800s comm=0.10% saved=34/144
+RUN N=512 P=1 placement=slot decomp=strips rep=3
+PASS [35/48] runtime=0.207982s comm=0.07% saved=35/144
+RUN N=512 P=1 placement=slot decomp=blocks rep=3
+PASS [36/48] runtime=0.192818s comm=0.11% saved=36/144
+RUN N=512 P=4 placement=node decomp=strips rep=3
+PASS [37/48] runtime=0.707314s comm=85.84% saved=37/144
+RUN N=512 P=4 placement=node decomp=blocks rep=3
+PASS [38/48] runtime=1.101474s comm=91.02% saved=38/144
+RUN N=512 P=4 placement=slot decomp=strips rep=3
+PASS [39/48] runtime=0.201857s comm=48.26% saved=39/144
+RUN N=512 P=4 placement=slot decomp=blocks rep=3
+PASS [40/48] runtime=0.215674s comm=54.19% saved=40/144
+RUN N=512 P=8 placement=node decomp=strips rep=3
+PASS [41/48] runtime=1.497087s comm=97.22% saved=41/144
+RUN N=512 P=8 placement=node decomp=blocks rep=3
+PASS [42/48] runtime=2.214037s comm=98.33% saved=42/144
+RUN N=512 P=8 placement=slot decomp=strips rep=3
+PASS [43/48] runtime=1.334245s comm=94.38% saved=43/144
+RUN N=512 P=8 placement=slot decomp=blocks rep=3
+PASS [44/48] runtime=2.180657s comm=96.80% saved=44/144
+RUN N=512 P=10 placement=node decomp=strips rep=3
+PASS [45/48] runtime=1.975102s comm=96.56% saved=45/144
+RUN N=512 P=10 placement=node decomp=blocks rep=3
+PASS [46/48] runtime=2.472461s comm=98.04% saved=46/144
+RUN N=512 P=10 placement=slot decomp=strips rep=3
+PASS [47/48] runtime=1.257960s comm=94.54% saved=47/144
+RUN N=512 P=10 placement=slot decomp=blocks rep=3
+PASS [48/48] runtime=1.980908s comm=96.82% saved=48/144
+
+===== STRONG SCALING SUMMARY =====
+SELECTED BATCH: 48/48
+TOTAL SAVED: 48/144
+Results directory: /home/kassisvito/heat-mpi/results/raw/cloud_strong_scaling_500steps

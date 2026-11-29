@@ -1,0 +1,26 @@
+ Data for JOB [50758,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: heat-master	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [50758,1] App: 0 Process rank: 0 Bound: N/A
+
+ =============================================================
+ Data for JOB [50758,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: heat-master	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [50758,1] App: 0 Process rank: 0 Bound: N/A
+
+ =============================================================
+ Data for JOB [50758,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: heat-master	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [50758,1] App: 0 Process rank: 0 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:BENCH_RANK=0 BENCH_HOST=heat-master
+[1,0]<stdout>:decomp=strips P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=77.064748634 t_comp=77.063945271 t_comm=0.000506931999967 slowest_rank=0 t_comp_slowest=77.063945271 t_comm_slowest=0.000506931999967 gathered=0
