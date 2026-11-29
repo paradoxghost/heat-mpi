@@ -1,0 +1,34 @@
+ Data for JOB [30644,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [30644,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [30644,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [30644,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:BENCH_RANK=0 BENCH_HOST=Vito
+[1,1]<stdout>:BENCH_RANK=1 BENCH_HOST=Vito
+[1,2]<stdout>:BENCH_RANK=2 BENCH_HOST=Vito
+ Data for JOB [30644,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [30644,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [30644,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [30644,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [30644,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [30644,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [30644,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [30644,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:decomp=blocks P=3 px=1 py=3 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=21.735547236 t_comp=21.272842471 t_comm=0.499402017 slowest_rank=2 t_comp_slowest=21.272842471 t_comm_slowest=0.462245968 gathered=0

@@ -1,0 +1,18 @@
+===== POST-BENCHMARK NETWORK DIAGNOSTICS =====
+Sun Nov 29 10:36:35 EET 2026
+===== TAILSCALE STATUS =====
+100.109.239.72  heat-master    kassisvito@  linux  -  
+100.92.162.8    heat-worker-1  kassisvito@  linux  -  
+100.67.132.85   heat-worker-2  kassisvito@  linux  -  
+===== MASTER TO WORKER 1 =====
+pong from heat-worker-1 (100.92.162.8) via DERP(fra) in 202ms
+pong from heat-worker-1 (100.92.162.8) via DERP(fra) in 61ms
+pong from heat-worker-1 (100.92.162.8) via DERP(fra) in 60ms
+direct connection not established
+===== MASTER TO WORKER 2 =====
+pong from heat-worker-2 (100.67.132.85) via DERP(fra) in 63ms
+pong from heat-worker-2 (100.67.132.85) via DERP(fra) in 61ms
+pong from heat-worker-2 (100.67.132.85) via DERP(fra) in 60ms
+direct connection not established
+===== WORKER 1 TO WORKER 2 =====
+pong from heat-worker-2 (100.67.132.85) via 10.156.0.3:41641 in 1ms

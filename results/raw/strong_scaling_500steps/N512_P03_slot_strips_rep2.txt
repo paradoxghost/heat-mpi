@@ -1,0 +1,34 @@
+ Data for JOB [8563,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [8563,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [8563,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [8563,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:BENCH_RANK=0 BENCH_HOST=Vito
+[1,1]<stdout>:BENCH_RANK=1 BENCH_HOST=Vito
+[1,2]<stdout>:BENCH_RANK=2 BENCH_HOST=Vito
+ Data for JOB [8563,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [8563,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [8563,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [8563,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+ Data for JOB [8563,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 3
+ 	Process OMPI jobid: [8563,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [8563,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [8563,1] App: 0 Process rank: 2 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:decomp=strips P=3 case=2 N=512 steps=500 r=0.24 t_final=0.000457763671875 t_total=0.07312729 t_comp=0.052285231 t_comm=0.033102484 slowest_rank=1 t_comp_slowest=0.044285522 t_comm_slowest=0.028786284 gathered=0

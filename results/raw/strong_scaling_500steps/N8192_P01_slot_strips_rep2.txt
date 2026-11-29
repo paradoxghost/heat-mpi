@@ -1,0 +1,26 @@
+ Data for JOB [21332,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [21332,1] App: 0 Process rank: 0 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:BENCH_RANK=0 BENCH_HOST=Vito
+ Data for JOB [21332,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [21332,1] App: 0 Process rank: 0 Bound: N/A
+
+ =============================================================
+ Data for JOB [21332,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: Vito	Num slots: 4	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [21332,1] App: 0 Process rank: 0 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:decomp=strips P=1 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=39.489599592 t_comp=39.488753716 t_comm=0.000519465999998 slowest_rank=0 t_comp_slowest=39.488753716 t_comm_slowest=0.000519465999998 gathered=0
