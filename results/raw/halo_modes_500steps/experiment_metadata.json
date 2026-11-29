@@ -1,0 +1,11 @@
+{
+  "source_commit": "2f6d8965e1c06a3dfafdcced7a5a950944ad25a0",
+  "source_hashes": "4620d65bb4d8a56b7a6ee3ddfb45f3c781d4e6bea350425a8db4168cf58397b7  CMakeLists.txt\n6dd9a36a9c5617d06b6fdd4d0bddd1278e5b6d8895fb5c702707c17c665cb094  src/heat.cpp\n8d7fdcc97c828eb35702eb4667f71eb5b53152c87967fcb9dc3d2f8409a4e778  src/blocks.hpp\na3fe52b209d37b793dab2ccf6d5159eee605cdd08d543622e4c0e8d50713d89e  src/strips.hpp\n",
+  "local_binary_sha256": "f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef",
+  "remote_binary_sha256": {
+    "100.92.162.8": "f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef",
+    "100.67.132.85": "f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef"
+  },
+  "hostfile_sha256": "23a21eed4989c256dd2235473c71c10590f32a8d580e2842c09c1145c0580108",
+  "script_sha256": "87b1d45f0b462c22d8ad2d8ad40c1b6b3b8efae92f8b026ec7b7fcaadfae73b6"
+}

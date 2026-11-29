@@ -1,0 +1,7 @@
+N,P,placement,decomp,halo,repetition,case,steps,r,px,py,t_total,t_comp,t_comm,slowest_rank,slowest_machine,t_comp_slowest,t_comm_slowest,communication_percent,rank_mapping
+2048,4,slot,strips,blocking,1,2,500,0.24,1,4,1.193919211,1.086084993,0.134227721,2,master,1.086084993,0.107544653,9.007699349265264,master;master;master;master
+2048,4,slot,strips,nonblocking,1,2,500,0.24,1,4,1.266483751,1.17752974,0.118660308,2,master,1.17752974,0.088449747,6.9838832855266535,master;master;master;master
+2048,4,slot,strips,overlap,1,2,500,0.24,1,4,1.187364037,1.139518356,0.061664356,3,master,1.139518356,0.047462242,3.9972780479286154,master;master;master;master
+2048,4,slot,blocks,blocking,1,2,500,0.24,2,2,1.238713235,1.106155145,0.148791329,1,master,1.093098694,0.145366974,11.73532096797206,master;master;master;master
+2048,4,slot,blocks,nonblocking,1,2,500,0.24,2,2,1.230701481,1.103869112,0.138964401,0,master,1.091428282,0.138964401,11.29147913977362,master;master;master;master
+2048,4,slot,blocks,overlap,1,2,500,0.24,2,2,1.167781882,1.11085384,0.078759244,1,master,1.11085384,0.056633839,4.849693240916371,master;master;master;master
