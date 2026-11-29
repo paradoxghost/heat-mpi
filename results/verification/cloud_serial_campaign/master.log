@@ -1,0 +1,41 @@
+MACHINE AND BASELINE EXECUTABLE: PASS
+Running master: N=512, repetition=1/3
+PASS [1/15] N=512 t_total=0.171788864 s
+Running master: N=1024, repetition=1/3
+PASS [2/15] N=1024 t_total=0.981226872 s
+Running master: N=2048, repetition=1/3
+PASS [3/15] N=2048 t_total=4.121398590 s
+Running master: N=4096, repetition=1/3
+PASS [4/15] N=4096 t_total=17.489973884 s
+Running master: N=8192, repetition=1/3
+PASS [5/15] N=8192 t_total=76.758342408 s
+Running master: N=512, repetition=2/3
+PASS [6/15] N=512 t_total=0.205733926 s
+Running master: N=1024, repetition=2/3
+PASS [7/15] N=1024 t_total=1.223079351 s
+Running master: N=2048, repetition=2/3
+PASS [8/15] N=2048 t_total=4.535072878 s
+Running master: N=4096, repetition=2/3
+PASS [9/15] N=4096 t_total=19.515705211 s
+Running master: N=8192, repetition=2/3
+PASS [10/15] N=8192 t_total=70.281194979 s
+Running master: N=512, repetition=3/3
+PASS [11/15] N=512 t_total=0.167132066 s
+Running master: N=1024, repetition=3/3
+PASS [12/15] N=1024 t_total=0.967277266 s
+Running master: N=2048, repetition=3/3
+PASS [13/15] N=2048 t_total=4.093067785 s
+Running master: N=4096, repetition=3/3
+PASS [14/15] N=4096 t_total=17.541454129 s
+Running master: N=8192, repetition=3/3
+PASS [15/15] N=8192 t_total=66.081506910 s
+
+===== SERIAL BENCHMARK SUMMARY =====
+N=  512 median=0.171788864s min=0.167132066s max=0.205733926s spread=22.47%
+N= 1024 median=0.981226872s min=0.967277266s max=1.223079351s spread=26.07%
+N= 2048 median=4.121398590s min=4.093067785s max=4.535072878s spread=10.72%
+N= 4096 median=17.541454129s min=17.489973884s max=19.515705211s spread=11.55%
+N= 8192 median=70.281194979s min=66.081506910s max=76.758342408s spread=15.19%
+
+TOTAL COMPLETED: 15/15
+Results directory: /home/kassisvito/heat-mpi-cloud-builds/serial-calibration/cloud_serial_master_20261129T140144167638Z
