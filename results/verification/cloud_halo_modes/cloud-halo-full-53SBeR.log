@@ -1,0 +1,222 @@
+scripts/predict_performance_cloud.py: OK
+hosts.cloud: OK
+results/raw/cloud_network_20261129T134852588384Z/network_model.csv: OK
+results/raw/cloud_serial_master_20261129T140144167638Z/summary.csv: OK
+results/raw/cloud_serial_worker1_20261129T140635407277Z/summary.csv: OK
+results/raw/cloud_serial_worker2_20261129T141107505954Z/summary.csv: OK
+ALL OPTIMIZED SOURCES AND BINARIES VERIFIED
+SKIP [1/108] N2048_P04_slot_strips_blocking_rep1.txt
+SKIP [2/108] N2048_P04_slot_strips_nonblocking_rep1.txt
+SKIP [3/108] N2048_P04_slot_strips_overlap_rep1.txt
+SKIP [4/108] N2048_P04_slot_blocks_blocking_rep1.txt
+SKIP [5/108] N2048_P04_slot_blocks_nonblocking_rep1.txt
+SKIP [6/108] N2048_P04_slot_blocks_overlap_rep1.txt
+RUN N=2048 P=4 placement=node decomp=strips halo=blocking rep=1
+PASS [7/108] runtime=2.463291s comm=37.74% saved=7/108
+RUN N=2048 P=4 placement=node decomp=strips halo=nonblocking rep=1
+PASS [8/108] runtime=2.016963s comm=20.01% saved=8/108
+RUN N=2048 P=4 placement=node decomp=strips halo=overlap rep=1
+PASS [9/108] runtime=1.628072s comm=4.27% saved=9/108
+RUN N=2048 P=4 placement=node decomp=blocks halo=blocking rep=1
+PASS [10/108] runtime=3.012144s comm=51.57% saved=10/108
+RUN N=2048 P=4 placement=node decomp=blocks halo=nonblocking rep=1
+PASS [11/108] runtime=1.982439s comm=23.29% saved=11/108
+RUN N=2048 P=4 placement=node decomp=blocks halo=overlap rep=1
+PASS [12/108] runtime=1.864111s comm=6.27% saved=12/108
+RUN N=8192 P=4 placement=slot decomp=strips halo=blocking rep=1
+PASS [13/108] runtime=36.034261s comm=4.76% saved=13/108
+RUN N=8192 P=4 placement=slot decomp=strips halo=nonblocking rep=1
+PASS [14/108] runtime=36.086405s comm=7.93% saved=14/108
+RUN N=8192 P=4 placement=slot decomp=strips halo=overlap rep=1
+PASS [15/108] runtime=33.879477s comm=6.71% saved=15/108
+RUN N=8192 P=4 placement=slot decomp=blocks halo=blocking rep=1
+PASS [16/108] runtime=34.956552s comm=8.78% saved=16/108
+RUN N=8192 P=4 placement=slot decomp=blocks halo=nonblocking rep=1
+PASS [17/108] runtime=35.209469s comm=8.18% saved=17/108
+RUN N=8192 P=4 placement=slot decomp=blocks halo=overlap rep=1
+PASS [18/108] runtime=32.500452s comm=2.72% saved=18/108
+RUN N=8192 P=4 placement=node decomp=strips halo=blocking rep=1
+PASS [19/108] runtime=27.661602s comm=11.35% saved=19/108
+RUN N=8192 P=4 placement=node decomp=strips halo=nonblocking rep=1
+PASS [20/108] runtime=25.232861s comm=6.18% saved=20/108
+RUN N=8192 P=4 placement=node decomp=strips halo=overlap rep=1
+PASS [21/108] runtime=24.464888s comm=6.41% saved=21/108
+RUN N=8192 P=4 placement=node decomp=blocks halo=blocking rep=1
+PASS [22/108] runtime=25.362601s comm=12.45% saved=22/108
+RUN N=8192 P=4 placement=node decomp=blocks halo=nonblocking rep=1
+PASS [23/108] runtime=22.006586s comm=18.30% saved=23/108
+RUN N=8192 P=4 placement=node decomp=blocks halo=overlap rep=1
+PASS [24/108] runtime=20.714757s comm=3.84% saved=24/108
+RUN N=8192 P=8 placement=node decomp=blocks halo=blocking rep=1
+PASS [25/108] runtime=20.281868s comm=19.11% saved=25/108
+RUN N=8192 P=8 placement=node decomp=blocks halo=nonblocking rep=1
+PASS [26/108] runtime=19.706011s comm=12.61% saved=26/108
+RUN N=8192 P=8 placement=node decomp=blocks halo=overlap rep=1
+PASS [27/108] runtime=18.209062s comm=11.07% saved=27/108
+RUN N=8192 P=8 placement=slot decomp=blocks halo=blocking rep=1
+PASS [28/108] runtime=19.349000s comm=12.61% saved=28/108
+RUN N=8192 P=8 placement=slot decomp=blocks halo=nonblocking rep=1
+PASS [29/108] runtime=28.673410s comm=36.30% saved=29/108
+RUN N=8192 P=8 placement=slot decomp=blocks halo=overlap rep=1
+PASS [30/108] runtime=17.371109s comm=7.50% saved=30/108
+RUN N=8192 P=10 placement=slot decomp=strips halo=blocking rep=1
+PASS [31/108] runtime=17.665154s comm=15.61% saved=31/108
+RUN N=8192 P=10 placement=slot decomp=strips halo=nonblocking rep=1
+PASS [32/108] runtime=15.217244s comm=15.16% saved=32/108
+RUN N=8192 P=10 placement=slot decomp=strips halo=overlap rep=1
+PASS [33/108] runtime=15.356921s comm=34.10% saved=33/108
+RUN N=8192 P=10 placement=slot decomp=blocks halo=blocking rep=1
+PASS [34/108] runtime=15.471427s comm=12.07% saved=34/108
+RUN N=8192 P=10 placement=slot decomp=blocks halo=nonblocking rep=1
+PASS [35/108] runtime=14.141426s comm=10.01% saved=35/108
+RUN N=8192 P=10 placement=slot decomp=blocks halo=overlap rep=1
+PASS [36/108] runtime=13.719539s comm=7.44% saved=36/108
+RUN N=2048 P=4 placement=slot decomp=strips halo=nonblocking rep=2
+PASS [37/108] runtime=2.533353s comm=16.85% saved=37/108
+RUN N=2048 P=4 placement=slot decomp=strips halo=overlap rep=2
+PASS [38/108] runtime=2.111791s comm=9.07% saved=38/108
+RUN N=2048 P=4 placement=slot decomp=strips halo=blocking rep=2
+PASS [39/108] runtime=2.274963s comm=9.89% saved=39/108
+RUN N=2048 P=4 placement=slot decomp=blocks halo=nonblocking rep=2
+PASS [40/108] runtime=2.323793s comm=12.99% saved=40/108
+RUN N=2048 P=4 placement=slot decomp=blocks halo=overlap rep=2
+PASS [41/108] runtime=2.277482s comm=7.14% saved=41/108
+RUN N=2048 P=4 placement=slot decomp=blocks halo=blocking rep=2
+PASS [42/108] runtime=2.710699s comm=25.54% saved=42/108
+RUN N=2048 P=4 placement=node decomp=strips halo=nonblocking rep=2
+PASS [43/108] runtime=2.132237s comm=25.15% saved=43/108
+RUN N=2048 P=4 placement=node decomp=strips halo=overlap rep=2
+PASS [44/108] runtime=1.629049s comm=4.30% saved=44/108
+RUN N=2048 P=4 placement=node decomp=strips halo=blocking rep=2
+PASS [45/108] runtime=2.420931s comm=34.32% saved=45/108
+RUN N=2048 P=4 placement=node decomp=blocks halo=nonblocking rep=2
+PASS [46/108] runtime=1.984197s comm=24.28% saved=46/108
+RUN N=2048 P=4 placement=node decomp=blocks halo=overlap rep=2
+PASS [47/108] runtime=2.078577s comm=6.93% saved=47/108
+RUN N=2048 P=4 placement=node decomp=blocks halo=blocking rep=2
+PASS [48/108] runtime=3.090987s comm=48.19% saved=48/108
+RUN N=8192 P=4 placement=slot decomp=strips halo=nonblocking rep=2
+PASS [49/108] runtime=35.621787s comm=4.49% saved=49/108
+RUN N=8192 P=4 placement=slot decomp=strips halo=overlap rep=2
+PASS [50/108] runtime=33.733888s comm=4.78% saved=50/108
+RUN N=8192 P=4 placement=slot decomp=strips halo=blocking rep=2
+PASS [51/108] runtime=34.964676s comm=3.64% saved=51/108
+RUN N=8192 P=4 placement=slot decomp=blocks halo=nonblocking rep=2
+PASS [52/108] runtime=35.847655s comm=8.14% saved=52/108
+RUN N=8192 P=4 placement=slot decomp=blocks halo=overlap rep=2
+PASS [53/108] runtime=30.853481s comm=1.17% saved=53/108
+RUN N=8192 P=4 placement=slot decomp=blocks halo=blocking rep=2
+PASS [54/108] runtime=35.186740s comm=6.76% saved=54/108
+RUN N=8192 P=4 placement=node decomp=strips halo=nonblocking rep=2
+PASS [55/108] runtime=29.162024s comm=21.92% saved=55/108
+RUN N=8192 P=4 placement=node decomp=strips halo=overlap rep=2
+PASS [56/108] runtime=24.103366s comm=8.77% saved=56/108
+RUN N=8192 P=4 placement=node decomp=strips halo=blocking rep=2
+PASS [57/108] runtime=25.818246s comm=12.62% saved=57/108
+RUN N=8192 P=4 placement=node decomp=blocks halo=nonblocking rep=2
+PASS [58/108] runtime=23.707714s comm=5.19% saved=58/108
+RUN N=8192 P=4 placement=node decomp=blocks halo=overlap rep=2
+PASS [59/108] runtime=20.355689s comm=3.80% saved=59/108
+RUN N=8192 P=4 placement=node decomp=blocks halo=blocking rep=2
+PASS [60/108] runtime=25.538095s comm=13.40% saved=60/108
+RUN N=8192 P=8 placement=node decomp=blocks halo=nonblocking rep=2
+PASS [61/108] runtime=18.395780s comm=13.85% saved=61/108
+RUN N=8192 P=8 placement=node decomp=blocks halo=overlap rep=2
+PASS [62/108] runtime=16.894877s comm=6.88% saved=62/108
+RUN N=8192 P=8 placement=node decomp=blocks halo=blocking rep=2
+PASS [63/108] runtime=30.455354s comm=52.31% saved=63/108
+RUN N=8192 P=8 placement=slot decomp=blocks halo=nonblocking rep=2
+PASS [64/108] runtime=18.623689s comm=12.88% saved=64/108
+RUN N=8192 P=8 placement=slot decomp=blocks halo=overlap rep=2
+PASS [65/108] runtime=17.600482s comm=7.79% saved=65/108
+RUN N=8192 P=8 placement=slot decomp=blocks halo=blocking rep=2
+PASS [66/108] runtime=21.109165s comm=17.55% saved=66/108
+RUN N=8192 P=10 placement=slot decomp=strips halo=nonblocking rep=2
+PASS [67/108] runtime=15.896462s comm=14.48% saved=67/108
+RUN N=8192 P=10 placement=slot decomp=strips halo=overlap rep=2
+PASS [68/108] runtime=15.998890s comm=16.00% saved=68/108
+RUN N=8192 P=10 placement=slot decomp=strips halo=blocking rep=2
+PASS [69/108] runtime=17.056210s comm=22.09% saved=69/108
+RUN N=8192 P=10 placement=slot decomp=blocks halo=nonblocking rep=2
+PASS [70/108] runtime=16.213365s comm=15.89% saved=70/108
+RUN N=8192 P=10 placement=slot decomp=blocks halo=overlap rep=2
+PASS [71/108] runtime=13.169520s comm=4.90% saved=71/108
+RUN N=8192 P=10 placement=slot decomp=blocks halo=blocking rep=2
+PASS [72/108] runtime=16.068514s comm=17.67% saved=72/108
+RUN N=2048 P=4 placement=slot decomp=strips halo=overlap rep=3
+PASS [73/108] runtime=2.573032s comm=9.85% saved=73/108
+RUN N=2048 P=4 placement=slot decomp=strips halo=blocking rep=3
+PASS [74/108] runtime=2.737168s comm=15.85% saved=74/108
+RUN N=2048 P=4 placement=slot decomp=strips halo=nonblocking rep=3
+PASS [75/108] runtime=2.327937s comm=10.25% saved=75/108
+RUN N=2048 P=4 placement=slot decomp=blocks halo=overlap rep=3
+PASS [76/108] runtime=2.679057s comm=10.15% saved=76/108
+RUN N=2048 P=4 placement=slot decomp=blocks halo=blocking rep=3
+PASS [77/108] runtime=2.580162s comm=16.64% saved=77/108
+RUN N=2048 P=4 placement=slot decomp=blocks halo=nonblocking rep=3
+PASS [78/108] runtime=2.408948s comm=15.95% saved=78/108
+RUN N=2048 P=4 placement=node decomp=strips halo=overlap rep=3
+PASS [79/108] runtime=2.183100s comm=19.19% saved=79/108
+RUN N=2048 P=4 placement=node decomp=strips halo=blocking rep=3
+PASS [80/108] runtime=2.955558s comm=35.69% saved=80/108
+RUN N=2048 P=4 placement=node decomp=strips halo=nonblocking rep=3
+PASS [81/108] runtime=2.167059s comm=22.85% saved=81/108
+RUN N=2048 P=4 placement=node decomp=blocks halo=overlap rep=3
+PASS [82/108] runtime=1.837364s comm=14.74% saved=82/108
+RUN N=2048 P=4 placement=node decomp=blocks halo=blocking rep=3
+PASS [83/108] runtime=3.264573s comm=52.44% saved=83/108
+RUN N=2048 P=4 placement=node decomp=blocks halo=nonblocking rep=3
+PASS [84/108] runtime=2.119121s comm=25.26% saved=84/108
+RUN N=8192 P=4 placement=slot decomp=strips halo=overlap rep=3
+PASS [85/108] runtime=36.155098s comm=6.76% saved=85/108
+RUN N=8192 P=4 placement=slot decomp=strips halo=blocking rep=3
+PASS [86/108] runtime=38.815786s comm=3.81% saved=86/108
+RUN N=8192 P=4 placement=slot decomp=strips halo=nonblocking rep=3
+PASS [87/108] runtime=33.214409s comm=5.57% saved=87/108
+RUN N=8192 P=4 placement=slot decomp=blocks halo=overlap rep=3
+PASS [88/108] runtime=32.585425s comm=2.78% saved=88/108
+RUN N=8192 P=4 placement=slot decomp=blocks halo=blocking rep=3
+PASS [89/108] runtime=35.896242s comm=8.38% saved=89/108
+RUN N=8192 P=4 placement=slot decomp=blocks halo=nonblocking rep=3
+PASS [90/108] runtime=38.120608s comm=8.06% saved=90/108
+RUN N=8192 P=4 placement=node decomp=strips halo=overlap rep=3
+PASS [91/108] runtime=29.826633s comm=43.56% saved=91/108
+RUN N=8192 P=4 placement=node decomp=strips halo=blocking rep=3
+PASS [92/108] runtime=27.677801s comm=12.40% saved=92/108
+RUN N=8192 P=4 placement=node decomp=strips halo=nonblocking rep=3
+PASS [93/108] runtime=24.332438s comm=9.37% saved=93/108
+RUN N=8192 P=4 placement=node decomp=blocks halo=overlap rep=3
+PASS [94/108] runtime=20.733462s comm=1.64% saved=94/108
+RUN N=8192 P=4 placement=node decomp=blocks halo=blocking rep=3
+PASS [95/108] runtime=24.868536s comm=10.18% saved=95/108
+RUN N=8192 P=4 placement=node decomp=blocks halo=nonblocking rep=3
+PASS [96/108] runtime=24.577794s comm=4.74% saved=96/108
+RUN N=8192 P=8 placement=node decomp=blocks halo=overlap rep=3
+PASS [97/108] runtime=17.997133s comm=5.72% saved=97/108
+RUN N=8192 P=8 placement=node decomp=blocks halo=blocking rep=3
+PASS [98/108] runtime=19.427762s comm=19.04% saved=98/108
+RUN N=8192 P=8 placement=node decomp=blocks halo=nonblocking rep=3
+PASS [99/108] runtime=19.310620s comm=13.32% saved=99/108
+RUN N=8192 P=8 placement=slot decomp=blocks halo=overlap rep=3
+PASS [100/108] runtime=16.909716s comm=8.70% saved=100/108
+RUN N=8192 P=8 placement=slot decomp=blocks halo=blocking rep=3
+PASS [101/108] runtime=18.466079s comm=13.72% saved=101/108
+RUN N=8192 P=8 placement=slot decomp=blocks halo=nonblocking rep=3
+PASS [102/108] runtime=17.772204s comm=19.65% saved=102/108
+RUN N=8192 P=10 placement=slot decomp=strips halo=overlap rep=3
+PASS [103/108] runtime=16.356971s comm=25.37% saved=103/108
+RUN N=8192 P=10 placement=slot decomp=strips halo=blocking rep=3
+PASS [104/108] runtime=17.612147s comm=18.38% saved=104/108
+RUN N=8192 P=10 placement=slot decomp=strips halo=nonblocking rep=3
+PASS [105/108] runtime=14.933268s comm=10.87% saved=105/108
+RUN N=8192 P=10 placement=slot decomp=blocks halo=overlap rep=3
+PASS [106/108] runtime=15.967344s comm=4.95% saved=106/108
+RUN N=8192 P=10 placement=slot decomp=blocks halo=blocking rep=3
+PASS [107/108] runtime=16.685081s comm=14.72% saved=107/108
+RUN N=8192 P=10 placement=slot decomp=blocks halo=nonblocking rep=3
+PASS [108/108] runtime=15.721741s comm=16.01% saved=108/108
+
+===== CLOUD HALO MODE BENCHMARK SUMMARY =====
+SELECTED BATCH: 108/108
+TOTAL SAVED: 108/108
+Results directory: /home/kassisvito/heat-mpi/results/raw/cloud_halo_modes_500steps

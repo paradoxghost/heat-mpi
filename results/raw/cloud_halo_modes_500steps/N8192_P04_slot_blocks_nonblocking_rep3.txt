@@ -1,0 +1,38 @@
+ Data for JOB [44347,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: heat-master	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 3 Bound: N/A
+
+ =============================================================
+ Data for JOB [44347,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: heat-master	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 3 Bound: N/A
+
+ =============================================================
+ Data for JOB [44347,1] offset 0 Total slots allocated 10
+
+ ========================   JOB MAP   ========================
+
+ Data for node: heat-master	Num slots: 4	Max slots: 0	Num procs: 4
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 0 Bound: N/A
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 1 Bound: N/A
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 2 Bound: N/A
+ 	Process OMPI jobid: [44347,1] App: 0 Process rank: 3 Bound: N/A
+
+ =============================================================
+[1,0]<stdout>:BENCH_RANK=0 BENCH_HOST=heat-master
+[1,1]<stdout>:BENCH_RANK=1 BENCH_HOST=heat-master
+[1,2]<stdout>:BENCH_RANK=2 BENCH_HOST=heat-master
+[1,3]<stdout>:BENCH_RANK=3 BENCH_HOST=heat-master
+[1,0]<stdout>:decomp=blocks halo=nonblocking P=4 px=2 py=2 case=2 N=8192 steps=500 r=0.24 t_final=1.78813934326e-06 t_total=38.120607952 t_comp=36.170725499 t_comm=3.228145529 slowest_rank=2 t_comp_slowest=35.046857083 t_comm_slowest=3.072958876 gathered=0

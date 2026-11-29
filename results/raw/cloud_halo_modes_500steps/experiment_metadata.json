@@ -1,0 +1,101 @@
+{
+  "source_commit": "59e75235a10796fa58f10f96888d3df05e6a45bb",
+  "benchmark_commit": "83b7640337a4fa6a3d91877bb139c66f5f00e193",
+  "source_hashes": {
+    "CMakeLists.txt": "4620d65bb4d8a56b7a6ee3ddfb45f3c781d4e6bea350425a8db4168cf58397b7",
+    "src/heat.cpp": "6dd9a36a9c5617d06b6fdd4d0bddd1278e5b6d8895fb5c702707c17c665cb094",
+    "src/blocks.hpp": "8d7fdcc97c828eb35702eb4667f71eb5b53152c87967fcb9dc3d2f8409a4e778",
+    "src/strips.hpp": "a3fe52b209d37b793dab2ccf6d5159eee605cdd08d543622e4c0e8d50713d89e"
+  },
+  "local_binary_sha256": "f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef",
+  "remote_binary_sha256": {
+    "100.92.162.8": "f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef",
+    "100.67.132.85": "f091736103a68d98728e6cc8710f8e04d79ce395eedaaaadd741434a7780a6ef"
+  },
+  "hostfile_sha256": "23a21eed4989c256dd2235473c71c10590f32a8d580e2842c09c1145c0580108",
+  "script_sha256": "2a209b92bc967d9a1b53bf980bba09dc419a37f37d1a2a749201fec388e16ed9",
+  "prediction_hashes": {
+    "input-sha256.txt": "850947758c10a33a8069646d03d58a0087d7bb8d2aff9a486136f7c51258d8cf",
+    "rank_placement.txt": "8f139c4280b86b74f3e396032b29485393129c75575fa891f4f48743d6af7ed1",
+    "strong_scaling_predictions.csv": "d2c63c9ae8ea0fe4bb36080f837a413dc389c1b4d7d0987f467cac7e43ab65f8"
+  },
+  "transport": "tcp,self",
+  "base_configs": [
+    [
+      2048,
+      4,
+      "slot",
+      "strips"
+    ],
+    [
+      2048,
+      4,
+      "slot",
+      "blocks"
+    ],
+    [
+      2048,
+      4,
+      "node",
+      "strips"
+    ],
+    [
+      2048,
+      4,
+      "node",
+      "blocks"
+    ],
+    [
+      8192,
+      4,
+      "slot",
+      "strips"
+    ],
+    [
+      8192,
+      4,
+      "slot",
+      "blocks"
+    ],
+    [
+      8192,
+      4,
+      "node",
+      "strips"
+    ],
+    [
+      8192,
+      4,
+      "node",
+      "blocks"
+    ],
+    [
+      8192,
+      8,
+      "node",
+      "blocks"
+    ],
+    [
+      8192,
+      8,
+      "slot",
+      "blocks"
+    ],
+    [
+      8192,
+      10,
+      "slot",
+      "strips"
+    ],
+    [
+      8192,
+      10,
+      "slot",
+      "blocks"
+    ]
+  ],
+  "steps": 500,
+  "r": 0.24,
+  "case": "2",
+  "repetitions": 3
+}

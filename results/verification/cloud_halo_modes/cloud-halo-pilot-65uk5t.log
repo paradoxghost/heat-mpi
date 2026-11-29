@@ -1,0 +1,24 @@
+scripts/predict_performance_cloud.py: OK
+hosts.cloud: OK
+results/raw/cloud_network_20261129T134852588384Z/network_model.csv: OK
+results/raw/cloud_serial_master_20261129T140144167638Z/summary.csv: OK
+results/raw/cloud_serial_worker1_20261129T140635407277Z/summary.csv: OK
+results/raw/cloud_serial_worker2_20261129T141107505954Z/summary.csv: OK
+ALL OPTIMIZED SOURCES AND BINARIES VERIFIED
+RUN N=2048 P=4 placement=slot decomp=strips halo=blocking rep=1
+PASS [1/6] runtime=2.248733s comm=11.30% saved=1/108
+RUN N=2048 P=4 placement=slot decomp=strips halo=nonblocking rep=1
+PASS [2/6] runtime=2.876030s comm=22.40% saved=2/108
+RUN N=2048 P=4 placement=slot decomp=strips halo=overlap rep=1
+PASS [3/6] runtime=4.464534s comm=19.54% saved=3/108
+RUN N=2048 P=4 placement=slot decomp=blocks halo=blocking rep=1
+PASS [4/6] runtime=5.672530s comm=49.11% saved=4/108
+RUN N=2048 P=4 placement=slot decomp=blocks halo=nonblocking rep=1
+PASS [5/6] runtime=5.011127s comm=44.65% saved=5/108
+RUN N=2048 P=4 placement=slot decomp=blocks halo=overlap rep=1
+PASS [6/6] runtime=4.482207s comm=48.06% saved=6/108
+
+===== CLOUD HALO MODE BENCHMARK SUMMARY =====
+SELECTED BATCH: 6/6
+TOTAL SAVED: 6/108
+Results directory: /home/kassisvito/heat-mpi/results/raw/cloud_halo_modes_500steps

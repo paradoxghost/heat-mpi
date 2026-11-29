@@ -1,0 +1,68 @@
+Experimental metadata: PASS
+Unique measurements: 108/108
+Individual log cross-checks: 108/108
+Base configurations: 12/12
+Three-repetition groups: 36/36
+Rank placement and topology: PASS
+Numerical parameters and timing: PASS
+No grid gathering: PASS
+No partial execution logs: PASS
+
+===== HALO MODE STATISTICS =====
+N,P,placement,decomp,halo,median_s,spread_pct,median_run_comm_pct
+2048,4,node,blocks,blocking,3.090987,8.17,48.19
+2048,4,node,blocks,nonblocking,1.984197,6.89,24.28
+2048,4,node,blocks,overlap,1.864111,12.94,6.27
+2048,4,node,strips,blocking,2.463291,21.70,37.74
+2048,4,node,strips,nonblocking,2.132237,7.04,25.15
+2048,4,node,strips,overlap,1.629049,34.07,4.30
+2048,4,slot,blocks,blocking,2.710699,114.08,25.54
+2048,4,slot,blocks,nonblocking,2.408948,111.56,15.95
+2048,4,slot,blocks,overlap,2.679057,82.29,10.15
+2048,4,slot,strips,blocking,2.274963,21.47,9.89
+2048,4,slot,strips,nonblocking,2.533353,21.64,16.85
+2048,4,slot,strips,overlap,2.573032,91.44,9.85
+8192,4,node,blocks,blocking,25.362601,2.64,12.45
+8192,4,node,blocks,nonblocking,23.707714,10.85,5.19
+8192,4,node,blocks,overlap,20.714757,1.82,3.84
+8192,4,node,strips,blocking,27.661602,6.72,11.35
+8192,4,node,strips,nonblocking,25.232861,19.14,6.18
+8192,4,node,strips,overlap,24.464888,23.39,6.41
+8192,4,slot,blocks,blocking,35.186740,2.67,6.76
+8192,4,slot,blocks,nonblocking,35.847655,8.12,8.14
+8192,4,slot,blocks,overlap,32.500452,5.33,2.72
+8192,4,slot,strips,blocking,36.034261,10.69,4.76
+8192,4,slot,strips,nonblocking,35.621787,8.06,4.49
+8192,4,slot,strips,overlap,33.879477,7.15,6.71
+8192,8,node,blocks,blocking,20.281868,54.37,19.11
+8192,8,node,blocks,nonblocking,19.310620,6.79,13.32
+8192,8,node,blocks,overlap,17.997133,7.30,5.72
+8192,8,slot,blocks,blocking,19.349000,13.66,12.61
+8192,8,slot,blocks,nonblocking,18.623689,58.53,12.88
+8192,8,slot,blocks,overlap,17.371109,3.98,7.50
+8192,10,slot,blocks,blocking,16.068514,7.55,17.67
+8192,10,slot,blocks,nonblocking,15.721741,13.18,16.01
+8192,10,slot,blocks,overlap,13.719539,20.39,7.44
+8192,10,slot,strips,blocking,17.612147,3.46,18.38
+8192,10,slot,strips,nonblocking,15.217244,6.33,15.16
+8192,10,slot,strips,overlap,15.998890,6.25,16.00
+
+===== HALO OPTIMIZATION SPEEDUPS =====
+N,P,placement,decomp,blocking_s,nonblocking_s,overlap_s,nonblocking_speedup,overlap_speedup,overlap_vs_nonblocking
+2048,4,node,blocks,3.090987,1.984197,1.864111,1.5578,1.6582,1.0644
+2048,4,node,strips,2.463291,2.132237,1.629049,1.1553,1.5121,1.3089
+2048,4,slot,blocks,2.710699,2.408948,2.679057,1.1253,1.0118,0.8992
+2048,4,slot,strips,2.274963,2.533353,2.573032,0.8980,0.8842,0.9846
+8192,4,node,blocks,25.362601,23.707714,20.714757,1.0698,1.2244,1.1445
+8192,4,node,strips,27.661602,25.232861,24.464888,1.0963,1.1307,1.0314
+8192,4,slot,blocks,35.186740,35.847655,32.500452,0.9816,1.0827,1.1030
+8192,4,slot,strips,36.034261,35.621787,33.879477,1.0116,1.0636,1.0514
+8192,8,node,blocks,20.281868,19.310620,17.997133,1.0503,1.1269,1.0730
+8192,8,slot,blocks,19.349000,18.623689,17.371109,1.0389,1.1139,1.0721
+8192,10,slot,blocks,16.068514,15.721741,13.719539,1.0221,1.1712,1.1459
+8192,10,slot,strips,17.612147,15.217244,15.998890,1.1574,1.1008,0.9511
+
+Largest overlap speedup configuration: (2048, 4, 'node', 'blocks')
+Largest overlap speedup: 1.658156x
+
+CLOUD HALO DATASET: 108/108 PASS
