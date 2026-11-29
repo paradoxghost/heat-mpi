@@ -1,0 +1,237 @@
+SKIP [1/120] N1025_P01_node_strips_rep1.txt
+SKIP [2/120] N1025_P01_node_blocks_rep1.txt
+SKIP [3/120] N1025_P01_slot_strips_rep1.txt
+SKIP [4/120] N1025_P01_slot_blocks_rep1.txt
+SKIP [5/120] N1449_P02_node_strips_rep1.txt
+SKIP [6/120] N1449_P02_node_blocks_rep1.txt
+SKIP [7/120] N1449_P02_slot_strips_rep1.txt
+SKIP [8/120] N1449_P02_slot_blocks_rep1.txt
+RUN N=1775 P=3 placement=node decomp=strips rep=1
+PASS [9/120] runtime=30.842943s comm=95.36% saved=9/120
+RUN N=1775 P=3 placement=node decomp=blocks rep=1
+PASS [10/120] runtime=30.792678s comm=95.31% saved=10/120
+RUN N=1775 P=3 placement=slot decomp=strips rep=1
+PASS [11/120] runtime=0.936853s comm=9.72% saved=11/120
+RUN N=1775 P=3 placement=slot decomp=blocks rep=1
+PASS [12/120] runtime=0.921780s comm=8.20% saved=12/120
+RUN N=2049 P=4 placement=node decomp=strips rep=1
+PASS [13/120] runtime=30.708810s comm=96.14% saved=13/120
+RUN N=2049 P=4 placement=node decomp=blocks rep=1
+PASS [14/120] runtime=59.534018s comm=97.72% saved=14/120
+RUN N=2049 P=4 placement=slot decomp=strips rep=1
+PASS [15/120] runtime=1.428875s comm=6.79% saved=15/120
+RUN N=2049 P=4 placement=slot decomp=blocks rep=1
+PASS [16/120] runtime=1.161011s comm=7.98% saved=16/120
+RUN N=2291 P=5 placement=node decomp=strips rep=1
+PASS [17/120] runtime=31.347247s comm=96.48% saved=17/120
+RUN N=2291 P=5 placement=node decomp=blocks rep=1
+PASS [18/120] runtime=30.826074s comm=93.19% saved=18/120
+RUN N=2291 P=5 placement=slot decomp=strips rep=1
+PASS [19/120] runtime=30.867008s comm=95.12% saved=19/120
+RUN N=2291 P=5 placement=slot decomp=blocks rep=1
+PASS [20/120] runtime=30.659689s comm=95.65% saved=20/120
+RUN N=2509 P=6 placement=node decomp=strips rep=1
+PASS [21/120] runtime=30.962972s comm=92.81% saved=21/120
+RUN N=2509 P=6 placement=node decomp=blocks rep=1
+PASS [22/120] runtime=59.779035s comm=96.62% saved=22/120
+RUN N=2509 P=6 placement=slot decomp=strips rep=1
+PASS [23/120] runtime=31.099620s comm=92.54% saved=23/120
+RUN N=2509 P=6 placement=slot decomp=blocks rep=1
+PASS [24/120] runtime=31.217223s comm=94.53% saved=24/120
+RUN N=2710 P=7 placement=node decomp=strips rep=1
+PASS [25/120] runtime=30.896153s comm=96.46% saved=25/120
+RUN N=2710 P=7 placement=node decomp=blocks rep=1
+PASS [26/120] runtime=30.859532s comm=96.58% saved=26/120
+RUN N=2710 P=7 placement=slot decomp=strips rep=1
+PASS [27/120] runtime=29.969960s comm=91.92% saved=27/120
+RUN N=2710 P=7 placement=slot decomp=blocks rep=1
+PASS [28/120] runtime=29.811357s comm=93.40% saved=28/120
+RUN N=2897 P=8 placement=node decomp=strips rep=1
+PASS [29/120] runtime=30.878399s comm=96.19% saved=29/120
+RUN N=2897 P=8 placement=node decomp=blocks rep=1
+PASS [30/120] runtime=60.080034s comm=98.17% saved=30/120
+RUN N=2897 P=8 placement=slot decomp=strips rep=1
+PASS [31/120] runtime=31.326671s comm=92.59% saved=31/120
+RUN N=2897 P=8 placement=slot decomp=blocks rep=1
+PASS [32/120] runtime=31.380623s comm=94.34% saved=32/120
+RUN N=3073 P=9 placement=node decomp=strips rep=1
+PASS [33/120] runtime=31.562965s comm=92.85% saved=33/120
+RUN N=3073 P=9 placement=node decomp=blocks rep=1
+PASS [34/120] runtime=30.940621s comm=95.44% saved=34/120
+RUN N=3073 P=9 placement=slot decomp=strips rep=1
+PASS [35/120] runtime=30.059239s comm=92.84% saved=35/120
+RUN N=3073 P=9 placement=slot decomp=blocks rep=1
+PASS [36/120] runtime=58.772122s comm=96.60% saved=36/120
+RUN N=3239 P=10 placement=node decomp=strips rep=1
+PASS [37/120] runtime=31.669637s comm=94.28% saved=37/120
+RUN N=3239 P=10 placement=node decomp=blocks rep=1
+PASS [38/120] runtime=58.820800s comm=96.36% saved=38/120
+RUN N=3239 P=10 placement=slot decomp=strips rep=1
+PASS [39/120] runtime=30.057209s comm=92.41% saved=39/120
+RUN N=3239 P=10 placement=slot decomp=blocks rep=1
+PASS [40/120] runtime=30.362348s comm=93.94% saved=40/120
+RUN N=1025 P=1 placement=node decomp=strips rep=2
+PASS [41/120] runtime=0.593419s comm=0.03% saved=41/120
+RUN N=1025 P=1 placement=node decomp=blocks rep=2
+PASS [42/120] runtime=0.384408s comm=0.04% saved=42/120
+RUN N=1025 P=1 placement=slot decomp=strips rep=2
+PASS [43/120] runtime=0.585638s comm=0.02% saved=43/120
+RUN N=1025 P=1 placement=slot decomp=blocks rep=2
+PASS [44/120] runtime=0.379603s comm=0.05% saved=44/120
+RUN N=1449 P=2 placement=node decomp=strips rep=2
+PASS [45/120] runtime=171.084837s comm=99.13% saved=45/120
+RUN N=1449 P=2 placement=node decomp=blocks rep=2
+PASS [46/120] runtime=30.391571s comm=95.27% saved=46/120
+RUN N=1449 P=2 placement=slot decomp=strips rep=2
+PASS [47/120] runtime=0.811029s comm=10.07% saved=47/120
+RUN N=1449 P=2 placement=slot decomp=blocks rep=2
+PASS [48/120] runtime=0.683268s comm=5.02% saved=48/120
+RUN N=1775 P=3 placement=node decomp=strips rep=2
+PASS [49/120] runtime=30.476665s comm=95.44% saved=49/120
+RUN N=1775 P=3 placement=node decomp=blocks rep=2
+PASS [50/120] runtime=30.408652s comm=95.57% saved=50/120
+RUN N=1775 P=3 placement=slot decomp=strips rep=2
+PASS [51/120] runtime=0.945445s comm=12.52% saved=51/120
+RUN N=1775 P=3 placement=slot decomp=blocks rep=2
+PASS [52/120] runtime=1.191740s comm=11.45% saved=52/120
+RUN N=2049 P=4 placement=node decomp=strips rep=2
+PASS [53/120] runtime=31.013959s comm=96.23% saved=53/120
+RUN N=2049 P=4 placement=node decomp=blocks rep=2
+PASS [54/120] runtime=59.673691s comm=97.80% saved=54/120
+RUN N=2049 P=4 placement=slot decomp=strips rep=2
+PASS [55/120] runtime=1.186302s comm=7.79% saved=55/120
+RUN N=2049 P=4 placement=slot decomp=blocks rep=2
+PASS [56/120] runtime=1.109981s comm=12.75% saved=56/120
+RUN N=2291 P=5 placement=node decomp=strips rep=2
+PASS [57/120] runtime=30.943649s comm=96.39% saved=57/120
+RUN N=2291 P=5 placement=node decomp=blocks rep=2
+PASS [58/120] runtime=30.827065s comm=96.53% saved=58/120
+RUN N=2291 P=5 placement=slot decomp=strips rep=2
+PASS [59/120] runtime=30.590149s comm=95.32% saved=59/120
+RUN N=2291 P=5 placement=slot decomp=blocks rep=2
+PASS [60/120] runtime=30.594300s comm=95.29% saved=60/120
+RUN N=2509 P=6 placement=node decomp=strips rep=2
+PASS [61/120] runtime=31.123442s comm=96.25% saved=61/120
+RUN N=2509 P=6 placement=node decomp=blocks rep=2
+PASS [62/120] runtime=59.974829s comm=96.17% saved=62/120
+RUN N=2509 P=6 placement=slot decomp=strips rep=2
+PASS [63/120] runtime=30.841677s comm=92.51% saved=63/120
+RUN N=2509 P=6 placement=slot decomp=blocks rep=2
+PASS [64/120] runtime=31.010958s comm=94.27% saved=64/120
+RUN N=2710 P=7 placement=node decomp=strips rep=2
+PASS [65/120] runtime=31.247753s comm=96.28% saved=65/120
+RUN N=2710 P=7 placement=node decomp=blocks rep=2
+PASS [66/120] runtime=31.004579s comm=93.12% saved=66/120
+RUN N=2710 P=7 placement=slot decomp=strips rep=2
+PASS [67/120] runtime=30.287162s comm=92.42% saved=67/120
+RUN N=2710 P=7 placement=slot decomp=blocks rep=2
+PASS [68/120] runtime=30.431447s comm=93.82% saved=68/120
+RUN N=2897 P=8 placement=node decomp=strips rep=2
+PASS [69/120] runtime=30.857740s comm=96.30% saved=69/120
+RUN N=2897 P=8 placement=node decomp=blocks rep=2
+PASS [70/120] runtime=59.128960s comm=98.12% saved=70/120
+RUN N=2897 P=8 placement=slot decomp=strips rep=2
+PASS [71/120] runtime=30.585595s comm=92.75% saved=71/120
+RUN N=2897 P=8 placement=slot decomp=blocks rep=2
+PASS [72/120] runtime=30.719696s comm=94.27% saved=72/120
+RUN N=3073 P=9 placement=node decomp=strips rep=2
+PASS [73/120] runtime=31.507694s comm=94.85% saved=73/120
+RUN N=3073 P=9 placement=node decomp=blocks rep=2
+PASS [74/120] runtime=30.895750s comm=95.48% saved=74/120
+RUN N=3073 P=9 placement=slot decomp=strips rep=2
+PASS [75/120] runtime=30.578733s comm=93.00% saved=75/120
+RUN N=3073 P=9 placement=slot decomp=blocks rep=2
+PASS [76/120] runtime=59.311166s comm=96.66% saved=76/120
+RUN N=3239 P=10 placement=node decomp=strips rep=2
+PASS [77/120] runtime=32.399236s comm=93.11% saved=77/120
+RUN N=3239 P=10 placement=node decomp=blocks rep=2
+PASS [78/120] runtime=59.382981s comm=96.30% saved=78/120
+RUN N=3239 P=10 placement=slot decomp=strips rep=2
+PASS [79/120] runtime=30.642597s comm=91.98% saved=79/120
+RUN N=3239 P=10 placement=slot decomp=blocks rep=2
+PASS [80/120] runtime=31.083692s comm=93.84% saved=80/120
+RUN N=1025 P=1 placement=node decomp=strips rep=3
+PASS [81/120] runtime=0.607340s comm=0.02% saved=81/120
+RUN N=1025 P=1 placement=node decomp=blocks rep=3
+PASS [82/120] runtime=0.421132s comm=0.04% saved=82/120
+RUN N=1025 P=1 placement=slot decomp=strips rep=3
+PASS [83/120] runtime=0.601022s comm=0.02% saved=83/120
+RUN N=1025 P=1 placement=slot decomp=blocks rep=3
+PASS [84/120] runtime=0.409102s comm=0.06% saved=84/120
+RUN N=1449 P=2 placement=node decomp=strips rep=3
+PASS [85/120] runtime=31.712429s comm=95.22% saved=85/120
+RUN N=1449 P=2 placement=node decomp=blocks rep=3
+PASS [86/120] runtime=29.979550s comm=95.17% saved=86/120
+RUN N=1449 P=2 placement=slot decomp=strips rep=3
+PASS [87/120] runtime=0.717147s comm=6.84% saved=87/120
+RUN N=1449 P=2 placement=slot decomp=blocks rep=3
+PASS [88/120] runtime=0.722246s comm=9.29% saved=88/120
+RUN N=1775 P=3 placement=node decomp=strips rep=3
+PASS [89/120] runtime=30.015086s comm=95.38% saved=89/120
+RUN N=1775 P=3 placement=node decomp=blocks rep=3
+PASS [90/120] runtime=29.991327s comm=95.60% saved=90/120
+RUN N=1775 P=3 placement=slot decomp=strips rep=3
+PASS [91/120] runtime=1.020616s comm=11.43% saved=91/120
+RUN N=1775 P=3 placement=slot decomp=blocks rep=3
+PASS [92/120] runtime=0.930625s comm=10.03% saved=92/120
+RUN N=2049 P=4 placement=node decomp=strips rep=3
+PASS [93/120] runtime=30.716429s comm=96.04% saved=93/120
+RUN N=2049 P=4 placement=node decomp=blocks rep=3
+PASS [94/120] runtime=58.939327s comm=97.71% saved=94/120
+RUN N=2049 P=4 placement=slot decomp=strips rep=3
+PASS [95/120] runtime=1.127700s comm=7.57% saved=95/120
+RUN N=2049 P=4 placement=slot decomp=blocks rep=3
+PASS [96/120] runtime=1.049465s comm=8.60% saved=96/120
+RUN N=2291 P=5 placement=node decomp=strips rep=3
+PASS [97/120] runtime=30.582831s comm=96.30% saved=97/120
+RUN N=2291 P=5 placement=node decomp=blocks rep=3
+PASS [98/120] runtime=30.661837s comm=96.46% saved=98/120
+RUN N=2291 P=5 placement=slot decomp=strips rep=3
+PASS [99/120] runtime=30.135920s comm=95.41% saved=99/120
+RUN N=2291 P=5 placement=slot decomp=blocks rep=3
+PASS [100/120] runtime=30.081268s comm=95.44% saved=100/120
+RUN N=2509 P=6 placement=node decomp=strips rep=3
+PASS [101/120] runtime=30.688412s comm=92.42% saved=101/120
+RUN N=2509 P=6 placement=node decomp=blocks rep=3
+PASS [102/120] runtime=59.739141s comm=96.03% saved=102/120
+RUN N=2509 P=6 placement=slot decomp=strips rep=3
+PASS [103/120] runtime=30.813807s comm=92.28% saved=103/120
+RUN N=2509 P=6 placement=slot decomp=blocks rep=3
+PASS [104/120] runtime=31.079947s comm=94.31% saved=104/120
+RUN N=2710 P=7 placement=node decomp=strips rep=3
+PASS [105/120] runtime=31.081366s comm=96.65% saved=105/120
+RUN N=2710 P=7 placement=node decomp=blocks rep=3
+PASS [106/120] runtime=31.174229s comm=96.52% saved=106/120
+RUN N=2710 P=7 placement=slot decomp=strips rep=3
+PASS [107/120] runtime=31.253898s comm=90.88% saved=107/120
+RUN N=2710 P=7 placement=slot decomp=blocks rep=3
+PASS [108/120] runtime=30.723071s comm=93.58% saved=108/120
+RUN N=2897 P=8 placement=node decomp=strips rep=3
+PASS [109/120] runtime=30.693091s comm=92.53% saved=109/120
+RUN N=2897 P=8 placement=node decomp=blocks rep=3
+PASS [110/120] runtime=59.315896s comm=98.19% saved=110/120
+RUN N=2897 P=8 placement=slot decomp=strips rep=3
+PASS [111/120] runtime=30.490263s comm=92.31% saved=111/120
+RUN N=2897 P=8 placement=slot decomp=blocks rep=3
+PASS [112/120] runtime=30.811750s comm=94.09% saved=112/120
+RUN N=3073 P=9 placement=node decomp=strips rep=3
+PASS [113/120] runtime=32.016965s comm=94.44% saved=113/120
+RUN N=3073 P=9 placement=node decomp=blocks rep=3
+PASS [114/120] runtime=31.131492s comm=96.33% saved=114/120
+RUN N=3073 P=9 placement=slot decomp=strips rep=3
+PASS [115/120] runtime=30.980939s comm=92.90% saved=115/120
+RUN N=3073 P=9 placement=slot decomp=blocks rep=3
+PASS [116/120] runtime=59.972052s comm=96.80% saved=116/120
+RUN N=3239 P=10 placement=node decomp=strips rep=3
+PASS [117/120] runtime=31.824587s comm=94.65% saved=117/120
+RUN N=3239 P=10 placement=node decomp=blocks rep=3
+PASS [118/120] runtime=59.976432s comm=96.69% saved=118/120
+RUN N=3239 P=10 placement=slot decomp=strips rep=3
+PASS [119/120] runtime=30.872859s comm=92.58% saved=119/120
+RUN N=3239 P=10 placement=slot decomp=blocks rep=3
+PASS [120/120] runtime=30.901996s comm=94.24% saved=120/120
+
+===== WEAK SCALING SUMMARY =====
+SELECTED BATCH: 120/120
+TOTAL SAVED: 120/120
+Results directory: /home/kassisvito/heat-mpi/results/raw/weak_scaling_500steps
