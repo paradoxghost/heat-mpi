@@ -4,7 +4,7 @@ A C++17 / Open MPI implementation of explicit two-dimensional heat diffusion on 
 
 The mandatory study uses a laptop running WSL2 in Lebanon and two Google Cloud VMs in Frankfurt. A separate three-VM Frankfurt extension investigates lower-latency networking, nonblocking halo exchange, computation–communication overlap, intra-node shared-memory transport and resource contention.
 
-**Status:** mandatory Parts 0–4 and all recorded CPU/MPI experiments completed. CUDA is optional and has not been implemented. The submission documents and complete LLM transcripts are being finalized separately.
+**Status:** mandatory Parts 0–4 and all recorded CPU/MPI experiments completed. CUDA is optional and has been implemented in a separate branch. The submission documents and complete LLM transcripts are being finalized separately.
 
 ## 1. Experimental provenance
 
